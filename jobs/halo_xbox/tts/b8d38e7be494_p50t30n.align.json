@@ -1,0 +1,41 @@
+{
+ "text": "1,820만원 부른 게임, 결국 거래 불발",
+ "words": [
+  {
+   "word": "1,820만원",
+   "start": 0.301,
+   "end": 0.924,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 1.025,
+   "end": 1.145,
+   "aligned": true
+  },
+  {
+   "word": "게임,",
+   "start": 1.226,
+   "end": 1.467,
+   "aligned": true
+  },
+  {
+   "word": "결국",
+   "start": 1.648,
+   "end": 1.849,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.909,
+   "end": 2.11,
+   "aligned": true
+  },
+  {
+   "word": "불발",
+   "start": 2.19,
+   "end": 2.351,
+   "aligned": true
+  }
+ ]
+}

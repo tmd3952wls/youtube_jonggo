@@ -1,0 +1,35 @@
+{
+ "text": "충격에 얼굴을 감싸 쥔 손님",
+ "words": [
+  {
+   "word": "충격에",
+   "start": 0.081,
+   "end": 0.403,
+   "aligned": true
+  },
+  {
+   "word": "얼굴을",
+   "start": 0.483,
+   "end": 0.765,
+   "aligned": true
+  },
+  {
+   "word": "감싸",
+   "start": 0.846,
+   "end": 1.269,
+   "aligned": true
+  },
+  {
+   "word": "쥔",
+   "start": 1.289,
+   "end": 1.309,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 1.39,
+   "end": 1.571,
+   "aligned": true
+  }
+ ]
+}

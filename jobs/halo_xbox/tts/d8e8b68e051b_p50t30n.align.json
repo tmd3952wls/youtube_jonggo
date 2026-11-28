@@ -1,0 +1,35 @@
+{
+ "text": "그런데 비닐을 다시 씌운 게임이었다",
+ "words": [
+  {
+   "word": "그런데",
+   "start": 0.02,
+   "end": 0.323,
+   "aligned": true
+  },
+  {
+   "word": "비닐을",
+   "start": 0.384,
+   "end": 0.646,
+   "aligned": true
+  },
+  {
+   "word": "다시",
+   "start": 0.727,
+   "end": 0.949,
+   "aligned": true
+  },
+  {
+   "word": "씌운",
+   "start": 1.07,
+   "end": 1.212,
+   "aligned": true
+  },
+  {
+   "word": "게임이었다",
+   "start": 1.293,
+   "end": 1.898,
+   "aligned": true
+  }
+ ]
+}

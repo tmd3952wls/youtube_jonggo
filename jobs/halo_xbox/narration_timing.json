@@ -1,0 +1,146 @@
+[
+  {
+    "text": "미개봉 게임 하나로",
+    "start": 0.0,
+    "end": 0.978,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.533
+  },
+  {
+    "text": "1,820만원 부른 남자",
+    "start": 0.978,
+    "end": 2.533,
+    "method": "whisperx",
+    "prop_start": 0.705,
+    "seg_start": 0.0,
+    "seg_end": 2.533
+  },
+  {
+    "text": "2001년 엑스박스와 함께",
+    "start": 5.1,
+    "end": 6.58,
+    "method": "whisperx",
+    "prop_start": 5.1,
+    "seg_start": 5.1,
+    "seg_end": 7.833
+  },
+  {
+    "text": "나온 전설의 게임인데",
+    "start": 6.58,
+    "end": 7.833,
+    "method": "whisperx",
+    "prop_start": 6.622,
+    "seg_start": 5.1,
+    "seg_end": 7.833
+  },
+  {
+    "text": "게임 전문가가 비닐",
+    "start": 14.7,
+    "end": 15.777,
+    "method": "whisperx",
+    "prop_start": 14.7,
+    "seg_start": 14.7,
+    "seg_end": 17.0
+  },
+  {
+    "text": "속까지 들여다보는데",
+    "start": 15.777,
+    "end": 17.0,
+    "method": "whisperx",
+    "prop_start": 15.857,
+    "seg_start": 14.7,
+    "seg_end": 17.0
+  },
+  {
+    "text": "그런데 비닐을 다시",
+    "start": 23.367,
+    "end": 24.387,
+    "method": "whisperx",
+    "prop_start": 23.367,
+    "seg_start": 23.367,
+    "seg_end": 25.267
+  },
+  {
+    "text": "씌운 게임이었다",
+    "start": 24.387,
+    "end": 25.267,
+    "method": "whisperx",
+    "prop_start": 24.553,
+    "seg_start": 23.367,
+    "seg_end": 25.267
+  },
+  {
+    "text": "진짜였다면 3,500만원까지",
+    "start": 29.0,
+    "end": 30.923,
+    "method": "whisperx",
+    "prop_start": 29.0,
+    "seg_start": 29.0,
+    "seg_end": 31.567
+  },
+  {
+    "text": "팔리는데",
+    "start": 30.923,
+    "end": 31.567,
+    "method": "whisperx",
+    "prop_start": 29.473,
+    "seg_start": 29.0,
+    "seg_end": 31.567
+  },
+  {
+    "text": "충격에 얼굴을",
+    "start": 34.5,
+    "end": 35.296,
+    "method": "whisperx",
+    "prop_start": 34.5,
+    "seg_start": 34.5,
+    "seg_end": 36.233
+  },
+  {
+    "text": "감싸 쥔 손님",
+    "start": 35.296,
+    "end": 36.233,
+    "method": "whisperx",
+    "prop_start": 35.366,
+    "seg_start": 34.5,
+    "seg_end": 36.233
+  },
+  {
+    "text": "1,820만원 부른 게임,",
+    "start": 42.467,
+    "end": 44.065,
+    "method": "whisperx",
+    "prop_start": 42.467,
+    "seg_start": 42.467,
+    "seg_end": 44.967
+  },
+  {
+    "text": "결국 거래 불발",
+    "start": 44.065,
+    "end": 44.967,
+    "method": "whisperx",
+    "prop_start": 43.723,
+    "seg_start": 42.467,
+    "seg_end": 44.967
+  },
+  {
+    "text": "더 자세한 뒷이야기는",
+    "start": 44.967,
+    "end": 46.231,
+    "method": "whisperx",
+    "prop_start": 44.967,
+    "seg_start": 44.967,
+    "seg_end": 47.2
+  },
+  {
+    "text": "고정댓글에",
+    "start": 46.231,
+    "end": 47.2,
+    "method": "whisperx",
+    "prop_start": 45.856,
+    "seg_start": 44.967,
+    "seg_end": 47.2
+  }
+]

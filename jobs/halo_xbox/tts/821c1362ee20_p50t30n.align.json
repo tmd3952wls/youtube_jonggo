@@ -1,0 +1,23 @@
+{
+ "text": "진짜였다면 3,500만원까지 팔리는데",
+ "words": [
+  {
+   "word": "진짜였다면",
+   "start": 0.04,
+   "end": 0.664,
+   "aligned": true
+  },
+  {
+   "word": "3,500만원까지",
+   "start": 0.684,
+   "end": 1.912,
+   "aligned": true
+  },
+  {
+   "word": "팔리는데",
+   "start": 1.973,
+   "end": 2.396,
+   "aligned": true
+  }
+ ]
+}

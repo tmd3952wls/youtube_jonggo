@@ -1,0 +1,41 @@
+{
+ "text": "2001년 엑스박스와 함께 나온 전설의 게임인데",
+ "words": [
+  {
+   "word": "2001년",
+   "start": 0.02,
+   "end": 0.544,
+   "aligned": true
+  },
+  {
+   "word": "엑스박스와",
+   "start": 0.584,
+   "end": 1.188,
+   "aligned": true
+  },
+  {
+   "word": "함께",
+   "start": 1.228,
+   "end": 1.47,
+   "aligned": true
+  },
+  {
+   "word": "나온",
+   "start": 1.53,
+   "end": 1.651,
+   "aligned": true
+  },
+  {
+   "word": "전설의",
+   "start": 1.732,
+   "end": 2.054,
+   "aligned": true
+  },
+  {
+   "word": "게임인데",
+   "start": 2.114,
+   "end": 2.517,
+   "aligned": true
+  }
+ ]
+}

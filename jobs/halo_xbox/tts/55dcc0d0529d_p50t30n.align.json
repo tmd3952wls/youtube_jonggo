@@ -1,0 +1,35 @@
+{
+ "text": "게임 전문가가 비닐 속까지 들여다보는데",
+ "words": [
+  {
+   "word": "게임",
+   "start": 0.04,
+   "end": 0.201,
+   "aligned": true
+  },
+  {
+   "word": "전문가가",
+   "start": 0.302,
+   "end": 0.744,
+   "aligned": true
+  },
+  {
+   "word": "비닐",
+   "start": 0.825,
+   "end": 1.026,
+   "aligned": true
+  },
+  {
+   "word": "속까지",
+   "start": 1.127,
+   "end": 1.428,
+   "aligned": true
+  },
+  {
+   "word": "들여다보는데",
+   "start": 1.509,
+   "end": 2.112,
+   "aligned": true
+  }
+ ]
+}
