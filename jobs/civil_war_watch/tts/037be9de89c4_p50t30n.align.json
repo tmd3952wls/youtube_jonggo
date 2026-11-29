@@ -1,0 +1,41 @@
+{
+ "text": "그런데 뒷면에 '내 목숨을 구한 영웅'",
+ "words": [
+  {
+   "word": "그런데",
+   "start": 0.02,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "뒷면에",
+   "start": 0.363,
+   "end": 0.725,
+   "aligned": true
+  },
+  {
+   "word": "'내",
+   "start": 0.746,
+   "end": 0.927,
+   "aligned": true
+  },
+  {
+   "word": "목숨을",
+   "start": 0.987,
+   "end": 1.31,
+   "aligned": true
+  },
+  {
+   "word": "구한",
+   "start": 1.431,
+   "end": 1.632,
+   "aligned": true
+  },
+  {
+   "word": "영웅'",
+   "start": 1.713,
+   "end": 2.075,
+   "aligned": true
+  }
+ ]
+}

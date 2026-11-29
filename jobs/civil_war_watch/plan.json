@@ -1,0 +1,338 @@
+{
+  "title_lines": [
+    {
+      "text": "2만8천원 시계에",
+      "color": "yellow"
+    },
+    {
+      "text": "새겨진 전쟁 영웅",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "+ 2만8천원에 샀다는 말에 빵 터진 릭, 마지막엔 182만원을 내주게 됩니다 😂\n\n그런데 이 회중시계, 방송 뒤 이야기는 어떻게 됐을까요?\n\n손님 어맨다는 차고 세일에서 이 시계를 20달러(약 2만8천원)에 샀어요 ⌚\n그냥 멋있어 보여서 산 거래요.\n\n그런데 시계 뒷면에 손으로 새긴 글귀가 있었어요.\n'얼 버틀러, 영웅. 크로스키스에서 내 목숨을 구해 주었다. 로버트 M. 스콧'\n남북전쟁 때 목숨을 구해 준 전우에게 고마움을 담아 건넨 선물이었던 거예요.\n\n릭의 설명으로는 19세기에 줄 수 있는 가장 귀한 선물이 회중시계였대요.\n이 시계는 윌리엄 엘러리 제품인데, 링컨 대통령도 같은 회사(월섬) 시계를 들고 다녔다고 해요.\n\n크로스키스 전투는 남북전쟁 초기에 '스톤월' 잭슨 장군이 이끈 남부군이 싸운 전투예요 🎖️\n전문가 마크 설명으로는 남부군 약 5,800명, 북부군 11,000명 넘게 싸웠는데 북부군이 졌대요.\n\n전문가가 진품으로 본 이유는 이래요 🔍\n- 시계 만든 시기와 일련번호가 딱 맞는다\n- 글귀가 전부 손으로 새긴 것이다\n- 가짜를 만들 거면 게티즈버그 같은 유명한 전투를 골랐을 것\n다만 두 사람의 이름은 역사 기록에서 따로 찾지 못했대요.\n\n흥정은 이렇게 흘러갔어요 💸\n손님 2,000달러(약 280만원) → 릭 700달러(약 98만원)\n손님 1,800달러(약 252만원) → 릭 1,000달러(약 140만원)\n손님 1,500달러(약 210만원) → 릭 1,300달러(약 182만원)에서 악수!\n산 값의 65배를 받고 나간 셈이에요.\n\n결론: 차고 세일 물건도 뒷면은 꼭 뒤집어 보자.\n\n(※ 이 시계가 방송 뒤 다시 팔렸는지, 얼 버틀러와 로버트 스콧이 누구였는지는 확인된 기록을 찾지 못했어요. 방송 내용과 화면 설명 기준이에요. 1달러(약 1만 원) = 1,400원으로 계산했어요.)\n\n여러분이라면 182만원에 파실 건가요, 그냥 간직하실 건가요?\n\nP.S. 릭, 다음 차고 세일엔 저도 좀 데려가 주세요 🙏",
+  "upload": {
+    "title": "2만8천원 주고 산 회중시계, 뒷면 글귀 하나로 182만원?!",
+    "description": "차고 세일에서 산 낡은 회중시계 뒷면에 새겨진 남북전쟁 영웅의 이름! 전문가 판정과 흥정 결과는...? #전당포사나이들 #릭해리슨 #회중시계 #남북전쟁 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "회중시계",
+      "남북전쟁",
+      "앤티크",
+      "차고세일",
+      "레전드감정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "차고 세일 시계로 [big:yellow:280만원] 부른 손님",
+      "broll_t": 26.1,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 8,
+      "to_id": 10,
+      "subs": [
+        "@릭 얼마 주고 사셨어요?",
+        "{big} @손님 [yellow:2만8천원]",
+        "@릭 (빵 터짐)"
+      ],
+      "sfx": "ding/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 11,
+      "to_id": 11,
+      "drop_end_words": 1,
+      "subs": [
+        "@손님 그냥 [cyan:멋있어서] 샀어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그런데 뒷면에 [cyan:'내 목숨을 구한 영웅']",
+      "broll_t": 143.6,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/33029.mp4",
+          "t": 2.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 30,
+      "to_id": 30,
+      "subs": [
+        "@릭 [red:남북전쟁] 시계예요"
+      ],
+      "sfx": "surprise/375_Shocked4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 32,
+      "to_id": 33,
+      "skip_words": 1,
+      "subs": [
+        "@릭 이건 진짜 [orange:참전 용사]의",
+        "@릭 시계였어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "목숨을 구해 준 전우에게 준 선물이었다",
+      "broll_t": 96.7,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/39822.mp4",
+          "t": 3.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 45,
+      "to_id": 45,
+      "subs": [
+        "@릭 이런 건 [yellow:처음] 봐요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 58,
+      "to_id": 58,
+      "subs": [
+        "@릭 수집가들이 [cyan:줄을 설] 거예요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "역사 전문가를 불러 진짜인지 확인하는데",
+      "broll_t": 171.2,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/39779.mp4",
+          "t": 3.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 87,
+      "to_id": 87,
+      "subs": [
+        "@전문가 북군이 [yellow:11,000명] 넘었는데"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 88,
+      "to_id": 88,
+      "subs": [
+        "{big} @전문가 [red:북군이 졌죠]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 107,
+      "to_id": 107,
+      "subs": [
+        "@전문가 가짜면 [cyan:유명한 전투]를 썼겠죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 112,
+      "to_id": 112,
+      "subs": [
+        "{big} @전문가 [green:진품] 같아요"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭이 얼마 원하냐고 묻자",
+      "broll_t": 127.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 121,
+      "to_id": 121,
+      "subs": [
+        "{big} @손님 [yellow:280만원]이요"
+      ],
+      "sfx": "ding/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 122,
+      "to_id": 122,
+      "skip_words": 4,
+      "subs": [
+        "@릭 새겨진 두 사람은 [orange:무명]이에요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "릭 [yellow:98만원], 손님은 [yellow:252만원]",
+      "broll_t": 178.4,
+      "broll_id": 0,
+      "sfx": "pop/037_카툰 팝"
+    },
+    {
+      "type": "clip",
+      "from_id": 125,
+      "to_id": 126,
+      "subs": [
+        "@릭 전투가 지어낸 거면",
+        "@릭 글귀 값은 [yellow:56만원] 정도예요"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false,
+      "skip_words": 3,
+      "drop_end_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "다시 [yellow:140만원]과 [yellow:210만원] 줄다리기",
+      "broll_t": 109.6,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 131,
+      "to_id": 131,
+      "subs": [
+        "@릭 [yellow:182만원], 더는 못 줘요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 132,
+      "to_id": 132,
+      "subs": [
+        "{big} @손님 [green:182만원 콜]"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 136,
+      "to_id": 138,
+      "skip_words": 5,
+      "subs": [
+        "@손님 [yellow:182만원] 들고 가요",
+        "@손님 [pink:너무 신나요]",
+        "@손님 이보다 좋을 순 없죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "2만8천원 시계가 [yellow:182만원]으로",
+      "broll_t": 268.7,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "더 자세한 뒷이야기는 [yellow:고정댓글]에",
+      "broll_t": 4.8,
+      "broll_id": 0,
+      "sfx": null
+    }
+  ],
+  "framing": [
+    {
+      "from": 12.7,
+      "to": 13.7,
+      "cx": 0.4,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 29.9,
+      "to": 31.5,
+      "cx": 0.5,
+      "cy": 0.38,
+      "h": 0.78
+    },
+    {
+      "from": 75.5,
+      "to": 76.85,
+      "cx": 0.5,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 81.0,
+      "to": 81.85,
+      "cx": 0.46,
+      "cy": 0.45,
+      "h": 0.78
+    },
+    {
+      "from": 195.3,
+      "to": 201.0,
+      "cx": 0.3,
+      "cy": 0.37,
+      "h": 0.78
+    },
+    {
+      "from": 247.7,
+      "to": 250.9,
+      "cx": 0.25,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 4.7,
+      "to": 7.8,
+      "cx": 0.45,
+      "cy": 0.55,
+      "h": 1.0
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "다시 140만원과 210만원 줄다리기",
+ "words": [
+  {
+   "word": "다시",
+   "start": 0.02,
+   "end": 0.221,
+   "aligned": true
+  },
+  {
+   "word": "140만원과",
+   "start": 0.241,
+   "end": 1.103,
+   "aligned": true
+  },
+  {
+   "word": "210만원",
+   "start": 1.364,
+   "end": 1.825,
+   "aligned": true
+  },
+  {
+   "word": "줄다리기",
+   "start": 1.925,
+   "end": 2.306,
+   "aligned": true
+  }
+ ]
+}

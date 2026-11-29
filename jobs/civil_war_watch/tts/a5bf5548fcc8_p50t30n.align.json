@@ -1,0 +1,41 @@
+{
+ "text": "차고 세일 시계로 280만원 부른 손님",
+ "words": [
+  {
+   "word": "차고",
+   "start": 0.06,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "세일",
+   "start": 0.322,
+   "end": 0.483,
+   "aligned": true
+  },
+  {
+   "word": "시계로",
+   "start": 0.604,
+   "end": 0.826,
+   "aligned": true
+  },
+  {
+   "word": "280만원",
+   "start": 0.866,
+   "end": 1.571,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 1.631,
+   "end": 1.772,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 1.853,
+   "end": 2.034,
+   "aligned": true
+  }
+ ]
+}

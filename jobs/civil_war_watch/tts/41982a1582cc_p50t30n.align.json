@@ -1,0 +1,35 @@
+{
+ "text": "역사 전문가를 불러 진짜인지 확인하는데",
+ "words": [
+  {
+   "word": "역사",
+   "start": 0.04,
+   "end": 0.323,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.364,
+   "end": 0.848,
+   "aligned": true
+  },
+  {
+   "word": "불러",
+   "start": 0.949,
+   "end": 1.131,
+   "aligned": true
+  },
+  {
+   "word": "진짜인지",
+   "start": 1.252,
+   "end": 1.757,
+   "aligned": true
+  },
+  {
+   "word": "확인하는데",
+   "start": 1.858,
+   "end": 2.363,
+   "aligned": true
+  }
+ ]
+}

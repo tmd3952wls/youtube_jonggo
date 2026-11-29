@@ -1,0 +1,836 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 0.96,
+    "text": "What can I help you with?"
+  },
+  {
+    "id": 1,
+    "start": 0.96,
+    "end": 2.4,
+    "text": "I have a watch here."
+  },
+  {
+    "id": 2,
+    "start": 2.4,
+    "end": 3.44,
+    "text": "OK."
+  },
+  {
+    "id": 3,
+    "start": 3.44,
+    "end": 4.88,
+    "text": "Apparently it's an old watch."
+  },
+  {
+    "id": 4,
+    "start": 4.88,
+    "end": 5.76,
+    "text": "I hope so."
+  },
+  {
+    "id": 5,
+    "start": 5.76,
+    "end": 7.04,
+    "text": "Where did you get it?"
+  },
+  {
+    "id": 6,
+    "start": 7.04,
+    "end": 8.28,
+    "text": "A garage sale."
+  },
+  {
+    "id": 7,
+    "start": 8.28,
+    "end": 9.8,
+    "text": "Really cool watch."
+  },
+  {
+    "id": 8,
+    "start": 9.8,
+    "end": 11.96,
+    "text": "Do you mind me asking what you paid for it?"
+  },
+  {
+    "id": 9,
+    "start": 11.96,
+    "end": 12.84,
+    "text": "$20."
+  },
+  {
+    "id": 10,
+    "start": 12.84,
+    "end": 14.12,
+    "text": "Ha, ha, ha."
+  },
+  {
+    "id": 11,
+    "start": 30.0,
+    "end": 33.08,
+    "text": "I just discovered it and it looked cool, so."
+  },
+  {
+    "id": 12,
+    "start": 33.08,
+    "end": 35.08,
+    "text": "Well, I can tell you a little bit about it."
+  },
+  {
+    "id": 13,
+    "start": 35.08,
+    "end": 37.68,
+    "text": "It's a William Ellery."
+  },
+  {
+    "id": 14,
+    "start": 37.68,
+    "end": 40.0,
+    "text": "That's an American watch company that later became"
+  },
+  {
+    "id": 15,
+    "start": 40.0,
+    "end": 41.4,
+    "text": "Walton Watch Company."
+  },
+  {
+    "id": 16,
+    "start": 41.4,
+    "end": 43.88,
+    "text": "Abe Lincoln actually carried a Walton Watch."
+  },
+  {
+    "id": 17,
+    "start": 43.88,
+    "end": 47.07,
+    "text": "Wow."
+  },
+  {
+    "id": 18,
+    "start": 47.07,
+    "end": 50.23,
+    "text": "This is absolutely amazing back here."
+  },
+  {
+    "id": 19,
+    "start": 50.23,
+    "end": 54.87,
+    "text": "Earl Butler Hero saved my life at Cross Keys,"
+  },
+  {
+    "id": 20,
+    "start": 54.87,
+    "end": 56.19,
+    "text": "Robert M. Scott."
+  },
+  {
+    "id": 21,
+    "start": 56.19,
+    "end": 57.43,
+    "text": "That's, um..."
+  },
+  {
+    "id": 22,
+    "start": 57.43,
+    "end": 59.07,
+    "text": "Something good?"
+  },
+  {
+    "id": 23,
+    "start": 59.07,
+    "end": 60.07,
+    "text": "That is something good."
+  },
+  {
+    "id": 24,
+    "start": 60.07,
+    "end": 62.19,
+    "text": "assuming that's a civil war."
+  },
+  {
+    "id": 25,
+    "start": 62.19,
+    "end": 65.11,
+    "text": "The watch is probably 1870s, 1880s."
+  },
+  {
+    "id": 26,
+    "start": 65.11,
+    "end": 66.39,
+    "text": "Pretty easy to date them."
+  },
+  {
+    "id": 27,
+    "start": 66.39,
+    "end": 69.11,
+    "text": "First off, it's a key wine and a key set."
+  },
+  {
+    "id": 28,
+    "start": 69.11,
+    "end": 72.51,
+    "text": "By the 1890s, they were almost all going to stem wines."
+  },
+  {
+    "id": 29,
+    "start": 72.51,
+    "end": 75.67,
+    "text": "That would make it right around the right time period."
+  },
+  {
+    "id": 30,
+    "start": 75.67,
+    "end": 77.17,
+    "text": "It has to be the Civil War."
+  },
+  {
+    "id": 31,
+    "start": 77.17,
+    "end": 80.63,
+    "text": "You just increase the cool factor by like 10 times."
+  },
+  {
+    "id": 32,
+    "start": 80.63,
+    "end": 82.99,
+    "text": "Okay, because this actually belonged"
+  },
+  {
+    "id": 33,
+    "start": 82.99,
+    "end": 84.59,
+    "text": "to a Civil War veteran."
+  },
+  {
+    "id": 34,
+    "start": 84.59,
+    "end": 85.43,
+    "text": "Okay."
+  },
+  {
+    "id": 35,
+    "start": 85.43,
+    "end": 86.27,
+    "text": "Okay."
+  },
+  {
+    "id": 36,
+    "start": 86.27,
+    "end": 87.67,
+    "text": "That was given to that person"
+  },
+  {
+    "id": 37,
+    "start": 87.67,
+    "end": 89.43,
+    "text": "by another Civil War veteran."
+  },
+  {
+    "id": 38,
+    "start": 89.43,
+    "end": 90.35,
+    "text": "Okay."
+  },
+  {
+    "id": 39,
+    "start": 90.35,
+    "end": 92.59,
+    "text": "Who saved his life at cross keys,"
+  },
+  {
+    "id": 40,
+    "start": 92.59,
+    "end": 94.75,
+    "text": "which I'm assuming was a battle."
+  },
+  {
+    "id": 41,
+    "start": 94.75,
+    "end": 96.19,
+    "text": "One of the greatest gifts you could give"
+  },
+  {
+    "id": 42,
+    "start": 96.19,
+    "end": 98.67,
+    "text": "in the 19th century was a pocket watch."
+  },
+  {
+    "id": 43,
+    "start": 98.67,
+    "end": 100.63,
+    "text": "Imagine someone gave this to a friend"
+  },
+  {
+    "id": 44,
+    "start": 100.63,
+    "end": 102.91,
+    "text": "who saved his life during the Civil War."
+  },
+  {
+    "id": 45,
+    "start": 102.91,
+    "end": 105.35,
+    "text": "I have never seen anything like it."
+  },
+  {
+    "id": 46,
+    "start": 105.35,
+    "end": 106.67,
+    "text": "Do you know if it runs?"
+  },
+  {
+    "id": 47,
+    "start": 106.67,
+    "end": 110.52,
+    "text": "No."
+  },
+  {
+    "id": 48,
+    "start": 110.52,
+    "end": 114.04,
+    "text": "It's wanting to work, it's working."
+  },
+  {
+    "id": 49,
+    "start": 114.04,
+    "end": 115.52,
+    "text": "That's positive, right?"
+  },
+  {
+    "id": 50,
+    "start": 115.52,
+    "end": 117.92,
+    "text": "Yes, I mean, the great thing about this watch is"
+  },
+  {
+    "id": 51,
+    "start": 117.92,
+    "end": 120.9,
+    "text": "it's an amazing shape, it works great."
+  },
+  {
+    "id": 52,
+    "start": 120.9,
+    "end": 123.44,
+    "text": "The case is an amazing condition."
+  },
+  {
+    "id": 53,
+    "start": 123.44,
+    "end": 128.4,
+    "text": "We have a porcelain dial on it that doesn't have one crack."
+  },
+  {
+    "id": 54,
+    "start": 128.4,
+    "end": 130.8,
+    "text": "These things are notorious for cracking."
+  },
+  {
+    "id": 55,
+    "start": 130.8,
+    "end": 133.2,
+    "text": "There's a huge market for Civil War stuff."
+  },
+  {
+    "id": 56,
+    "start": 133.2,
+    "end": 134.8,
+    "text": "And a pocket watch in this condition"
+  },
+  {
+    "id": 57,
+    "start": 134.8,
+    "end": 138.12,
+    "text": "with engraving on the back could be worth a fortune."
+  },
+  {
+    "id": 58,
+    "start": 138.12,
+    "end": 141.8,
+    "text": "Collectors would line up out the door to buy this thing."
+  },
+  {
+    "id": 59,
+    "start": 141.8,
+    "end": 144.48,
+    "text": "I mean, this has got me really fascinated right here though."
+  },
+  {
+    "id": 60,
+    "start": 144.48,
+    "end": 146.92,
+    "text": "I'd really like to find out who these people are."
+  },
+  {
+    "id": 61,
+    "start": 146.92,
+    "end": 149.16,
+    "text": "These could be important people from the battle."
+  },
+  {
+    "id": 62,
+    "start": 149.16,
+    "end": 150.0,
+    "text": "OK."
+  },
+  {
+    "id": 63,
+    "start": 150.0,
+    "end": 152.02,
+    "text": "I'd like to find out more about the battle."
+  },
+  {
+    "id": 64,
+    "start": 152.02,
+    "end": 153.82,
+    "text": "I have a buddy who knows just about everything"
+  },
+  {
+    "id": 65,
+    "start": 153.82,
+    "end": 155.52,
+    "text": "we risked to know about the Civil War."
+  },
+  {
+    "id": 66,
+    "start": 155.52,
+    "end": 156.56,
+    "text": "There's something special here."
+  },
+  {
+    "id": 67,
+    "start": 156.56,
+    "end": 157.68,
+    "text": "You might have a lot more money."
+  },
+  {
+    "id": 68,
+    "start": 157.68,
+    "end": 158.72,
+    "text": "OK. All right?"
+  },
+  {
+    "id": 69,
+    "start": 158.72,
+    "end": 159.62,
+    "text": "I'll be right back."
+  },
+  {
+    "id": 70,
+    "start": 159.62,
+    "end": 160.52,
+    "text": "Thanks."
+  },
+  {
+    "id": 71,
+    "start": 160.52,
+    "end": 161.96,
+    "text": "Since he's calling in the expert,"
+  },
+  {
+    "id": 72,
+    "start": 161.96,
+    "end": 163.72,
+    "text": "that must mean something good."
+  },
+  {
+    "id": 73,
+    "start": 163.72,
+    "end": 164.56,
+    "text": "I hope so, anyway."
+  },
+  {
+    "id": 74,
+    "start": 164.56,
+    "end": 165.36,
+    "text": "How you doing?"
+  },
+  {
+    "id": 75,
+    "start": 165.36,
+    "end": 166.36,
+    "text": "Mark, how's it going?"
+  },
+  {
+    "id": 76,
+    "start": 166.36,
+    "end": 167.64,
+    "text": "Doing all right."
+  },
+  {
+    "id": 77,
+    "start": 167.64,
+    "end": 169.0,
+    "text": "The guys normally call me down here"
+  },
+  {
+    "id": 78,
+    "start": 169.0,
+    "end": 172.2,
+    "text": "when they've got an historical artifact."
+  },
+  {
+    "id": 79,
+    "start": 172.2,
+    "end": 173.84,
+    "text": "I have this watch here, and the engraving"
+  },
+  {
+    "id": 80,
+    "start": 173.84,
+    "end": 176.68,
+    "text": "says that it's from the Battle of Cross Keys."
+  },
+  {
+    "id": 81,
+    "start": 176.68,
+    "end": 179.88,
+    "text": "The Battle of Cross Keys is an interesting one."
+  },
+  {
+    "id": 82,
+    "start": 179.88,
+    "end": 182.08,
+    "text": "This was early on in the Civil War."
+  },
+  {
+    "id": 83,
+    "start": 182.08,
+    "end": 183.68,
+    "text": "And this was Stonewall Jackson,"
+  },
+  {
+    "id": 84,
+    "start": 183.68,
+    "end": 186.92,
+    "text": "one of the best-known generals on the southern side."
+  },
+  {
+    "id": 85,
+    "start": 186.92,
+    "end": 191.0,
+    "text": "And Cross Keys was one of the battles with Union forces."
+  },
+  {
+    "id": 86,
+    "start": 191.0,
+    "end": 195.56,
+    "text": "And the Confederates had about 5,800 men in this battle."
+  },
+  {
+    "id": 87,
+    "start": 195.56,
+    "end": 199.6,
+    "text": "The Union side had over 11,000 men in this battle."
+  },
+  {
+    "id": 88,
+    "start": 199.6,
+    "end": 202.87,
+    "text": "And the Union lost."
+  },
+  {
+    "id": 89,
+    "start": 202.87,
+    "end": 204.71,
+    "text": "Were you able to find out anything about those names"
+  },
+  {
+    "id": 90,
+    "start": 204.71,
+    "end": 205.55,
+    "text": "or anything like that?"
+  },
+  {
+    "id": 91,
+    "start": 205.55,
+    "end": 211.93,
+    "text": "Well, there are a number of Robert M. Scott's out there."
+  },
+  {
+    "id": 92,
+    "start": 211.93,
+    "end": 214.65,
+    "text": "There are a number of Earl Butler's out there."
+  },
+  {
+    "id": 93,
+    "start": 214.65,
+    "end": 217.93,
+    "text": "They don't show up in the historic record individually"
+  },
+  {
+    "id": 94,
+    "start": 217.93,
+    "end": 220.8,
+    "text": "that I could find."
+  },
+  {
+    "id": 95,
+    "start": 220.8,
+    "end": 222.16,
+    "text": "I mean, the watch is really cool."
+  },
+  {
+    "id": 96,
+    "start": 222.16,
+    "end": 224.2,
+    "text": "I mean, it seems like it's from the right time period"
+  },
+  {
+    "id": 97,
+    "start": 224.2,
+    "end": 225.12,
+    "text": "and everything like that."
+  },
+  {
+    "id": 98,
+    "start": 225.12,
+    "end": 226.64,
+    "text": "Do you think it's legit?"
+  },
+  {
+    "id": 99,
+    "start": 226.64,
+    "end": 229.16,
+    "text": "OK, do you mind if I take a closer look at it?"
+  },
+  {
+    "id": 100,
+    "start": 229.16,
+    "end": 229.84,
+    "text": "Please."
+  },
+  {
+    "id": 101,
+    "start": 229.84,
+    "end": 235.02,
+    "text": "OK."
+  },
+  {
+    "id": 102,
+    "start": 235.02,
+    "end": 236.06,
+    "text": "Oh, yeah."
+  },
+  {
+    "id": 103,
+    "start": 236.06,
+    "end": 239.7,
+    "text": "The time period would be probably the late 1880s."
+  },
+  {
+    "id": 104,
+    "start": 239.7,
+    "end": 242.42,
+    "text": "So the name on it and the serial number both fit."
+  },
+  {
+    "id": 105,
+    "start": 242.42,
+    "end": 244.94,
+    "text": "That's all good."
+  },
+  {
+    "id": 106,
+    "start": 244.94,
+    "end": 247.7,
+    "text": "And if you were going to fake a piece like this,"
+  },
+  {
+    "id": 107,
+    "start": 247.7,
+    "end": 250.86,
+    "text": "you would pick a battle that everybody's heard of."
+  },
+  {
+    "id": 108,
+    "start": 250.86,
+    "end": 252.9,
+    "text": "You know, it'd be, thanks for saving my life"
+  },
+  {
+    "id": 109,
+    "start": 252.9,
+    "end": 255.3,
+    "text": "at Gettysburg or something."
+  },
+  {
+    "id": 110,
+    "start": 255.3,
+    "end": 257.94,
+    "text": "And that the engraving is all hand done."
+  },
+  {
+    "id": 111,
+    "start": 257.94,
+    "end": 265.41,
+    "text": "In looking at it, I think that this is,"
+  },
+  {
+    "id": 112,
+    "start": 265.41,
+    "end": 267.65,
+    "text": "this appears to be correct to me."
+  },
+  {
+    "id": 113,
+    "start": 267.65,
+    "end": 271.77,
+    "text": "I think it's a very nice memorial from the Civil War."
+  },
+  {
+    "id": 114,
+    "start": 271.77,
+    "end": 274.37,
+    "text": "This is somebody in postwar years"
+  },
+  {
+    "id": 115,
+    "start": 274.37,
+    "end": 276.89,
+    "text": "who said, I want to say thank you."
+  },
+  {
+    "id": 116,
+    "start": 276.89,
+    "end": 277.85,
+    "text": "Hopefully that helps."
+  },
+  {
+    "id": 117,
+    "start": 277.85,
+    "end": 278.65,
+    "text": "Thanks, man."
+  },
+  {
+    "id": 118,
+    "start": 278.65,
+    "end": 279.55,
+    "text": "Not a problem."
+  },
+  {
+    "id": 119,
+    "start": 279.55,
+    "end": 283.23,
+    "text": "Thank you very much."
+  },
+  {
+    "id": 120,
+    "start": 283.23,
+    "end": 284.83,
+    "text": "What do you want for it?"
+  },
+  {
+    "id": 121,
+    "start": 284.83,
+    "end": 286.95,
+    "text": "$2,000."
+  },
+  {
+    "id": 122,
+    "start": 286.95,
+    "end": 290.71,
+    "text": "I mean, the two people on there are really not known."
+  },
+  {
+    "id": 123,
+    "start": 290.71,
+    "end": 293.83,
+    "text": "So $700."
+  },
+  {
+    "id": 124,
+    "start": 293.83,
+    "end": 296.95,
+    "text": "But the battle's known, $1,800."
+  },
+  {
+    "id": 125,
+    "start": 296.95,
+    "end": 298.43,
+    "text": "If it didn't happen, that engraving on it"
+  },
+  {
+    "id": 126,
+    "start": 298.43,
+    "end": 301.59,
+    "text": "is literally worth $400 or $500."
+  },
+  {
+    "id": 127,
+    "start": 301.59,
+    "end": 303.87,
+    "text": "Let me give you $1,000 for it."
+  },
+  {
+    "id": 128,
+    "start": 303.87,
+    "end": 306.27,
+    "text": "Come on, you're going to make a profit either way."
+  },
+  {
+    "id": 129,
+    "start": 306.27,
+    "end": 307.99,
+    "text": "How about $15?"
+  },
+  {
+    "id": 130,
+    "start": 307.99,
+    "end": 311.35,
+    "text": "I just don't know what I'm gonna get out of it."
+  },
+  {
+    "id": 131,
+    "start": 311.35,
+    "end": 316.67,
+    "text": "I'll go $1,300, not a dime more."
+  },
+  {
+    "id": 132,
+    "start": 316.67,
+    "end": 317.91,
+    "text": "$1,300 will work."
+  },
+  {
+    "id": 133,
+    "start": 317.91,
+    "end": 318.87,
+    "text": "OK, $1,300."
+  },
+  {
+    "id": 134,
+    "start": 318.87,
+    "end": 320.19,
+    "text": "I'll meet you right up front over there."
+  },
+  {
+    "id": 135,
+    "start": 320.19,
+    "end": 321.51,
+    "text": "All right, thanks."
+  },
+  {
+    "id": 136,
+    "start": 321.51,
+    "end": 324.67,
+    "text": "Bought it for $20, and I'm walking out with $1,300."
+  },
+  {
+    "id": 137,
+    "start": 324.67,
+    "end": 325.55,
+    "text": "I'm ecstatic."
+  },
+  {
+    "id": 138,
+    "start": 325.55,
+    "end": 327.59,
+    "text": "I couldn't be happier."
+  }
+]

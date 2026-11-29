@@ -1,0 +1,23 @@
+{
+ "text": "2만8천원 시계가 182만원으로",
+ "words": [
+  {
+   "word": "2만8천원",
+   "start": 0.06,
+   "end": 0.645,
+   "aligned": true
+  },
+  {
+   "word": "시계가",
+   "start": 0.746,
+   "end": 1.049,
+   "aligned": true
+  },
+  {
+   "word": "182만원으로",
+   "start": 1.129,
+   "end": 2.057,
+   "aligned": true
+  }
+ ]
+}

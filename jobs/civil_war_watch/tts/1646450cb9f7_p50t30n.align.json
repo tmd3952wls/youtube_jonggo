@@ -1,0 +1,29 @@
+{
+ "text": "릭 98만원, 손님은 252만원",
+ "words": [
+  {
+   "word": "릭",
+   "start": 0.04,
+   "end": 0.121,
+   "aligned": true
+  },
+  {
+   "word": "98만원,",
+   "start": 0.202,
+   "end": 0.787,
+   "aligned": true
+  },
+  {
+   "word": "손님은",
+   "start": 0.888,
+   "end": 1.19,
+   "aligned": true
+  },
+  {
+   "word": "252만원",
+   "start": 1.251,
+   "end": 1.917,
+   "aligned": true
+  }
+ ]
+}

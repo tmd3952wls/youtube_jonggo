@@ -1,0 +1,29 @@
+{
+ "text": "릭이 얼마 원하냐고 묻자",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.02,
+   "end": 0.202,
+   "aligned": true
+  },
+  {
+   "word": "얼마",
+   "start": 0.242,
+   "end": 0.484,
+   "aligned": true
+  },
+  {
+   "word": "원하냐고",
+   "start": 0.544,
+   "end": 0.927,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 1.008,
+   "end": 1.169,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "목숨을 구해 준 전우에게 준 선물이었다",
+ "words": [
+  {
+   "word": "목숨을",
+   "start": 0.081,
+   "end": 0.444,
+   "aligned": true
+  },
+  {
+   "word": "구해",
+   "start": 0.565,
+   "end": 0.727,
+   "aligned": true
+  },
+  {
+   "word": "준",
+   "start": 0.808,
+   "end": 0.889,
+   "aligned": true
+  },
+  {
+   "word": "전우에게",
+   "start": 0.969,
+   "end": 1.353,
+   "aligned": true
+  },
+  {
+   "word": "준",
+   "start": 1.434,
+   "end": 1.515,
+   "aligned": true
+  },
+  {
+   "word": "선물이었다",
+   "start": 1.616,
+   "end": 2.343,
+   "aligned": true
+  }
+ ]
+}
