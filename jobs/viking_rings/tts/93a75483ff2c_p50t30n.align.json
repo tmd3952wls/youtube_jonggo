@@ -1,0 +1,47 @@
+{
+ "text": "1,200년 동안 땅속에 묻혀 있던 9세기 반지라는데",
+ "words": [
+  {
+   "word": "1,200년",
+   "start": 0.181,
+   "end": 0.625,
+   "aligned": true
+  },
+  {
+   "word": "동안",
+   "start": 0.705,
+   "end": 0.866,
+   "aligned": true
+  },
+  {
+   "word": "땅속에",
+   "start": 0.947,
+   "end": 1.31,
+   "aligned": true
+  },
+  {
+   "word": "묻혀",
+   "start": 1.39,
+   "end": 1.632,
+   "aligned": true
+  },
+  {
+   "word": "있던",
+   "start": 1.652,
+   "end": 1.854,
+   "aligned": true
+  },
+  {
+   "word": "9세기",
+   "start": 1.954,
+   "end": 2.277,
+   "aligned": true
+  },
+  {
+   "word": "반지라는데",
+   "start": 2.337,
+   "end": 2.861,
+   "aligned": true
+  }
+ ]
+}

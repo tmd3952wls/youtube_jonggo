@@ -1,0 +1,47 @@
+{
+ "text": "바이킹 금반지 다섯 개로 2,380만원 부른 손님",
+ "words": [
+  {
+   "word": "바이킹",
+   "start": 0.02,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "금반지",
+   "start": 0.403,
+   "end": 0.805,
+   "aligned": true
+  },
+  {
+   "word": "다섯",
+   "start": 0.865,
+   "end": 1.067,
+   "aligned": true
+  },
+  {
+   "word": "개로",
+   "start": 1.167,
+   "end": 1.328,
+   "aligned": true
+  },
+  {
+   "word": "2,380만원",
+   "start": 1.369,
+   "end": 2.435,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 2.516,
+   "end": 2.657,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 2.717,
+   "end": 2.898,
+   "aligned": true
+  }
+ ]
+}

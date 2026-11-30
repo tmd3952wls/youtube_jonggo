@@ -1,0 +1,29 @@
+{
+ "text": "손님 1,680만원, 릭은 1,400만원",
+ "words": [
+  {
+   "word": "손님",
+   "start": 0.04,
+   "end": 0.444,
+   "aligned": true
+  },
+  {
+   "word": "1,680만원,",
+   "start": 0.504,
+   "end": 1.27,
+   "aligned": true
+  },
+  {
+   "word": "릭은",
+   "start": 1.452,
+   "end": 1.633,
+   "aligned": true
+  },
+  {
+   "word": "1,400만원",
+   "start": 1.815,
+   "end": 2.259,
+   "aligned": true
+  }
+ ]
+}

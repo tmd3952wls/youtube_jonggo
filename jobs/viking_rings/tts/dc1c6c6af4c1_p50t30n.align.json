@@ -1,0 +1,29 @@
+{
+ "text": "감정사가 주인장 릭을 불렀다",
+ "words": [
+  {
+   "word": "감정사가",
+   "start": 0.06,
+   "end": 0.564,
+   "aligned": true
+  },
+  {
+   "word": "주인장",
+   "start": 0.664,
+   "end": 0.946,
+   "aligned": true
+  },
+  {
+   "word": "릭을",
+   "start": 0.987,
+   "end": 1.148,
+   "aligned": true
+  },
+  {
+   "word": "불렀다",
+   "start": 1.228,
+   "end": 1.671,
+   "aligned": true
+  }
+ ]
+}

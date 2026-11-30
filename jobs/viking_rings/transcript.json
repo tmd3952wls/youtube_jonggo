@@ -1,0 +1,914 @@
+[
+  {
+    "id": 0,
+    "start": 0.3,
+    "end": 1.3,
+    "text": "Hey, how's it going?"
+  },
+  {
+    "id": 1,
+    "start": 1.3,
+    "end": 2.3,
+    "text": "Good. How are you?"
+  },
+  {
+    "id": 2,
+    "start": 2.3,
+    "end": 3.3,
+    "text": "Good."
+  },
+  {
+    "id": 3,
+    "start": 3.3,
+    "end": 4.3,
+    "text": "What do you think you have here?"
+  },
+  {
+    "id": 4,
+    "start": 4.3,
+    "end": 7.3,
+    "text": "I believe I have five original Viking gold rings"
+  },
+  {
+    "id": 5,
+    "start": 7.3,
+    "end": 9.3,
+    "text": "from the 9th century."
+  },
+  {
+    "id": 6,
+    "start": 9.3,
+    "end": 10.3,
+    "text": "Wow."
+  },
+  {
+    "id": 7,
+    "start": 10.3,
+    "end": 11.3,
+    "text": "They are beautiful."
+  },
+  {
+    "id": 8,
+    "start": 11.3,
+    "end": 12.3,
+    "text": "Thank you."
+  },
+  {
+    "id": 9,
+    "start": 12.3,
+    "end": 13.3,
+    "text": "Where by chance did you get these?"
+  },
+  {
+    "id": 10,
+    "start": 13.3,
+    "end": 16.3,
+    "text": "I got these from an online ancient jewelry dealer"
+  },
+  {
+    "id": 11,
+    "start": 16.3,
+    "end": 17.3,
+    "text": "in the United Kingdom."
+  },
+  {
+    "id": 12,
+    "start": 17.3,
+    "end": 20.3,
+    "text": "Supposedly, these were underground for more than 1200 years,"
+  },
+  {
+    "id": 13,
+    "start": 20.3,
+    "end": 21.3,
+    "text": "and I'm really hoping they're legit."
+  },
+  {
+    "id": 14,
+    "start": 21.3,
+    "end": 24.3,
+    "text": "But I'm going to take a look at them."
+  },
+  {
+    "id": 15,
+    "start": 24.3,
+    "end": 27.3,
+    "text": "The Vikings started raiding Britain"
+  },
+  {
+    "id": 16,
+    "start": 27.3,
+    "end": 30.54,
+    "text": "around the end of the eighth century,"
+  },
+  {
+    "id": 17,
+    "start": 30.54,
+    "end": 33.86,
+    "text": "and they just plundered the living heck out of it."
+  },
+  {
+    "id": 18,
+    "start": 33.86,
+    "end": 35.46,
+    "text": "If you were a warrior and you were"
+  },
+  {
+    "id": 19,
+    "start": 35.46,
+    "end": 37.5,
+    "text": "on one of these raiding ships, then"
+  },
+  {
+    "id": 20,
+    "start": 37.5,
+    "end": 39.62,
+    "text": "you were paid in gold and silver."
+  },
+  {
+    "id": 21,
+    "start": 39.62,
+    "end": 42.86,
+    "text": "So if you were on a raiding party that happened to hip,"
+  },
+  {
+    "id": 22,
+    "start": 42.86,
+    "end": 46.58,
+    "text": "a very rich abbey, and they had large quantities of gold"
+  },
+  {
+    "id": 23,
+    "start": 46.58,
+    "end": 49.34,
+    "text": "and silver, that would be split amongst the crew."
+  },
+  {
+    "id": 24,
+    "start": 49.34,
+    "end": 50.94,
+    "text": "They'd take the gold, the silver,"
+  },
+  {
+    "id": 25,
+    "start": 50.94,
+    "end": 52.34,
+    "text": "and they would melt them down,"
+  },
+  {
+    "id": 26,
+    "start": 52.34,
+    "end": 55.06,
+    "text": "and they would turn them into jewelry."
+  },
+  {
+    "id": 27,
+    "start": 55.06,
+    "end": 58.02,
+    "text": "And a lot of times those would be placed in the tombs"
+  },
+  {
+    "id": 28,
+    "start": 58.02,
+    "end": 59.34,
+    "text": "when they were buried,"
+  },
+  {
+    "id": 29,
+    "start": 59.34,
+    "end": 61.5,
+    "text": "because they no longer needed the wealth"
+  },
+  {
+    "id": 30,
+    "start": 61.5,
+    "end": 64.38,
+    "text": "and it went into the tombs."
+  },
+  {
+    "id": 31,
+    "start": 64.38,
+    "end": 65.38,
+    "text": "May I take a look?"
+  },
+  {
+    "id": 32,
+    "start": 65.38,
+    "end": 66.22,
+    "text": "Absolutely, yep."
+  },
+  {
+    "id": 33,
+    "start": 66.22,
+    "end": 68.1,
+    "text": "So I gotta start with this guy."
+  },
+  {
+    "id": 34,
+    "start": 68.1,
+    "end": 69.2,
+    "text": "That's a beast."
+  },
+  {
+    "id": 35,
+    "start": 70.5,
+    "end": 73.82,
+    "text": "So twisted with little granules."
+  },
+  {
+    "id": 36,
+    "start": 73.82,
+    "end": 76.18,
+    "text": "So beautiful, not designed."
+  },
+  {
+    "id": 37,
+    "start": 76.18,
+    "end": 78.78,
+    "text": "This style, very uncommon."
+  },
+  {
+    "id": 38,
+    "start": 78.78,
+    "end": 80.5,
+    "text": "And one of the things I look for,"
+  },
+  {
+    "id": 39,
+    "start": 80.5,
+    "end": 83.98,
+    "text": "if it looks new, it probably is."
+  },
+  {
+    "id": 40,
+    "start": 83.98,
+    "end": 88.42,
+    "text": "And there are a lot of fakes of Viking jewelry."
+  },
+  {
+    "id": 41,
+    "start": 88.42,
+    "end": 90.62,
+    "text": "Yeah, this has a great surface and a little bit"
+  },
+  {
+    "id": 42,
+    "start": 90.62,
+    "end": 94.14,
+    "text": "of original deposits in some of the crevices."
+  },
+  {
+    "id": 43,
+    "start": 94.14,
+    "end": 95.9,
+    "text": "So is that the dirt that's still on the rings?"
+  },
+  {
+    "id": 44,
+    "start": 95.9,
+    "end": 96.22,
+    "text": "Yeah."
+  },
+  {
+    "id": 45,
+    "start": 96.22,
+    "end": 96.62,
+    "text": "OK."
+  },
+  {
+    "id": 46,
+    "start": 96.62,
+    "end": 98.14,
+    "text": "Yeah, from being in the ground."
+  },
+  {
+    "id": 47,
+    "start": 98.14,
+    "end": 99.1,
+    "text": "Right."
+  },
+  {
+    "id": 48,
+    "start": 99.1,
+    "end": 101.74,
+    "text": "Sometimes I look to see if there's too much deposit."
+  },
+  {
+    "id": 49,
+    "start": 101.74,
+    "end": 102.5,
+    "text": "Right."
+  },
+  {
+    "id": 50,
+    "start": 102.5,
+    "end": 108.02,
+    "text": "Because fakers will take dirt and literally glue it in."
+  },
+  {
+    "id": 51,
+    "start": 108.02,
+    "end": 108.74,
+    "text": "Looks great."
+  },
+  {
+    "id": 52,
+    "start": 108.74,
+    "end": 110.98,
+    "text": "The surface is perfect."
+  },
+  {
+    "id": 53,
+    "start": 110.98,
+    "end": 112.9,
+    "text": "So when I look at these, these"
+  },
+  {
+    "id": 54,
+    "start": 112.9,
+    "end": 115.6,
+    "text": "There are all styles and motifs that I've seen"
+  },
+  {
+    "id": 55,
+    "start": 115.6,
+    "end": 118.86,
+    "text": "in other Viking jewelry and all are consistent"
+  },
+  {
+    "id": 56,
+    "start": 118.86,
+    "end": 121.1,
+    "text": "with what I'd want to see."
+  },
+  {
+    "id": 57,
+    "start": 121.1,
+    "end": 122.98,
+    "text": "I'm assuming you would like to sell these?"
+  },
+  {
+    "id": 58,
+    "start": 122.98,
+    "end": 124.94,
+    "text": "Yeah, I would hope on selling them today."
+  },
+  {
+    "id": 59,
+    "start": 124.94,
+    "end": 126.22,
+    "text": "Did you have a price in mind?"
+  },
+  {
+    "id": 60,
+    "start": 126.22,
+    "end": 127.02,
+    "text": "I do."
+  },
+  {
+    "id": 61,
+    "start": 127.02,
+    "end": 130.8,
+    "text": "I'm asking $17,000."
+  },
+  {
+    "id": 62,
+    "start": 130.8,
+    "end": 133.04,
+    "text": "I think what we should do, perhaps,"
+  },
+  {
+    "id": 63,
+    "start": 133.04,
+    "end": 135.4,
+    "text": "I've got my trusty XRF gun."
+  },
+  {
+    "id": 64,
+    "start": 135.4,
+    "end": 138.76,
+    "text": "And what I'm looking for, the analysis of weights"
+  },
+  {
+    "id": 65,
+    "start": 138.76,
+    "end": 140.6,
+    "text": "and purity of these."
+  },
+  {
+    "id": 66,
+    "start": 140.6,
+    "end": 142.72,
+    "text": "And maybe I should get Rick and we"
+  },
+  {
+    "id": 67,
+    "start": 142.72,
+    "end": 144.28,
+    "text": "Can you discuss a little bit further?"
+  },
+  {
+    "id": 68,
+    "start": 144.28,
+    "end": 144.96,
+    "text": "Absolutely, yeah."
+  },
+  {
+    "id": 69,
+    "start": 144.96,
+    "end": 145.76,
+    "text": "Sounds like a plan."
+  },
+  {
+    "id": 70,
+    "start": 145.76,
+    "end": 146.6,
+    "text": "I'll be right back."
+  },
+  {
+    "id": 71,
+    "start": 146.6,
+    "end": 146.88,
+    "text": "Great."
+  },
+  {
+    "id": 72,
+    "start": 146.88,
+    "end": 147.28,
+    "text": "Thank you."
+  },
+  {
+    "id": 73,
+    "start": 147.28,
+    "end": 148.8,
+    "text": "All right."
+  },
+  {
+    "id": 74,
+    "start": 148.8,
+    "end": 149.2,
+    "text": "Here's the man."
+  },
+  {
+    "id": 75,
+    "start": 149.2,
+    "end": 149.8,
+    "text": "How's it going?"
+  },
+  {
+    "id": 76,
+    "start": 149.8,
+    "end": 150.36,
+    "text": "How's it going?"
+  },
+  {
+    "id": 77,
+    "start": 150.36,
+    "end": 151.08,
+    "text": "Skyler."
+  },
+  {
+    "id": 78,
+    "start": 151.08,
+    "end": 151.28,
+    "text": "Rick."
+  },
+  {
+    "id": 79,
+    "start": 151.28,
+    "end": 151.88,
+    "text": "Nice to meet you."
+  },
+  {
+    "id": 80,
+    "start": 151.88,
+    "end": 153.68,
+    "text": "That is really, really cool."
+  },
+  {
+    "id": 81,
+    "start": 153.68,
+    "end": 155.4,
+    "text": "A man of your taste."
+  },
+  {
+    "id": 82,
+    "start": 155.4,
+    "end": 156.64,
+    "text": "This is a Viking bracelet."
+  },
+  {
+    "id": 83,
+    "start": 156.64,
+    "end": 157.2,
+    "text": "Beautiful."
+  },
+  {
+    "id": 84,
+    "start": 157.2,
+    "end": 159.16,
+    "text": "Would want to see these."
+  },
+  {
+    "id": 85,
+    "start": 159.16,
+    "end": 159.56,
+    "text": "Yeah."
+  },
+  {
+    "id": 86,
+    "start": 159.56,
+    "end": 161.04,
+    "text": "What do you think these are?"
+  },
+  {
+    "id": 87,
+    "start": 161.04,
+    "end": 164.2,
+    "text": "Somewhere between the eighth and 11th century."
+  },
+  {
+    "id": 88,
+    "start": 164.2,
+    "end": 165.84,
+    "text": "OK."
+  },
+  {
+    "id": 89,
+    "start": 165.84,
+    "end": 169.96,
+    "text": "Most people got a planting season and a harvest season."
+  },
+  {
+    "id": 90,
+    "start": 169.96,
+    "end": 173.98,
+    "text": "The Vikings literally had a raiding season."
+  },
+  {
+    "id": 91,
+    "start": 173.98,
+    "end": 176.98,
+    "text": "They would either go to the coast of England, Scotland."
+  },
+  {
+    "id": 92,
+    "start": 176.98,
+    "end": 179.74,
+    "text": "Eventually they were going to the west coast of Ireland,"
+  },
+  {
+    "id": 93,
+    "start": 179.74,
+    "end": 182.34,
+    "text": "all around Europe, and they would take the gold."
+  },
+  {
+    "id": 94,
+    "start": 182.34,
+    "end": 185.94,
+    "text": "But crazy things, they didn't have a monetary system."
+  },
+  {
+    "id": 95,
+    "start": 185.94,
+    "end": 187.74,
+    "text": "They still used the barter system."
+  },
+  {
+    "id": 96,
+    "start": 187.74,
+    "end": 189.86,
+    "text": "So when they got gold, they either"
+  },
+  {
+    "id": 97,
+    "start": 189.86,
+    "end": 191.94,
+    "text": "turned it into jewelry and wore it,"
+  },
+  {
+    "id": 98,
+    "start": 191.94,
+    "end": 193.94,
+    "text": "or they just traded it for something else."
+  },
+  {
+    "id": 99,
+    "start": 193.94,
+    "end": 196.1,
+    "text": "The mindset of money was not with them."
+  },
+  {
+    "id": 100,
+    "start": 196.1,
+    "end": 198.54,
+    "text": "So there was a lot of Viking gold jewelry."
+  },
+  {
+    "id": 101,
+    "start": 199.96,
+    "end": 202.8,
+    "text": "I really like them. They're cool."
+  },
+  {
+    "id": 102,
+    "start": 202.8,
+    "end": 205.0,
+    "text": "None of them fit me."
+  },
+  {
+    "id": 103,
+    "start": 205.0,
+    "end": 208.04,
+    "text": "But it's like the style from back then."
+  },
+  {
+    "id": 104,
+    "start": 208.04,
+    "end": 209.64,
+    "text": "Um, are they real?"
+  },
+  {
+    "id": 105,
+    "start": 209.64,
+    "end": 212.48,
+    "text": "I believe so. I have not X or F tested them,"
+  },
+  {
+    "id": 106,
+    "start": 212.48,
+    "end": 215.52,
+    "text": "but everything I see looks great."
+  },
+  {
+    "id": 107,
+    "start": 215.52,
+    "end": 217.08,
+    "text": "All right, do you have your trusty gun?"
+  },
+  {
+    "id": 108,
+    "start": 217.08,
+    "end": 220.08,
+    "text": "Don't go anywhere without it."
+  },
+  {
+    "id": 109,
+    "start": 220.08,
+    "end": 222.68,
+    "text": "Okay, so let's test them real quick."
+  },
+  {
+    "id": 110,
+    "start": 222.68,
+    "end": 225.88,
+    "text": "I'm gonna put a little zappage of X-ray into them."
+  },
+  {
+    "id": 111,
+    "start": 225.88,
+    "end": 227.12,
+    "text": "Yeah, absolutely."
+  },
+  {
+    "id": 112,
+    "start": 227.12,
+    "end": 231.08,
+    "text": "So what I'm looking at is gold, silver, copper, iron."
+  },
+  {
+    "id": 113,
+    "start": 231.08,
+    "end": 233.04,
+    "text": "And if we see other elements, is that a problem?"
+  },
+  {
+    "id": 114,
+    "start": 233.04,
+    "end": 233.76,
+    "text": "It is."
+  },
+  {
+    "id": 115,
+    "start": 233.76,
+    "end": 236.4,
+    "text": "Or too much of other elements."
+  },
+  {
+    "id": 116,
+    "start": 236.4,
+    "end": 243.24,
+    "text": "So this is showing me 96.83% gold, 2% silver,"
+  },
+  {
+    "id": 117,
+    "start": 243.24,
+    "end": 246.68,
+    "text": "then less than a percent of both iron and copper."
+  },
+  {
+    "id": 118,
+    "start": 246.68,
+    "end": 251.8,
+    "text": "So I would place this probably in the 11th century"
+  },
+  {
+    "id": 119,
+    "start": 251.8,
+    "end": 255.36,
+    "text": "when gold was a higher percentage"
+  },
+  {
+    "id": 120,
+    "start": 255.36,
+    "end": 256.84,
+    "text": "than it was in the 8th."
+  },
+  {
+    "id": 121,
+    "start": 256.84,
+    "end": 258.84,
+    "text": "All right, so what do you think I could sell it for?"
+  },
+  {
+    "id": 122,
+    "start": 258.84,
+    "end": 260.84,
+    "text": "I think you'd be around $12,500."
+  },
+  {
+    "id": 123,
+    "start": 260.84,
+    "end": 261.84,
+    "text": "$12,500."
+  },
+  {
+    "id": 124,
+    "start": 261.84,
+    "end": 262.84,
+    "text": "I think so."
+  },
+  {
+    "id": 125,
+    "start": 262.84,
+    "end": 264.84,
+    "text": "All right, thanks, man."
+  },
+  {
+    "id": 126,
+    "start": 264.84,
+    "end": 265.84,
+    "text": "Always a pleasure."
+  },
+  {
+    "id": 127,
+    "start": 265.84,
+    "end": 267.84,
+    "text": "Thanks for business."
+  },
+  {
+    "id": 128,
+    "start": 267.84,
+    "end": 269.84,
+    "text": "Pleasure."
+  },
+  {
+    "id": 129,
+    "start": 269.84,
+    "end": 270.84,
+    "text": "All right, so a big question."
+  },
+  {
+    "id": 130,
+    "start": 270.84,
+    "end": 272.84,
+    "text": "What do you want for him?"
+  },
+  {
+    "id": 131,
+    "start": 272.84,
+    "end": 274.84,
+    "text": "I mean, I was at $17,000."
+  },
+  {
+    "id": 132,
+    "start": 274.84,
+    "end": 276.84,
+    "text": "Uh, $12,000 work?"
+  },
+  {
+    "id": 133,
+    "start": 276.84,
+    "end": 277.84,
+    "text": "$10,000 will work."
+  },
+  {
+    "id": 134,
+    "start": 277.84,
+    "end": 278.84,
+    "text": "$10,000."
+  },
+  {
+    "id": 135,
+    "start": 278.84,
+    "end": 280.84,
+    "text": "I got to make a little bit of money."
+  },
+  {
+    "id": 136,
+    "start": 280.84,
+    "end": 281.84,
+    "text": "We do $11,500."
+  },
+  {
+    "id": 137,
+    "start": 281.84,
+    "end": 282.84,
+    "text": "I'll go $10,500."
+  },
+  {
+    "id": 138,
+    "start": 282.84,
+    "end": 283.84,
+    "text": "That's the most I can do."
+  },
+  {
+    "id": 139,
+    "start": 283.84,
+    "end": 284.84,
+    "text": "$10,000."
+  },
+  {
+    "id": 140,
+    "start": 284.84,
+    "end": 286.38,
+    "text": "Okay, here's the thing."
+  },
+  {
+    "id": 141,
+    "start": 286.38,
+    "end": 287.78,
+    "text": "Most people don't know what this is."
+  },
+  {
+    "id": 142,
+    "start": 287.78,
+    "end": 289.28,
+    "text": "You walk into anywhere and say,"
+  },
+  {
+    "id": 143,
+    "start": 289.28,
+    "end": 291.58,
+    "text": "I got Viking rings, they don't have my expertise."
+  },
+  {
+    "id": 144,
+    "start": 291.58,
+    "end": 292.72,
+    "text": "Or the people I know."
+  },
+  {
+    "id": 145,
+    "start": 292.72,
+    "end": 293.72,
+    "text": "Let's do 10-5."
+  },
+  {
+    "id": 146,
+    "start": 293.72,
+    "end": 294.72,
+    "text": "We got a deal."
+  },
+  {
+    "id": 147,
+    "start": 294.72,
+    "end": 295.72,
+    "text": "Sounds like a plan. Thank you."
+  },
+  {
+    "id": 148,
+    "start": 295.72,
+    "end": 297.42,
+    "text": "All right, right over there, and I'll get you paid."
+  },
+  {
+    "id": 149,
+    "start": 297.42,
+    "end": 299.12,
+    "text": "Great, thank you."
+  },
+  {
+    "id": 150,
+    "start": 299.12,
+    "end": 300.86,
+    "text": "I got the rings, the bracelet."
+  },
+  {
+    "id": 151,
+    "start": 300.86,
+    "end": 302.86,
+    "text": "Now we just need a ship and a crew."
+  }
+]

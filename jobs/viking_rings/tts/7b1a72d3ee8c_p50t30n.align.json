@@ -1,0 +1,41 @@
+{
+ "text": "인터넷에서 산 반지, 결국 1,470만원에 거래",
+ "words": [
+  {
+   "word": "인터넷에서",
+   "start": 0.02,
+   "end": 0.583,
+   "aligned": true
+  },
+  {
+   "word": "산",
+   "start": 0.643,
+   "end": 0.743,
+   "aligned": true
+  },
+  {
+   "word": "반지,",
+   "start": 0.824,
+   "end": 1.125,
+   "aligned": true
+  },
+  {
+   "word": "결국",
+   "start": 1.225,
+   "end": 1.466,
+   "aligned": true
+  },
+  {
+   "word": "1,470만원에",
+   "start": 1.667,
+   "end": 2.531,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 2.591,
+   "end": 2.752,
+   "aligned": true
+  }
+ ]
+}

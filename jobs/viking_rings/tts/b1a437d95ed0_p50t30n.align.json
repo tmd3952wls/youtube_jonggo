@@ -1,0 +1,35 @@
+{
+ "text": "엑스레이로 쏴 보니 순금 96.83%",
+ "words": [
+  {
+   "word": "엑스레이로",
+   "start": 0.02,
+   "end": 0.544,
+   "aligned": true
+  },
+  {
+   "word": "쏴",
+   "start": 0.625,
+   "end": 0.665,
+   "aligned": true
+  },
+  {
+   "word": "보니",
+   "start": 0.746,
+   "end": 0.948,
+   "aligned": true
+  },
+  {
+   "word": "순금",
+   "start": 1.048,
+   "end": 1.351,
+   "aligned": true
+  },
+  {
+   "word": "96.83%",
+   "start": 1.452,
+   "end": 1.694,
+   "aligned": true
+  }
+ ]
+}
