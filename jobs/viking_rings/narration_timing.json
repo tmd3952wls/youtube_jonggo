@@ -19,119 +19,119 @@
   },
   {
     "text": "1,200년 동안",
-    "start": 6.067,
-    "end": 6.964,
+    "start": 5.267,
+    "end": 6.164,
     "method": "whisperx",
-    "prop_start": 6.067,
-    "seg_start": 6.067,
-    "seg_end": 9.067
+    "prop_start": 5.267,
+    "seg_start": 5.267,
+    "seg_end": 8.267
   },
   {
     "text": "땅속에 묻혀 있던",
-    "start": 6.964,
-    "end": 7.971,
+    "start": 6.164,
+    "end": 7.171,
     "method": "whisperx",
-    "prop_start": 6.817,
-    "seg_start": 6.067,
-    "seg_end": 9.067
+    "prop_start": 6.017,
+    "seg_start": 5.267,
+    "seg_end": 8.267
   },
   {
     "text": "9세기 반지라는데",
-    "start": 7.971,
-    "end": 9.067,
+    "start": 7.171,
+    "end": 8.267,
     "method": "whisperx",
-    "prop_start": 7.568,
-    "seg_start": 6.067,
-    "seg_end": 9.067
+    "prop_start": 6.768,
+    "seg_start": 5.267,
+    "seg_end": 8.267
   },
   {
     "text": "감정사가 주인장",
-    "start": 15.6,
-    "end": 16.537,
+    "start": 14.8,
+    "end": 15.737,
     "method": "whisperx",
-    "prop_start": 15.6,
-    "seg_start": 15.6,
-    "seg_end": 17.267
+    "prop_start": 14.8,
+    "seg_start": 14.8,
+    "seg_end": 16.467
   },
   {
     "text": "릭을 불렀다",
-    "start": 16.537,
-    "end": 17.271,
+    "start": 15.737,
+    "end": 16.471,
     "method": "whisperx",
-    "prop_start": 16.555,
-    "seg_start": 15.6,
-    "seg_end": 17.267
+    "prop_start": 15.755,
+    "seg_start": 14.8,
+    "seg_end": 16.467
   },
   {
     "text": "엑스레이로 쏴 보니",
-    "start": 25.567,
-    "end": 26.565,
+    "start": 24.767,
+    "end": 25.765,
     "method": "whisperx",
-    "prop_start": 25.567,
-    "seg_start": 25.567,
-    "seg_end": 28.3
+    "prop_start": 24.767,
+    "seg_start": 24.767,
+    "seg_end": 27.5
   },
   {
     "text": "순금 96.83%",
-    "start": 26.565,
-    "end": 28.3,
+    "start": 25.765,
+    "end": 27.5,
     "method": "whisperx",
-    "prop_start": 26.417,
-    "seg_start": 25.567,
-    "seg_end": 28.3
+    "prop_start": 25.617,
+    "seg_start": 24.767,
+    "seg_end": 27.5
   },
   {
     "text": "손님 1,680만원,",
-    "start": 35.7,
-    "end": 37.102,
+    "start": 34.9,
+    "end": 36.302,
     "method": "whisperx",
-    "prop_start": 35.7,
-    "seg_start": 35.7,
-    "seg_end": 38.1
+    "prop_start": 34.9,
+    "seg_start": 34.9,
+    "seg_end": 37.3
   },
   {
     "text": "릭은 1,400만원",
-    "start": 37.102,
-    "end": 38.1,
+    "start": 36.302,
+    "end": 37.3,
     "method": "whisperx",
-    "prop_start": 36.931,
-    "seg_start": 35.7,
-    "seg_end": 38.1
+    "prop_start": 36.131,
+    "seg_start": 34.9,
+    "seg_end": 37.3
   },
   {
     "text": "인터넷에서 산 반지,",
-    "start": 43.8,
-    "end": 44.975,
+    "start": 43.0,
+    "end": 44.175,
     "method": "whisperx",
-    "prop_start": 43.8,
-    "seg_start": 43.8,
-    "seg_end": 46.6
+    "prop_start": 43.0,
+    "seg_start": 43.0,
+    "seg_end": 45.833
   },
   {
     "text": "결국 1,470만원에 거래",
-    "start": 44.975,
-    "end": 46.6,
+    "start": 44.175,
+    "end": 45.833,
     "method": "whisperx",
-    "prop_start": 44.716,
-    "seg_start": 43.8,
-    "seg_end": 46.6
+    "prop_start": 43.916,
+    "seg_start": 43.0,
+    "seg_end": 45.833
   },
   {
     "text": "더 자세한 뒷이야기는",
-    "start": 46.6,
-    "end": 47.864,
+    "start": 45.833,
+    "end": 47.097,
     "method": "whisperx",
-    "prop_start": 46.6,
-    "seg_start": 46.6,
-    "seg_end": 48.833
+    "prop_start": 45.833,
+    "seg_start": 45.833,
+    "seg_end": 48.067
   },
   {
     "text": "고정댓글에",
-    "start": 47.864,
-    "end": 48.833,
+    "start": 47.097,
+    "end": 48.067,
     "method": "whisperx",
-    "prop_start": 47.489,
-    "seg_start": 46.6,
-    "seg_end": 48.833
+    "prop_start": 46.723,
+    "seg_start": 45.833,
+    "seg_end": 48.067
   }
 ]
