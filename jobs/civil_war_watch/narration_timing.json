@@ -135,21 +135,30 @@
     "seg_end": 46.833
   },
   {
-    "text": "더 자세한 뒷이야기는",
+    "text": "산 값의 65배를 받았지만",
     "start": 46.833,
-    "end": 48.097,
+    "end": 48.633,
     "method": "whisperx",
     "prop_start": 46.833,
     "seg_start": 46.833,
-    "seg_end": 49.067
+    "seg_end": 48.633
   },
   {
-    "text": "고정댓글에",
-    "start": 48.097,
-    "end": 49.067,
+    "text": "두 영웅의 정체는",
+    "start": 48.633,
+    "end": 49.548,
     "method": "whisperx",
-    "prop_start": 47.723,
-    "seg_start": 46.833,
-    "seg_end": 49.067
+    "prop_start": 48.633,
+    "seg_start": 48.633,
+    "seg_end": 50.633
+  },
+  {
+    "text": "아직 미스터리",
+    "start": 49.548,
+    "end": 50.633,
+    "method": "whisperx",
+    "prop_start": 49.326,
+    "seg_start": 48.633,
+    "seg_end": 50.633
   }
 ]

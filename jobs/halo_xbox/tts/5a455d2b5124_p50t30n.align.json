@@ -1,0 +1,23 @@
+{
+ "text": "재포장이라 고작 3만5천원이래요",
+ "words": [
+  {
+   "word": "재포장이라",
+   "start": 0.04,
+   "end": 0.584,
+   "aligned": true
+  },
+  {
+   "word": "고작",
+   "start": 0.665,
+   "end": 0.846,
+   "aligned": true
+  },
+  {
+   "word": "3만5천원이래요",
+   "start": 1.028,
+   "end": 1.975,
+   "aligned": true
+  }
+ ]
+}

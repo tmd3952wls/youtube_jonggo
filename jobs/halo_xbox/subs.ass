@@ -15,9 +15,9 @@ Style: Credit,카페24 아네모네,30,&H009A9A9A,&H000000FF,&H00000000,&H960000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:00:47.20,Title,,0,0,0,,{\pos(540,193)\fs128\c&H001AE8FF\3c&H001AE8FF\bord0\shad3\4c&H000000&\4a&H40&}1,820만원 부른
-Dialogue: 1,0:00:00.00,0:00:47.20,Title,,0,0,0,,{\pos(540,334)\fs128\c&H00FFFFFF\3c&H00FFFFFF\bord0\shad3\4c&H000000&\4a&H40&}미개봉 게임의 정체
-Dialogue: 20,0:00:00.00,0:00:47.20,Credit,,0,0,0,,{\an8\pos(540,1507)\fs40\1c&HFFFFFF&\alpha&HB3&\bord0\shad0\blur0.5}1분냠냠
+Dialogue: 1,0:00:00.00,0:00:49.03,Title,,0,0,0,,{\pos(540,193)\fs128\c&H001AE8FF\3c&H001AE8FF\bord0\shad3\4c&H000000&\4a&H40&}1,820만원 부른
+Dialogue: 1,0:00:00.00,0:00:49.03,Title,,0,0,0,,{\pos(540,334)\fs128\c&H00FFFFFF\3c&H00FFFFFF\bord0\shad3\4c&H000000&\4a&H40&}미개봉 게임의 정체
+Dialogue: 20,0:00:00.00,0:00:49.03,Credit,,0,0,0,,{\an8\pos(540,1507)\fs40\1c&HFFFFFF&\alpha&HB3&\bord0\shad0\blur0.5}1분냠냠
 Dialogue: 3,0:00:00.00,0:00:00.98,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}미개봉 게임 하나로
 Dialogue: 5,0:00:00.00,0:00:00.98,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}미개봉 게임 하나로
 Dialogue: 3,0:00:00.98,0:00:02.53,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs98}1,820만원{\1c&H000000&\fs76} 부른 남자
@@ -92,7 +92,11 @@ Dialogue: 3,0:00:42.47,0:00:44.06,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\b
 Dialogue: 5,0:00:42.47,0:00:44.06,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}1,820만원{\1c&HFFFFFF&\fs76} 부른 게임,
 Dialogue: 3,0:00:44.06,0:00:44.97,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}결국 {\1c&H000000&\fs76}거래 불발
 Dialogue: 5,0:00:44.06,0:00:44.97,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}결국 {\1c&H4E3BFF&\fs76}거래 불발
-Dialogue: 3,0:00:44.97,0:00:46.23,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}더 자세한 뒷이야기는
-Dialogue: 5,0:00:44.97,0:00:46.23,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}더 자세한 뒷이야기는
-Dialogue: 3,0:00:46.23,0:00:47.20,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}고정댓글{\1c&H000000&\fs76}에
-Dialogue: 5,0:00:46.23,0:00:47.20,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H1AE1FF&\fs76}고정댓글{\1c&HFFFFFF&\fs76}에
+Dialogue: 3,0:00:44.97,0:00:45.84,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}진짜 미개봉이면
+Dialogue: 5,0:00:44.97,0:00:45.84,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}진짜 미개봉이면
+Dialogue: 3,0:00:45.84,0:00:46.83,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}3,500만원
+Dialogue: 5,0:00:45.84,0:00:46.83,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}3,500만원
+Dialogue: 3,0:00:46.83,0:00:47.81,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}재포장이라 고작
+Dialogue: 5,0:00:46.83,0:00:47.81,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}재포장이라 고작
+Dialogue: 3,0:00:47.81,0:00:49.03,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}3만5천원{\1c&H000000&\fs76}이래요
+Dialogue: 5,0:00:47.81,0:00:49.03,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}3만5천원{\1c&HFFFFFF&\fs76}이래요

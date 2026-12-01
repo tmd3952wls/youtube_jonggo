@@ -6,6 +6,7 @@
 
 사용법:
   python -X utf8 tools/youtube_upload.py --video "C:/Users/.../슈퍼맨슈트_4K.mp4" --name 슈퍼맨슈트 --privacy private
+  python -X utf8 tools/youtube_upload.py --video ... --name 슈퍼맨슈트 --schedule auto   (하루 1개, 16:00~16:59 무작위 공개 예약)
 """
 from __future__ import annotations
 
@@ -166,6 +167,73 @@ def ensure_target_channel_and_upload(page, target_channel: str, dbg: Path) -> st
     return ch_id
 
 
+QUEUE_FILE = ROOT / "jobs" / "_publish_queue.json"
+
+
+def pick_publish_slot(name: str, hour_from: int = 16, hour_to: int = 17):
+    """하루 1개 원칙: 이미 예약된 날짜 다음 빈 날의 16:00~16:59 사이 무작위 시각(1분 단위)을 고른다.
+    오늘이라도 아직 1시간 넘게 남았고 비어 있으면 오늘을 쓴다. 결과는 jobs/_publish_queue.json 에 기록."""
+    import datetime as _dt
+    import random
+    q = json.loads(QUEUE_FILE.read_text(encoding="utf-8")) if QUEUE_FILE.exists() else []
+    taken = {x["date"] for x in q}
+    now = _dt.datetime.now()
+    day = now.date()
+    if now >= _dt.datetime.combine(day, _dt.time(hour_from)) - _dt.timedelta(hours=1):
+        day += _dt.timedelta(days=1)
+    while day.isoformat() in taken:
+        day += _dt.timedelta(days=1)
+    minute = random.randint(0, (hour_to - hour_from) * 60 - 1)
+    return _dt.datetime.combine(day, _dt.time(hour_from + minute // 60, minute % 60))
+
+
+def record_publish_slot(name: str, when, url: str):
+    q = json.loads(QUEUE_FILE.read_text(encoding="utf-8")) if QUEUE_FILE.exists() else []
+    q.append({"date": when.date().isoformat(), "time": when.strftime("%H:%M"), "name": name, "url": url})
+    QUEUE_FILE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def _ko_time(when) -> str:
+    h = when.hour
+    ampm = "오전" if h < 12 else "오후"
+    h12 = h % 12 or 12
+    return f"{ampm} {h12}:{when.minute:02d}"
+
+
+def set_schedule(page, root_sel: str, when, dbg: Path) -> None:
+    """공개 상태 화면의 '예약' 칸을 펼쳐 날짜·시각을 넣고, 화면에 그대로 들어갔는지 확인한다."""
+    root = page.locator(root_sel).first
+    sc = root.locator("#second-container")
+    if not sc.locator("#datepicker-trigger").first.is_visible():
+        root.locator("#second-container-expand-button").first.click()
+        page.wait_for_timeout(1500)
+    # 날짜
+    sc.locator("#datepicker-trigger").first.click()
+    page.wait_for_timeout(1200)
+    date_txt = f"{when.year}. {when.month}. {when.day}."
+    dinput = page.locator("ytcp-date-picker input, tp-yt-paper-dialog ytcp-date-picker input").first
+    dinput.wait_for(state="visible", timeout=8000)
+    dinput.click()
+    page.keyboard.press("Control+A")
+    page.keyboard.insert_text(date_txt)
+    page.keyboard.press("Enter")
+    page.wait_for_timeout(1200)
+    # 시각
+    tinput = sc.locator("#time-of-day-container input").first
+    tinput.click()
+    page.keyboard.press("Control+A")
+    page.keyboard.insert_text(_ko_time(when))
+    page.keyboard.press("Enter")
+    page.wait_for_timeout(800)
+    shot(page, dbg, "04b_schedule_set")
+    got_d = sc.locator("#datepicker-trigger").first.inner_text().strip()
+    got_t = tinput.input_value().strip()
+    if got_d != date_txt or got_t != _ko_time(when):
+        print(f"FAIL: 예약 시각 입력 확인 실패 (날짜 '{got_d}' / 시각 '{got_t}', 기대 '{date_txt} {_ko_time(when)}')", flush=True)
+        sys.exit(10)
+    print(f"예약 공개 설정: {date_txt} {_ko_time(when)}", flush=True)
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
@@ -173,6 +241,7 @@ def main():
     ap.add_argument("--name", required=True, help="업로드정보 txt 앞 한글 이름 (예: 슈퍼맨슈트)")
     ap.add_argument("--channel", default="1분냠냠", help="업로드할 목표 채널 이름")
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
+    ap.add_argument("--schedule", default="", help="'auto' = 하루 1개, 빈 날 16:00~16:59 무작위 공개 예약 / 'YYYY-MM-DD HH:MM' 직접 지정")
     ap.add_argument("--dry", action="store_true", help="저장 직전에 멈춤")
     ap.add_argument("--timeout-min", type=float, default=30)
     a = ap.parse_args()
@@ -188,6 +257,12 @@ def main():
     title, desc, tags = parse_upload_txt(info_path)
     if not title:
         raise SystemExit(f"제목을 찾지 못했습니다: {info_path}")
+
+    when = None
+    if a.schedule:
+        import datetime as _dt
+        when = pick_publish_slot(a.name) if a.schedule == "auto" else _dt.datetime.strptime(a.schedule, "%Y-%m-%d %H:%M")
+        print(f"공개 예약 시각: {when:%Y-%m-%d %H:%M}", flush=True)
 
     dbg = ROOT / "jobs" / "_yt_upload_debug" / a.name
     dbg.mkdir(parents=True, exist_ok=True)
@@ -274,7 +349,10 @@ def main():
             priv_map = {"private": "PRIVATE", "unlisted": "UNLISTED", "public": "PUBLIC"}
             priv_radio = page.locator(f'tp-yt-paper-radio-button[name="{priv_map[a.privacy]}"]').first
             priv_radio.wait_for(state="visible", timeout=15000)
-            priv_radio.click()
+            if when is not None:
+                set_schedule(page, "ytcp-uploads-review", when, dbg)
+            else:
+                priv_radio.click()
             page.wait_for_timeout(800)
             shot(page, dbg, "04_visibility_selected")
 
@@ -338,7 +416,11 @@ def main():
                     except Exception:
                         pass
 
-            print(f"UPLOAD_DONE: [{a.privacy.upper()}] {title} -> {video_url}", flush=True)
+            if when is not None:
+                record_publish_slot(a.name, when, video_url)
+                print(f"UPLOAD_DONE: [SCHEDULED {when:%Y-%m-%d %H:%M} 공개] {title} -> {video_url}", flush=True)
+            else:
+                print(f"UPLOAD_DONE: [{a.privacy.upper()}] {title} -> {video_url}", flush=True)
         finally:
             if not a.dry:
                 try:

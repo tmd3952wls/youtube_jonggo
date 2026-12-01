@@ -117,21 +117,30 @@
     "seg_end": 45.833
   },
   {
-    "text": "더 자세한 뒷이야기는",
+    "text": "금 96.83% 진짜였지만",
     "start": 45.833,
-    "end": 47.097,
+    "end": 47.733,
     "method": "whisperx",
     "prop_start": 45.833,
     "seg_start": 45.833,
-    "seg_end": 48.067
+    "seg_end": 47.733
   },
   {
-    "text": "고정댓글에",
-    "start": 47.097,
-    "end": 48.067,
+    "text": "흥정 5분 만에",
+    "start": 47.733,
+    "end": 48.571,
     "method": "whisperx",
-    "prop_start": 46.723,
-    "seg_start": 45.833,
-    "seg_end": 48.067
+    "prop_start": 47.733,
+    "seg_start": 47.733,
+    "seg_end": 50.133
+  },
+  {
+    "text": "910만원 깎였죠",
+    "start": 48.571,
+    "end": 50.133,
+    "method": "whisperx",
+    "prop_start": 48.506,
+    "seg_start": 47.733,
+    "seg_end": 50.133
   }
 ]

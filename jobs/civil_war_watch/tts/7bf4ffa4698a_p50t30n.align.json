@@ -1,0 +1,29 @@
+{
+ "text": "산 값의 65배를 받았지만",
+ "words": [
+  {
+   "word": "산",
+   "start": 0.081,
+   "end": 0.203,
+   "aligned": true
+  },
+  {
+   "word": "값의",
+   "start": 0.284,
+   "end": 0.506,
+   "aligned": true
+  },
+  {
+   "word": "65배를",
+   "start": 0.79,
+   "end": 1.134,
+   "aligned": true
+  },
+  {
+   "word": "받았지만",
+   "start": 1.215,
+   "end": 1.6,
+   "aligned": true
+  }
+ ]
+}

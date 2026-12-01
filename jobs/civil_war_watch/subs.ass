@@ -15,9 +15,9 @@ Style: Credit,카페24 아네모네,30,&H009A9A9A,&H000000FF,&H00000000,&H960000
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.00,0:00:49.07,Title,,0,0,0,,{\pos(540,193)\fs128\c&H001AE8FF\3c&H001AE8FF\bord0\shad3\4c&H000000&\4a&H40&}2만8천원 시계에
-Dialogue: 1,0:00:00.00,0:00:49.07,Title,,0,0,0,,{\pos(540,334)\fs128\c&H00FFFFFF\3c&H00FFFFFF\bord0\shad3\4c&H000000&\4a&H40&}새겨진 전쟁 영웅
-Dialogue: 20,0:00:00.00,0:00:49.07,Credit,,0,0,0,,{\an8\pos(540,1507)\fs40\1c&HFFFFFF&\alpha&HB3&\bord0\shad0\blur0.5}1분냠냠
+Dialogue: 1,0:00:00.00,0:00:50.63,Title,,0,0,0,,{\pos(540,193)\fs128\c&H001AE8FF\3c&H001AE8FF\bord0\shad3\4c&H000000&\4a&H40&}2만8천원 시계에
+Dialogue: 1,0:00:00.00,0:00:50.63,Title,,0,0,0,,{\pos(540,334)\fs128\c&H00FFFFFF\3c&H00FFFFFF\bord0\shad3\4c&H000000&\4a&H40&}새겨진 전쟁 영웅
+Dialogue: 20,0:00:00.00,0:00:50.63,Credit,,0,0,0,,{\an8\pos(540,1507)\fs40\1c&HFFFFFF&\alpha&HB3&\bord0\shad0\blur0.5}1분냠냠
 Dialogue: 3,0:00:00.00,0:00:00.82,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}차고 세일 시계로
 Dialogue: 5,0:00:00.00,0:00:00.82,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}차고 세일 시계로
 Dialogue: 3,0:00:00.82,0:00:02.20,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs98}280만원{\1c&H000000&\fs76} 부른 손님
@@ -100,7 +100,9 @@ Dialogue: 3,0:00:44.70,0:00:45.78,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\b
 Dialogue: 5,0:00:44.70,0:00:45.78,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}2만8천원{\1c&HFFFFFF&\fs76} 시계가
 Dialogue: 3,0:00:45.78,0:00:46.83,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}182만원{\1c&H000000&\fs76}으로
 Dialogue: 5,0:00:45.78,0:00:46.83,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}182만원{\1c&HFFFFFF&\fs76}으로
-Dialogue: 3,0:00:46.83,0:00:48.10,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}더 자세한 뒷이야기는
-Dialogue: 5,0:00:46.83,0:00:48.10,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}더 자세한 뒷이야기는
-Dialogue: 3,0:00:48.10,0:00:49.07,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}고정댓글{\1c&H000000&\fs76}에
-Dialogue: 5,0:00:48.10,0:00:49.07,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H1AE1FF&\fs76}고정댓글{\1c&HFFFFFF&\fs76}에
+Dialogue: 3,0:00:46.83,0:00:48.63,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}산 값의 {\1c&H000000&\fs76}65배{\1c&H000000&\fs76}를\N받았지만
+Dialogue: 5,0:00:46.83,0:00:48.63,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}산 값의 {\1c&H1AE1FF&\fs76}65배{\1c&HFFFFFF&\fs76}를\N받았지만
+Dialogue: 3,0:00:48.63,0:00:49.55,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}두 영웅의 정체는
+Dialogue: 5,0:00:48.63,0:00:49.55,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}두 영웅의 정체는
+Dialogue: 3,0:00:49.55,0:00:50.63,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}아직 미스터리
+Dialogue: 5,0:00:49.55,0:00:50.63,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFF23D&\fs76}아직 미스터리

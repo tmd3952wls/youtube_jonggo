@@ -1,0 +1,35 @@
+{
+ "text": "두 영웅의 정체는 아직 미스터리",
+ "words": [
+  {
+   "word": "두",
+   "start": 0.04,
+   "end": 0.121,
+   "aligned": true
+  },
+  {
+   "word": "영웅의",
+   "start": 0.181,
+   "end": 0.503,
+   "aligned": true
+  },
+  {
+   "word": "정체는",
+   "start": 0.563,
+   "end": 0.905,
+   "aligned": true
+  },
+  {
+   "word": "아직",
+   "start": 0.965,
+   "end": 1.166,
+   "aligned": true
+  },
+  {
+   "word": "미스터리",
+   "start": 1.247,
+   "end": 1.588,
+   "aligned": true
+  }
+ ]
+}

@@ -126,21 +126,39 @@
     "seg_end": 44.967
   },
   {
-    "text": "더 자세한 뒷이야기는",
+    "text": "진짜 미개봉이면",
     "start": 44.967,
-    "end": 46.231,
+    "end": 45.845,
     "method": "whisperx",
     "prop_start": 44.967,
     "seg_start": 44.967,
-    "seg_end": 47.2
+    "seg_end": 46.833
   },
   {
-    "text": "고정댓글에",
-    "start": 46.231,
-    "end": 47.2,
+    "text": "3,500만원",
+    "start": 45.845,
+    "end": 46.833,
     "method": "whisperx",
-    "prop_start": 45.856,
+    "prop_start": 45.612,
     "seg_start": 44.967,
-    "seg_end": 47.2
+    "seg_end": 46.833
+  },
+  {
+    "text": "재포장이라 고작",
+    "start": 46.833,
+    "end": 47.811,
+    "method": "whisperx",
+    "prop_start": 46.833,
+    "seg_start": 46.833,
+    "seg_end": 49.033
+  },
+  {
+    "text": "3만5천원이래요",
+    "start": 47.811,
+    "end": 49.033,
+    "method": "whisperx",
+    "prop_start": 47.552,
+    "seg_start": 46.833,
+    "seg_end": 49.033
   }
 ]

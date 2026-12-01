@@ -1,0 +1,35 @@
+{
+ "text": "흥정 5분 만에 910만원 깎였죠",
+ "words": [
+  {
+   "word": "흥정",
+   "start": 0.04,
+   "end": 0.303,
+   "aligned": true
+  },
+  {
+   "word": "5분",
+   "start": 0.323,
+   "end": 0.606,
+   "aligned": true
+  },
+  {
+   "word": "만에",
+   "start": 0.686,
+   "end": 0.868,
+   "aligned": true
+  },
+  {
+   "word": "910만원",
+   "start": 0.888,
+   "end": 1.655,
+   "aligned": true
+  },
+  {
+   "word": "깎였죠",
+   "start": 1.716,
+   "end": 2.22,
+   "aligned": true
+  }
+ ]
+}

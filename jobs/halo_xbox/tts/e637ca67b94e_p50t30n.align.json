@@ -1,0 +1,23 @@
+{
+ "text": "진짜 미개봉이면 3,500만원",
+ "words": [
+  {
+   "word": "진짜",
+   "start": 0.04,
+   "end": 0.303,
+   "aligned": true
+  },
+  {
+   "word": "미개봉이면",
+   "start": 0.383,
+   "end": 0.908,
+   "aligned": true
+  },
+  {
+   "word": "3,500만원",
+   "start": 0.928,
+   "end": 1.271,
+   "aligned": true
+  }
+ ]
+}

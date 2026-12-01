@@ -1,0 +1,23 @@
+{
+ "text": "금 96.83% 진짜였지만",
+ "words": [
+  {
+   "word": "금",
+   "start": 0.02,
+   "end": 0.121,
+   "aligned": true
+  },
+  {
+   "word": "96.83%",
+   "start": 0.302,
+   "end": 1.188,
+   "aligned": true
+  },
+  {
+   "word": "진짜였지만",
+   "start": 1.229,
+   "end": 1.712,
+   "aligned": true
+  }
+ ]
+}

@@ -154,9 +154,33 @@ def run_qa(job: Path) -> bool:
         if segs and segs[-1].get("type") == "narration" and segs[-1].get("sfx") is not None:
             issues.append(f"[마무리 효과음 위반] 마지막 내레이션의 sfx는 반드시 null이어야 함 (현재: {segs[-1].get('sfx')})")
 
-    # 7-1. 마무리 자막: 영상 맨 끝 해설은 고정댓글의 뒷이야기를 안내해야 함 (2026-11-26 사용자 지적 — 매 영상 필수)
-    if segs and not (segs[-1].get("type") == "narration" and "고정댓글" in str(segs[-1].get("text", ""))):
-        issues.append("[마무리 고정댓글 안내 누락] 마지막 해설 자막에 '고정댓글' 안내가 없습니다 (예: \"더 자세한 뒷이야기는 고정댓글에\").")
+    # 7-1. 마무리 뒷이야기 (2026-12-01 사용자 요청): '고정댓글 안내' 자막은 없애고,
+    #      영상 맨 끝에 뒷이야기 내용을 직접 말해 주는 해설("epilogue": true)을 3~5초 넣는다. 고정댓글은 쓰지 않는다.
+    if segs:
+        if any(s.get("type") == "narration" and "고정댓글" in str(s.get("text", "")) for s in segs):
+            issues.append("[고정댓글 안내 금지] 해설에 '고정댓글' 안내가 남아 있습니다 — 뒷이야기 내용을 직접 말하는 해설로 바꾸세요.")
+        tail = []
+        for s in reversed(segs):
+            if s.get("type") == "narration" and s.get("epilogue"):
+                tail.append(s)
+            else:
+                break
+        if not tail:
+            issues.append("[마무리 뒷이야기 누락] 마지막 해설(들)에 \"epilogue\": true 뒷이야기 해설이 없습니다.")
+        else:
+            nt_p = job / "narration_timing.json"
+            if nt_p.exists():
+                spans = []
+                for e in json.loads(nt_p.read_text(encoding="utf-8")):
+                    k = (e.get("seg_start"), e.get("seg_end"))
+                    if not spans or spans[-1] != k:
+                        spans.append(k)
+                n_narr = sum(1 for s in segs if s.get("type") == "narration")
+                if len(spans) == n_narr:
+                    ep = spans[-len(tail):]
+                    ep_dur = ep[-1][1] - ep[0][0]
+                    if not (2.8 <= ep_dur <= 5.6):
+                        issues.append(f"[마무리 뒷이야기 길이] 뒷이야기 해설이 {ep_dur:.1f}초 — 3~5초로 맞추세요.")
 
     # 8. 원본 배경음악 제거(source_vocals.wav) 확인
     if not (job / "source_vocals.wav").exists():
@@ -207,7 +231,7 @@ def run_qa(job: Path) -> bool:
     cap.release()
 
     if not issues:
-        print(f"  [자동 품질 검수 통과 9/9] 길이 {dur:.1f}초 | 자막 {len(events)}장(빈틈 0초) | 강조자막 {len(big_times)}장(전원 1줄) | 원화 표기 OK | 오디오 공백 0건 | 입모양 싱크 OK")
+        print(f"  [자동 품질 검수 통과 9/9] 길이 {dur:.1f}초 | 자막 {len(events)}장(빈틈 0초) | 강조자막 {len(big_times)}장(전원 1줄) | 원화 표기 OK | 오디오 공백 0건 | 입모양 싱크 OK | 마무리 뒷이야기 OK")
         print(f"  [시각 검수 시트] {job / 'qa_big_cards.jpg'} , {job / 'qa_transitions.jpg'}")
         return True
 
