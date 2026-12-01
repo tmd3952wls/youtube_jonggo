@@ -1,0 +1,35 @@
+{
+ "text": "영국 웨스트민스터 사원에 흉상까지 있는데",
+ "words": [
+  {
+   "word": "영국",
+   "start": 0.06,
+   "end": 0.341,
+   "aligned": true
+  },
+  {
+   "word": "웨스트민스터",
+   "start": 0.401,
+   "end": 1.003,
+   "aligned": true
+  },
+  {
+   "word": "사원에",
+   "start": 1.083,
+   "end": 1.364,
+   "aligned": true
+  },
+  {
+   "word": "흉상까지",
+   "start": 1.444,
+   "end": 1.986,
+   "aligned": true
+  },
+  {
+   "word": "있는데",
+   "start": 2.026,
+   "end": 2.307,
+   "aligned": true
+  }
+ ]
+}

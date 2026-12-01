@@ -1,0 +1,47 @@
+{
+ "text": "깃펜 잉크가 닳아 서명 끝이 흐려지는 게",
+ "words": [
+  {
+   "word": "깃펜",
+   "start": 0.02,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "잉크가",
+   "start": 0.322,
+   "end": 0.624,
+   "aligned": true
+  },
+  {
+   "word": "닳아",
+   "start": 0.684,
+   "end": 0.845,
+   "aligned": true
+  },
+  {
+   "word": "서명",
+   "start": 0.905,
+   "end": 1.147,
+   "aligned": true
+  },
+  {
+   "word": "끝이",
+   "start": 1.227,
+   "end": 1.428,
+   "aligned": true
+  },
+  {
+   "word": "흐려지는",
+   "start": 1.509,
+   "end": 1.871,
+   "aligned": true
+  },
+  {
+   "word": "게",
+   "start": 1.952,
+   "end": 1.972,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+  "title_lines": [
+    {
+      "text": "2만8천원에 산",
+      "color": "yellow"
+    },
+    {
+      "text": "낡은 편지의 정체",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "경매에서 2만8천원 주고 산 편지, 알고 보니 국민 시인 친필?!",
+    "description": "40년 전 잡동사니 더미에서 건진 편지 한 장, 쓴 사람은 미국 국민 시인 롱펠로! 필적 감정 결과와 릭의 의외의 제안까지... #전당포사나이들 #릭해리슨 #롱펠로 #친필편지 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "롱펠로",
+      "친필편지",
+      "필적감정",
+      "골동품",
+      "레전드감정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "[big:yellow:2만8천원] 주고 산 낡은 편지",
+      "broll_t": 4.1,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "미국 국민 시인 [cyan:롱펠로] 친필이라는데",
+      "broll_t": 9.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 22,
+      "to_id": 23,
+      "skip_words": 7,
+      "drop_end_words": 10,
+      "subs": [
+        "@릭 그땐 시인이",
+        "@릭 [orange:톱배우]급 스타였죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "영국 웨스트민스터 사원에 [orange:흉상]까지 있는데",
+      "broll_t": 72.6,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/32018.mp4",
+          "t": 11.7,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 26,
+      "to_id": 26,
+      "skip_words": 4,
+      "drop_end_words": 5,
+      "subs": [
+        "@릭 [cyan:미국인 최초]였죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "손님은 40년 전 경매 [orange:잡동사니 더미]에서 샀다고",
+      "broll_t": 55.2,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/34154.mp4",
+          "t": 7.3,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "[orange:1881년] 바자회에 쓰라며 보낸 친필 편지",
+      "broll_t": 0.3,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 32,
+      "to_id": 33,
+      "subs": [
+        "@릭 얼마 원하세요?",
+        "{big} @손님 [yellow:42만원]이요"
+      ],
+      "sfx": "ding/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 36,
+      "to_id": 37,
+      "skip_words": 7,
+      "subs": [
+        "@릭 하루에 [orange:편지 수백 통]은",
+        "@릭 받았을 거예요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[red:비서가 대신] 썼을 수도 있다는 의심",
+      "broll_t": 44.0,
+      "broll_id": 0,
+      "sfx": "question/171_먼가 이상할때 띠용"
+    },
+    {
+      "type": "narration",
+      "text": "릭이 [cyan:필적 감정사]를 불렀다",
+      "broll_t": 144.5,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/49557.mp4",
+          "t": 9.4,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "깃펜 잉크가 닳아 서명 끝이 흐려지는 게",
+      "broll_t": 175.8,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "[green:그 시대 진짜 잉크]란 증거",
+      "broll_t": 193.7,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 102,
+      "to_id": 103,
+      "subs": [
+        "{big} @감정사 [green:진짜 맞아요]",
+        "@감정사 의심할 여지도 없죠"
+      ],
+      "sfx": "success/379_Correct",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 107,
+      "to_id": 107,
+      "skip_words": 4,
+      "subs": [
+        "{big} @감정사 [yellow:210만원]쯤"
+      ],
+      "sfx": "ding/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "희망가 5배에 손님은 [yellow:126만원]을 불렀고",
+      "broll_t": 41.9,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 130,
+      "to_id": 130,
+      "subs": [
+        "{big} @릭 [yellow:98만원] 드리죠"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 131,
+      "to_id": 131,
+      "skip_words": 1,
+      "subs": [
+        "@릭 [yellow:42만원] 원하셨잖아요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 134,
+      "to_id": 134,
+      "subs": [
+        "@릭 [orange:두 배] 넘게 드리는 거예요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 136,
+      "to_id": 136,
+      "subs": [
+        "{big} @손님 [green:98만원 콜]"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 144,
+      "to_id": 144,
+      "subs": [
+        "@손님 [cyan:옷장]이나 또 뒤져 봐야죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [yellow:98만원]에 거래 성사",
+      "broll_t": 36.4,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "[yellow:2만8천원] 주고 산 편지가",
+      "broll_t": 38.6,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "40년 만에 [green:35배]로 뛰었죠",
+      "broll_t": 7.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 58.64,
+      "to": 64.31,
+      "cx": 0.42,
+      "cy": 0.35,
+      "h": 0.78
+    },
+    {
+      "from": 94.47,
+      "to": 96.35,
+      "cx": 0.36,
+      "cy": 0.35,
+      "h": 0.78
+    },
+    {
+      "from": 261.05,
+      "to": 263.35,
+      "cx": 0.25,
+      "cy": 0.42,
+      "h": 0.78
+    }
+  ]
+}

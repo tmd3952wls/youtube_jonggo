@@ -1,0 +1,41 @@
+{
+ "text": "1881년 바자회에 쓰라며 보낸 친필 편지",
+ "words": [
+  {
+   "word": "1881년",
+   "start": 0.523,
+   "end": 0.866,
+   "aligned": true
+  },
+  {
+   "word": "바자회에",
+   "start": 0.987,
+   "end": 1.389,
+   "aligned": true
+  },
+  {
+   "word": "쓰라며",
+   "start": 1.49,
+   "end": 1.731,
+   "aligned": true
+  },
+  {
+   "word": "보낸",
+   "start": 1.792,
+   "end": 1.973,
+   "aligned": true
+  },
+  {
+   "word": "친필",
+   "start": 2.094,
+   "end": 2.356,
+   "aligned": true
+  },
+  {
+   "word": "편지",
+   "start": 2.456,
+   "end": 2.698,
+   "aligned": true
+  }
+ ]
+}

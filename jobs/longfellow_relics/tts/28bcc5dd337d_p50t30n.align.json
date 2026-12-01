@@ -1,0 +1,47 @@
+{
+ "text": "손님은 40년 전 경매 잡동사니 더미에서 샀다고",
+ "words": [
+  {
+   "word": "손님은",
+   "start": 0.06,
+   "end": 0.402,
+   "aligned": true
+  },
+  {
+   "word": "40년",
+   "start": 0.683,
+   "end": 0.864,
+   "aligned": true
+  },
+  {
+   "word": "전",
+   "start": 0.945,
+   "end": 1.025,
+   "aligned": true
+  },
+  {
+   "word": "경매",
+   "start": 1.106,
+   "end": 1.367,
+   "aligned": true
+  },
+  {
+   "word": "잡동사니",
+   "start": 1.427,
+   "end": 1.97,
+   "aligned": true
+  },
+  {
+   "word": "더미에서",
+   "start": 2.05,
+   "end": 2.452,
+   "aligned": true
+  },
+  {
+   "word": "샀다고",
+   "start": 2.513,
+   "end": 2.854,
+   "aligned": true
+  }
+ ]
+}

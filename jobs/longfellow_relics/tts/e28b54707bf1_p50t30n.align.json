@@ -1,0 +1,29 @@
+{
+ "text": "릭이 필적 감정사를 불렀다",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.04,
+   "end": 0.221,
+   "aligned": true
+  },
+  {
+   "word": "필적",
+   "start": 0.302,
+   "end": 0.564,
+   "aligned": true
+  },
+  {
+   "word": "감정사를",
+   "start": 0.644,
+   "end": 1.128,
+   "aligned": true
+  },
+  {
+   "word": "불렀다",
+   "start": 1.188,
+   "end": 1.631,
+   "aligned": true
+  }
+ ]
+}

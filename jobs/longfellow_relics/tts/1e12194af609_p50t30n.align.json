@@ -1,0 +1,29 @@
+{
+ "text": "2만8천원 주고 산 편지가",
+ "words": [
+  {
+   "word": "2만8천원",
+   "start": 0.04,
+   "end": 0.723,
+   "aligned": true
+  },
+  {
+   "word": "주고",
+   "start": 0.824,
+   "end": 0.965,
+   "aligned": true
+  },
+  {
+   "word": "산",
+   "start": 1.025,
+   "end": 1.105,
+   "aligned": true
+  },
+  {
+   "word": "편지가",
+   "start": 1.206,
+   "end": 1.507,
+   "aligned": true
+  }
+ ]
+}

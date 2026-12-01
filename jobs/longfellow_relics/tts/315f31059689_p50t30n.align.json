@@ -1,0 +1,35 @@
+{
+ "text": "그 시대 진짜 잉크란 증거",
+ "words": [
+  {
+   "word": "그",
+   "start": 0.061,
+   "end": 0.142,
+   "aligned": true
+  },
+  {
+   "word": "시대",
+   "start": 0.203,
+   "end": 0.406,
+   "aligned": true
+  },
+  {
+   "word": "진짜",
+   "start": 0.467,
+   "end": 0.711,
+   "aligned": true
+  },
+  {
+   "word": "잉크란",
+   "start": 0.772,
+   "end": 1.118,
+   "aligned": true
+  },
+  {
+   "word": "증거",
+   "start": 1.199,
+   "end": 1.382,
+   "aligned": true
+  }
+ ]
+}

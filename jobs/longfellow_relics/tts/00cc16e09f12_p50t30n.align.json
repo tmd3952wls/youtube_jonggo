@@ -1,0 +1,35 @@
+{
+ "text": "희망가 5배에 손님은 126만원을 불렀고",
+ "words": [
+  {
+   "word": "희망가",
+   "start": 0.08,
+   "end": 0.461,
+   "aligned": true
+  },
+  {
+   "word": "5배에",
+   "start": 0.521,
+   "end": 0.942,
+   "aligned": true
+  },
+  {
+   "word": "손님은",
+   "start": 1.022,
+   "end": 1.303,
+   "aligned": true
+  },
+  {
+   "word": "126만원을",
+   "start": 1.383,
+   "end": 2.224,
+   "aligned": true
+  },
+  {
+   "word": "불렀고",
+   "start": 2.305,
+   "end": 2.605,
+   "aligned": true
+  }
+ ]
+}

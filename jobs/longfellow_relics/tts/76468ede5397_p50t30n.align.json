@@ -1,0 +1,35 @@
+{
+ "text": "미국 국민 시인 롱펠로 친필이라는데",
+ "words": [
+  {
+   "word": "미국",
+   "start": 0.06,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "국민",
+   "start": 0.342,
+   "end": 0.564,
+   "aligned": true
+  },
+  {
+   "word": "시인",
+   "start": 0.685,
+   "end": 0.806,
+   "aligned": true
+  },
+  {
+   "word": "롱펠로",
+   "start": 0.886,
+   "end": 1.229,
+   "aligned": true
+  },
+  {
+   "word": "친필이라는데",
+   "start": 1.309,
+   "end": 2.014,
+   "aligned": true
+  }
+ ]
+}

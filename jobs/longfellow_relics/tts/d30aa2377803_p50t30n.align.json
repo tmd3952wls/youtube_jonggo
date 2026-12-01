@@ -1,0 +1,29 @@
+{
+ "text": "40년 만에 35배로 뛰었죠",
+ "words": [
+  {
+   "word": "40년",
+   "start": 0.222,
+   "end": 0.444,
+   "aligned": true
+  },
+  {
+   "word": "만에",
+   "start": 0.505,
+   "end": 0.908,
+   "aligned": true
+  },
+  {
+   "word": "35배로",
+   "start": 0.929,
+   "end": 1.413,
+   "aligned": true
+  },
+  {
+   "word": "뛰었죠",
+   "start": 1.514,
+   "end": 1.918,
+   "aligned": true
+  }
+ ]
+}

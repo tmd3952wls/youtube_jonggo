@@ -1,0 +1,41 @@
+{
+ "text": "비서가 대신 썼을 수도 있다는 의심",
+ "words": [
+  {
+   "word": "비서가",
+   "start": 0.04,
+   "end": 0.402,
+   "aligned": true
+  },
+  {
+   "word": "대신",
+   "start": 0.462,
+   "end": 0.723,
+   "aligned": true
+  },
+  {
+   "word": "썼을",
+   "start": 0.844,
+   "end": 1.045,
+   "aligned": true
+  },
+  {
+   "word": "수도",
+   "start": 1.165,
+   "end": 1.246,
+   "aligned": true
+  },
+  {
+   "word": "있다는",
+   "start": 1.286,
+   "end": 1.587,
+   "aligned": true
+  },
+  {
+   "word": "의심",
+   "start": 1.648,
+   "end": 1.849,
+   "aligned": true
+  }
+ ]
+}

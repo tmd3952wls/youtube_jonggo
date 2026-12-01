@@ -1,0 +1,35 @@
+{
+ "text": "2만8천원 주고 산 낡은 편지",
+ "words": [
+  {
+   "word": "2만8천원",
+   "start": 0.02,
+   "end": 0.629,
+   "aligned": true
+  },
+  {
+   "word": "주고",
+   "start": 0.71,
+   "end": 0.872,
+   "aligned": true
+  },
+  {
+   "word": "산",
+   "start": 0.933,
+   "end": 1.034,
+   "aligned": true
+  },
+  {
+   "word": "낡은",
+   "start": 1.095,
+   "end": 1.338,
+   "aligned": true
+  },
+  {
+   "word": "편지",
+   "start": 1.419,
+   "end": 1.622,
+   "aligned": true
+  }
+ ]
+}
