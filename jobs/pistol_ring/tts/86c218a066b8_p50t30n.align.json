@@ -1,0 +1,35 @@
+{
+ "text": "결국 반지 권총 거래는 불발",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.04,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "반지",
+   "start": 0.363,
+   "end": 0.605,
+   "aligned": true
+  },
+  {
+   "word": "권총",
+   "start": 0.666,
+   "end": 0.928,
+   "aligned": true
+  },
+  {
+   "word": "거래는",
+   "start": 0.988,
+   "end": 1.271,
+   "aligned": true
+  },
+  {
+   "word": "불발",
+   "start": 1.371,
+   "end": 1.573,
+   "aligned": true
+  }
+ ]
+}

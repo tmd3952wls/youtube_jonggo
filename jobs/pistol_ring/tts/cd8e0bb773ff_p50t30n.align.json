@@ -1,0 +1,35 @@
+{
+ "text": "릭은 감정가보다 비싼 980만원까지 불렀지만",
+ "words": [
+  {
+   "word": "릭은",
+   "start": 0.06,
+   "end": 0.261,
+   "aligned": true
+  },
+  {
+   "word": "감정가보다",
+   "start": 0.341,
+   "end": 0.964,
+   "aligned": true
+  },
+  {
+   "word": "비싼",
+   "start": 1.024,
+   "end": 1.265,
+   "aligned": true
+  },
+  {
+   "word": "980만원까지",
+   "start": 1.405,
+   "end": 2.289,
+   "aligned": true
+  },
+  {
+   "word": "불렀지만",
+   "start": 2.349,
+   "end": 2.73,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "릭이 총기 전문가를 부르자",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.04,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "총기",
+   "start": 0.323,
+   "end": 0.585,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.645,
+   "end": 1.109,
+   "aligned": true
+  },
+  {
+   "word": "부르자",
+   "start": 1.209,
+   "end": 1.431,
+   "aligned": true
+  }
+ ]
+}

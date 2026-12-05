@@ -1,0 +1,884 @@
+[
+ {
+  "id": 0,
+  "start": 0.0,
+  "end": 0.96,
+  "text": "What can I help you with?"
+ },
+ {
+  "id": 1,
+  "start": 0.96,
+  "end": 3.08,
+  "text": "I'm here to sell my ring pistol today."
+ },
+ {
+  "id": 2,
+  "start": 3.08,
+  "end": 3.96,
+  "text": "Ring pistol?"
+ },
+ {
+  "id": 3,
+  "start": 3.96,
+  "end": 6.54,
+  "text": "Yeah."
+ },
+ {
+  "id": 4,
+  "start": 6.54,
+  "end": 8.74,
+  "text": "Damn, I've never seen one of these before."
+ },
+ {
+  "id": 5,
+  "start": 8.74,
+  "end": 11.06,
+  "text": "Hey, Pops, this might be something you'd be interested in."
+ },
+ {
+  "id": 6,
+  "start": 11.06,
+  "end": 11.66,
+  "text": "What?"
+ },
+ {
+  "id": 7,
+  "start": 11.66,
+  "end": 13.26,
+  "text": "It's a pistol ring."
+ },
+ {
+  "id": 8,
+  "start": 13.26,
+  "end": 14.06,
+  "text": "All right, what?"
+ },
+ {
+  "id": 9,
+  "start": 14.06,
+  "end": 16.82,
+  "text": "Yeah, it's like something James Bond would wear."
+ },
+ {
+  "id": 10,
+  "start": 16.82,
+  "end": 23.95,
+  "text": "Damn, Rick."
+ },
+ {
+  "id": 11,
+  "start": 23.95,
+  "end": 25.19,
+  "text": "I came down to the pawn shop today"
+ },
+ {
+  "id": 12,
+  "start": 25.19,
+  "end": 28.07,
+  "text": "to try to sell my 1800s antique ring pistol."
+ },
+ {
+  "id": 13,
+  "start": 28.07,
+  "end": 29.83,
+  "text": "They're very, very, very rare."
+ },
+ {
+  "id": 14,
+  "start": 29.83,
+  "end": 31.47,
+  "text": "I'm looking to sell it because I'm really"
+ },
+ {
+  "id": 15,
+  "start": 31.47,
+  "end": 32.87,
+  "text": "not a gun collector."
+ },
+ {
+  "id": 16,
+  "start": 32.87,
+  "end": 34.51,
+  "text": "I'm looking to get 9,000."
+ },
+ {
+  "id": 17,
+  "start": 34.51,
+  "end": 38.47,
+  "text": "I'll use it to buy some of the things I collect more often."
+ },
+ {
+  "id": 18,
+  "start": 38.47,
+  "end": 40.43,
+  "text": "When the hell did you get this set, son?"
+ },
+ {
+  "id": 19,
+  "start": 40.43,
+  "end": 43.83,
+  "text": "I picked it up off a collector overseas a couple of years ago."
+ },
+ {
+  "id": 20,
+  "start": 43.83,
+  "end": 46.15,
+  "text": "It's called an Imperial Protector."
+ },
+ {
+  "id": 21,
+  "start": 46.15,
+  "end": 47.91,
+  "text": "This is a six-shot version."
+ },
+ {
+  "id": 22,
+  "start": 47.91,
+  "end": 50.03,
+  "text": "I assume it was for gamblers."
+ },
+ {
+  "id": 23,
+  "start": 50.03,
+  "end": 52.43,
+  "text": "It's novelty, but it's also seriously a gun."
+ },
+ {
+  "id": 24,
+  "start": 52.43,
+  "end": 56.03,
+  "text": "I mean, it would really hurt getting shot with this thing."
+ },
+ {
+  "id": 25,
+  "start": 56.03,
+  "end": 58.31,
+  "text": "If you're setting in a card game with this on,"
+ },
+ {
+  "id": 26,
+  "start": 58.31,
+  "end": 61.99,
+  "text": "you would piss somebody off confused."
+ },
+ {
+  "id": 27,
+  "start": 61.99,
+  "end": 63.91,
+  "text": "Do you know the data manufacturer on this thing?"
+ },
+ {
+  "id": 28,
+  "start": 63.91,
+  "end": 65.99,
+  "text": "the late 1800s, that's what I was told."
+ },
+ {
+  "id": 29,
+  "start": 65.99,
+  "end": 68.23,
+  "text": "Probably earlier than that, because this is a pen fire."
+ },
+ {
+  "id": 30,
+  "start": 68.23,
+  "end": 69.83,
+  "text": "There's actually a little pen coming out"
+ },
+ {
+  "id": 31,
+  "start": 69.83,
+  "end": 70.99,
+  "text": "the side of the bullet."
+ },
+ {
+  "id": 32,
+  "start": 70.99,
+  "end": 73.23,
+  "text": "And when the hammer comes down, it hits that pen."
+ },
+ {
+  "id": 33,
+  "start": 73.23,
+  "end": 75.67,
+  "text": "It's one of the earliest cartridge systems used."
+ },
+ {
+  "id": 34,
+  "start": 75.67,
+  "end": 77.51,
+  "text": "I mean, it's a real attention-getter."
+ },
+ {
+  "id": 35,
+  "start": 77.51,
+  "end": 78.39,
+  "text": "Yes, it is."
+ },
+ {
+  "id": 36,
+  "start": 78.39,
+  "end": 81.19,
+  "text": "The first pen fire guns came out in the early 1800s,"
+ },
+ {
+  "id": 37,
+  "start": 81.19,
+  "end": 84.15,
+  "text": "and they were still using them during the Civil War."
+ },
+ {
+  "id": 38,
+  "start": 84.15,
+  "end": 86.31,
+  "text": "A tiny piece like this was not commonly seen,"
+ },
+ {
+  "id": 39,
+  "start": 86.31,
+  "end": 89.51,
+  "text": "but it was a great piece to get out of a bad situation."
+ },
+ {
+  "id": 40,
+  "start": 89.51,
+  "end": 92.23,
+  "text": "People didn't wear them just for fashion."
+ },
+ {
+  "id": 41,
+  "start": 92.23,
+  "end": 95.03,
+  "text": "I mean, the neat thing is it's really, really well done, though."
+ },
+ {
+  "id": 42,
+  "start": 95.03,
+  "end": 97.51,
+  "text": "You know, a lot of these old, odd little guns like this"
+ },
+ {
+  "id": 43,
+  "start": 97.51,
+  "end": 98.55,
+  "text": "were really cheaply made."
+ },
+ {
+  "id": 44,
+  "start": 98.55,
+  "end": 100.23,
+  "text": "I mean, the ring is sterling."
+ },
+ {
+  "id": 45,
+  "start": 100.23,
+  "end": 102.51,
+  "text": "This is really nice machining."
+ },
+ {
+  "id": 46,
+  "start": 102.51,
+  "end": 103.99,
+  "text": "It's in really good shape."
+ },
+ {
+  "id": 47,
+  "start": 103.99,
+  "end": 106.03,
+  "text": "Someone really spent some time"
+ },
+ {
+  "id": 48,
+  "start": 106.03,
+  "end": 108.47,
+  "text": "and spent some money making this thing."
+ },
+ {
+  "id": 49,
+  "start": 108.47,
+  "end": 110.35,
+  "text": "This pistol ring is one of those things"
+ },
+ {
+  "id": 50,
+  "start": 110.35,
+  "end": 112.83,
+  "text": "I've only heard about or seen in a book."
+ },
+ {
+  "id": 51,
+  "start": 112.83,
+  "end": 115.51,
+  "text": "And I've been doing this for a long time."
+ },
+ {
+  "id": 52,
+  "start": 115.51,
+  "end": 117.99,
+  "text": "It's unreal how cool this thing is."
+ },
+ {
+  "id": 53,
+  "start": 117.99,
+  "end": 119.67,
+  "text": "How much did you want for it?"
+ },
+ {
+  "id": 54,
+  "start": 119.67,
+  "end": 121.29,
+  "text": "A nine grand."
+ },
+ {
+  "id": 55,
+  "start": 121.29,
+  "end": 126.25,
+  "text": "They're pretty rare."
+ },
+ {
+  "id": 56,
+  "start": 126.25,
+  "end": 127.49,
+  "text": "Let me get a friend of mine down here."
+ },
+ {
+  "id": 57,
+  "start": 127.49,
+  "end": 129.05,
+  "text": "He's going to know more about this than I am."
+ },
+ {
+  "id": 58,
+  "start": 129.05,
+  "end": 130.49,
+  "text": "OK."
+ },
+ {
+  "id": 59,
+  "start": 130.49,
+  "end": 132.97,
+  "text": "It's just I've never seen one."
+ },
+ {
+  "id": 60,
+  "start": 132.97,
+  "end": 135.45,
+  "text": "Yeah, I hadn't either until I bought this one."
+ },
+ {
+  "id": 61,
+  "start": 135.45,
+  "end": 136.61,
+  "text": "All right, I'll be right back."
+ },
+ {
+  "id": 62,
+  "start": 136.61,
+  "end": 139.17,
+  "text": "This is the coolest gun I've seen in a long time."
+ },
+ {
+  "id": 63,
+  "start": 139.17,
+  "end": 140.53,
+  "text": "If everything checks out, I'll"
+ },
+ {
+  "id": 64,
+  "start": 140.53,
+  "end": 142.89,
+  "text": "be firing this at the gun range by the end of the day."
+ },
+ {
+  "id": 65,
+  "start": 142.89,
+  "end": 143.97,
+  "text": "Check this out."
+ },
+ {
+  "id": 66,
+  "start": 143.97,
+  "end": 146.25,
+  "text": "It's a ring gun."
+ },
+ {
+  "id": 67,
+  "start": 146.25,
+  "end": 148.89,
+  "text": "Ring gun."
+ },
+ {
+  "id": 68,
+  "start": 148.89,
+  "end": 150.21,
+  "text": "Usually the guys will call me down here"
+ },
+ {
+  "id": 69,
+  "start": 150.21,
+  "end": 151.86,
+  "text": "if they get something rare and obscure."
+ },
+ {
+  "id": 70,
+  "start": 152.53,
+  "end": 154.09,
+  "text": "I've been around guns my whole life,"
+ },
+ {
+  "id": 71,
+  "start": 154.09,
+  "end": 156.69,
+  "text": "and I'll tell you, it's always great to see something"
+ },
+ {
+  "id": 72,
+  "start": 156.69,
+  "end": 159.61,
+  "text": "that you only heard of or saw pictures of."
+ },
+ {
+  "id": 73,
+  "start": 159.61,
+  "end": 160.65,
+  "text": "This is kind of cool."
+ },
+ {
+  "id": 74,
+  "start": 160.65,
+  "end": 161.77,
+  "text": "You buy this in the States?"
+ },
+ {
+  "id": 75,
+  "start": 161.77,
+  "end": 162.89,
+  "text": "No, I bought it overseas."
+ },
+ {
+  "id": 76,
+  "start": 162.89,
+  "end": 164.41,
+  "text": "Overseas, yeah, I figured."
+ },
+ {
+  "id": 77,
+  "start": 164.41,
+  "end": 166.09,
+  "text": "The European gunsmiths, they were"
+ },
+ {
+  "id": 78,
+  "start": 166.09,
+  "end": 167.85,
+  "text": "making all kinds of little weird things."
+ },
+ {
+  "id": 79,
+  "start": 167.85,
+  "end": 169.89,
+  "text": "This is the Imperial Protector."
+ },
+ {
+  "id": 80,
+  "start": 169.89,
+  "end": 173.49,
+  "text": "Basically French, mid-1800s, 1880s."
+ },
+ {
+  "id": 81,
+  "start": 173.49,
+  "end": 177.05,
+  "text": "Unbelievably well-made gun, and they're very scarce."
+ },
+ {
+  "id": 82,
+  "start": 177.05,
+  "end": 178.73,
+  "text": "You had to be rich to buy something like this."
+ },
+ {
+  "id": 83,
+  "start": 178.73,
+  "end": 180.37,
+  "text": "I mean, this is not something you went down"
+ },
+ {
+  "id": 84,
+  "start": 180.37,
+  "end": 181.93,
+  "text": "to your local gunsmith and bought."
+ },
+ {
+  "id": 85,
+  "start": 181.93,
+  "end": 183.89,
+  "text": "They were pieces of art."
+ },
+ {
+  "id": 86,
+  "start": 183.89,
+  "end": 185.89,
+  "text": "You would take a little screwdriver, unscrew the center"
+ },
+ {
+  "id": 87,
+  "start": 185.89,
+  "end": 188.97,
+  "text": "cylinder, take it out, load the rounds, put it back in,"
+ },
+ {
+  "id": 88,
+  "start": 188.97,
+  "end": 190.93,
+  "text": "screw it back in again, and then you"
+ },
+ {
+  "id": 89,
+  "start": 190.93,
+  "end": 195.57,
+  "text": "would cock the hammer over here on the side."
+ },
+ {
+  "id": 90,
+  "start": 195.57,
+  "end": 195.97,
+  "text": "Right."
+ },
+ {
+  "id": 91,
+  "start": 195.97,
+  "end": 199.09,
+  "text": "When you fired it, the hammer would act as a blast shield."
+ },
+ {
+  "id": 92,
+  "start": 199.09,
+  "end": 201.81,
+  "text": "Also, a flame would come out where the pin was."
+ },
+ {
+  "id": 93,
+  "start": 201.81,
+  "end": 202.97,
+  "text": "It was intimidating."
+ },
+ {
+  "id": 94,
+  "start": 202.97,
+  "end": 203.53,
+  "text": "Yeah."
+ },
+ {
+  "id": 95,
+  "start": 203.53,
+  "end": 205.61,
+  "text": "I'd hate to sit across a poker table with somebody"
+ },
+ {
+  "id": 96,
+  "start": 205.61,
+  "end": 207.77,
+  "text": "wearing one of these, but yeah."
+ },
+ {
+  "id": 97,
+  "start": 207.77,
+  "end": 209.09,
+  "text": "All right."
+ },
+ {
+  "id": 98,
+  "start": 209.09,
+  "end": 211.25,
+  "text": "So what did they go for?"
+ },
+ {
+  "id": 99,
+  "start": 211.25,
+  "end": 213.17,
+  "text": "You didn't have any ammunition with it, did you?"
+ },
+ {
+  "id": 100,
+  "start": 213.17,
+  "end": 214.05,
+  "text": "No, no."
+ },
+ {
+  "id": 101,
+  "start": 214.05,
+  "end": 215.77,
+  "text": "Unfortunately, they were very rare."
+ },
+ {
+  "id": 102,
+  "start": 215.77,
+  "end": 218.45,
+  "text": "Normally, I see them go from between 4,000 to 6,000."
+ },
+ {
+  "id": 103,
+  "start": 219.57,
+  "end": 223.41,
+  "text": "Of course, the ammunition would make it more."
+ },
+ {
+  "id": 104,
+  "start": 223.41,
+  "end": 225.93,
+  "text": "At a recent auction, one was up for sale."
+ },
+ {
+  "id": 105,
+  "start": 225.93,
+  "end": 233.27,
+  "text": "Two guys started going at it, and it went for 11,5."
+ },
+ {
+  "id": 106,
+  "start": 233.27,
+  "end": 234.43,
+  "text": "OK."
+ },
+ {
+  "id": 107,
+  "start": 234.43,
+  "end": 235.59,
+  "text": "Thanks, Tony. I really appreciate it."
+ },
+ {
+  "id": 108,
+  "start": 235.59,
+  "end": 236.63,
+  "text": "Hey, Rick. Good seeing you."
+ },
+ {
+  "id": 109,
+  "start": 236.63,
+  "end": 237.47,
+  "text": "Hey, Tony."
+ },
+ {
+  "id": 110,
+  "start": 237.47,
+  "end": 238.27,
+  "text": "Hey, Claire."
+ },
+ {
+  "id": 111,
+  "start": 238.27,
+  "end": 239.07,
+  "text": "Any time."
+ },
+ {
+  "id": 112,
+  "start": 239.07,
+  "end": 241.78,
+  "text": "Bye-bye."
+ },
+ {
+  "id": 113,
+  "start": 241.78,
+  "end": 244.06,
+  "text": "I'll give you 3,000 for it."
+ },
+ {
+  "id": 114,
+  "start": 244.06,
+  "end": 244.86,
+  "text": "No, no."
+ },
+ {
+  "id": 115,
+  "start": 244.86,
+  "end": 247.42,
+  "text": "Can't do it, sorry."
+ },
+ {
+  "id": 116,
+  "start": 247.42,
+  "end": 248.94,
+  "text": "9 grand."
+ },
+ {
+  "id": 117,
+  "start": 248.94,
+  "end": 250.3,
+  "text": "They're pretty rare."
+ },
+ {
+  "id": 118,
+  "start": 250.3,
+  "end": 252.14,
+  "text": "It's a nice piece."
+ },
+ {
+  "id": 119,
+  "start": 252.14,
+  "end": 254.58,
+  "text": "I agree it's a nice piece."
+ },
+ {
+  "id": 120,
+  "start": 254.58,
+  "end": 258.18,
+  "text": "But you have to understand, too, that we're not collectors."
+ },
+ {
+  "id": 121,
+  "start": 258.18,
+  "end": 260.42,
+  "text": "I understand."
+ },
+ {
+  "id": 122,
+  "start": 260.42,
+  "end": 261.38,
+  "text": "Would you take four?"
+ },
+ {
+  "id": 123,
+  "start": 263.78,
+  "end": 267.26,
+  "text": "No, I've seen them at 11,000, 12,000, 14,000."
+ },
+ {
+  "id": 124,
+  "start": 267.26,
+  "end": 269.5,
+  "text": "Asking for it or the asking for it."
+ },
+ {
+  "id": 125,
+  "start": 269.5,
+  "end": 270.78,
+  "text": "And I've seen some sold."
+ },
+ {
+  "id": 126,
+  "start": 270.78,
+  "end": 275.28,
+  "text": "I saw another one sell it with a broken spring for $7,500."
+ },
+ {
+  "id": 127,
+  "start": 275.28,
+  "end": 277.68,
+  "text": "You know, I'd go $5,000."
+ },
+ {
+  "id": 128,
+  "start": 277.68,
+  "end": 278.88,
+  "text": "No."
+ },
+ {
+  "id": 129,
+  "start": 278.88,
+  "end": 279.84,
+  "text": "OK."
+ },
+ {
+  "id": 130,
+  "start": 279.84,
+  "end": 282.52,
+  "text": "I really want this, but this guy isn't making it easy."
+ },
+ {
+  "id": 131,
+  "start": 282.52,
+  "end": 284.48,
+  "text": "I may have to go more than Tony's estimate,"
+ },
+ {
+  "id": 132,
+  "start": 284.48,
+  "end": 286.44,
+  "text": "because I really think it's worth the risk."
+ },
+ {
+  "id": 133,
+  "start": 286.44,
+  "end": 288.56,
+  "text": "When something this cool comes in the store,"
+ },
+ {
+  "id": 134,
+  "start": 288.56,
+  "end": 291.48,
+  "text": "you just got to go for it."
+ },
+ {
+  "id": 135,
+  "start": 291.48,
+  "end": 294.92,
+  "text": "$7,000 would be my top dollar."
+ },
+ {
+  "id": 136,
+  "start": 294.92,
+  "end": 295.96,
+  "text": "$100 bills."
+ },
+ {
+  "id": 137,
+  "start": 295.96,
+  "end": 300.43,
+  "text": "No, can't do it."
+ },
+ {
+  "id": 138,
+  "start": 300.43,
+  "end": 302.43,
+  "text": "What would be your best price?"
+ },
+ {
+  "id": 139,
+  "start": 302.43,
+  "end": 306.9,
+  "text": "Bottom line, 8,500, that's it."
+ },
+ {
+  "id": 140,
+  "start": 306.9,
+  "end": 315.17,
+  "text": "As amazing as this thing is,"
+ },
+ {
+  "id": 141,
+  "start": 315.17,
+  "end": 317.17,
+  "text": "I'm sorry, I just can't do it."
+ },
+ {
+  "id": 142,
+  "start": 317.17,
+  "end": 319.17,
+  "text": "Thanks, thank you."
+ },
+ {
+  "id": 143,
+  "start": 319.17,
+  "end": 324.03,
+  "text": "It really sucks to see that pistol ring walk out of here,"
+ },
+ {
+  "id": 144,
+  "start": 324.03,
+  "end": 327.03,
+  "text": "but I was already thousands over what I felt comfortable"
+ },
+ {
+  "id": 145,
+  "start": 327.03,
+  "end": 330.03,
+  "text": "and he only went down 500 bucks."
+ },
+ {
+  "id": 146,
+  "start": 330.03,
+  "end": 332.03,
+  "text": "He can take it somewhere else."
+ }
+]

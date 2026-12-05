@@ -1,0 +1,29 @@
+{
+ "text": "1800년대 프랑스 부자들의 반지인데",
+ "words": [
+  {
+   "word": "1800년대",
+   "start": 0.121,
+   "end": 0.604,
+   "aligned": true
+  },
+  {
+   "word": "프랑스",
+   "start": 0.685,
+   "end": 1.007,
+   "aligned": true
+  },
+  {
+   "word": "부자들의",
+   "start": 1.067,
+   "end": 1.41,
+   "aligned": true
+  },
+  {
+   "word": "반지인데",
+   "start": 1.47,
+   "end": 1.832,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "근데 경매에선 두 사람이 맞붙어서",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "경매에선",
+   "start": 0.342,
+   "end": 0.805,
+   "aligned": true
+  },
+  {
+   "word": "두",
+   "start": 0.905,
+   "end": 0.986,
+   "aligned": true
+  },
+  {
+   "word": "사람이",
+   "start": 1.026,
+   "end": 1.268,
+   "aligned": true
+  },
+  {
+   "word": "맞붙어서",
+   "start": 1.328,
+   "end": 1.791,
+   "aligned": true
+  }
+ ]
+}

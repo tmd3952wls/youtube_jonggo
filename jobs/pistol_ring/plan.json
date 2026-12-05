@@ -1,0 +1,333 @@
+{
+  "title_lines": [
+    {
+      "text": "진짜 총알이 나가는",
+      "color": "yellow"
+    },
+    {
+      "text": "반지 권총의 결말",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "1,260만원짜리 반지 권총, 릭이 끝내 못 산 이유?!",
+    "description": "총알 6발이 들어가는 1800년대 프랑스 반지 권총! 감정가보다 비싸게 불렀는데도 거래가 깨진 이유는... #전당포사나이들 #릭해리슨 #반지권총 #골동품 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "반지권총",
+      "골동품",
+      "앤티크",
+      "총",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "반지 권총으로 [big:yellow:1,260만원] 부른 손님",
+      "broll_t": 174.0,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "평범한 반지 같지만 [cyan:6연발] 진짜 총",
+      "broll_t": 84.2,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/40600.mp4",
+          "t": 6.8,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 50,
+      "to_id": 50,
+      "subs": [
+        "@릭 [cyan:책에서나] 보던 물건이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 52,
+      "to_id": 52,
+      "subs": [
+        "{big} @릭 [green:끝내주네요]"
+      ],
+      "sfx": "pop/037_카툰 팝",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 53,
+      "to_id": 54,
+      "subs": [
+        "@릭 얼마 원하세요?",
+        "{big} @손님 [yellow:1,260만원]"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭이 총기 전문가를 부르자",
+      "broll_t": 152.2,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 69,
+      "to_id": 69,
+      "subs": [
+        "@감정사 [cyan:희귀한] 총이면 절 부르죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "1800년대 [cyan:프랑스] 부자들의 반지인데",
+      "broll_t": 158.9,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/5223.mp4",
+          "t": 2.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "subs": [
+        "@감정사 아무 데서나 못 사는 [orange:명품]이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "드라이버로 풀어서 [cyan:6발]을 넣고",
+      "broll_t": 183.9,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "narration",
+      "text": "쏘면 옆으로 [orange:불꽃]까지 튀었다고",
+      "broll_t": 196.9,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/51651.mp4",
+          "t": 3.2,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 98,
+      "to_id": 98,
+      "subs": [
+        "@릭 시세는 얼마예요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 102,
+      "to_id": 102,
+      "subs": [
+        "@감정사 보통 [yellow:560만~840만원]"
+      ],
+      "sfx": "ding/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "근데 경매에선 [cyan:두 사람]이 맞붙어서",
+      "broll_t": 225.0,
+      "broll_id": 0,
+      "sfx": "question/171_먼가 이상할때 띠용"
+    },
+    {
+      "type": "clip",
+      "from_id": 105,
+      "to_id": 105,
+      "skip_words": 6,
+      "subs": [
+        "{big} @감정사 [green:1,610만원]!"
+      ],
+      "sfx": "surprise/375_Shocked4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 113,
+      "to_id": 113,
+      "subs": [
+        "@릭 [yellow:420만원] 드릴게요"
+      ],
+      "sfx": "ding/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 114,
+      "to_id": 114,
+      "subs": [
+        "@손님 [red:안 돼요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 116,
+      "to_id": 117,
+      "subs": [
+        "@손님 [yellow:1,260만원]이요",
+        "@손님 [orange:귀한] 물건이라고요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 122,
+      "to_id": 122,
+      "subs": [
+        "@릭 [yellow:560만원]은요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 126,
+      "to_id": 126,
+      "subs": [
+        "@손님 스프링 [orange:고장 난] 것도 // @손님 [yellow:1,050만원]에 팔렸어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 127,
+      "to_id": 128,
+      "subs": [
+        "@릭 [yellow:700만원] 쏠게요",
+        "{big} @손님 [red:싫어요]"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 131,
+      "to_id": 132,
+      "subs": [
+        "@릭 감정가보다 [yellow:더] 줘야겠어요",
+        "@릭 [orange:모험]할 가치가 있거든요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그렇게 [yellow:980만원]까지 불렀지만",
+      "broll_t": 298.0,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음"
+    },
+    {
+      "type": "narration",
+      "text": "손님은 [yellow:1,190만원]에서 꿈쩍도 안 했고",
+      "broll_t": 314.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 145,
+      "to_id": 145,
+      "subs": [
+        "@릭 고작 [red:70만원] 깎아 주더라고요"
+      ],
+      "sfx": "fail/099_허무한 결말",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 반지 권총 거래는 [red:불발]",
+      "broll_t": 323.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "릭이 부른 [yellow:980만원]은",
+      "broll_t": 286.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "감정가보다 [green:140만원]이나 높았죠",
+      "broll_t": 66.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 208.0,
+      "to": 210.8,
+      "cx": 0.3,
+      "cy": 0.35,
+      "h": 0.78
+    },
+    {
+      "from": 227.4,
+      "to": 228.7,
+      "cx": 0.32,
+      "cy": 0.4,
+      "h": 0.85
+    },
+    {
+      "from": 282.3,
+      "to": 284.6,
+      "cx": 0.58,
+      "cy": 0.35,
+      "h": 0.8
+    },
+    {
+      "from": 297.6,
+      "to": 302.2,
+      "cx": 0.55,
+      "cy": 0.45,
+      "h": 1.0
+    }
+  ]
+}

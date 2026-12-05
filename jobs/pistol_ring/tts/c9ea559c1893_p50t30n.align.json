@@ -1,0 +1,23 @@
+{
+ "text": "그렇게 980만원까지 불렀지만",
+ "words": [
+  {
+   "word": "그렇게",
+   "start": 0.02,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "980만원까지",
+   "start": 0.523,
+   "end": 1.268,
+   "aligned": true
+  },
+  {
+   "word": "불렀지만",
+   "start": 1.328,
+   "end": 1.711,
+   "aligned": true
+  }
+ ]
+}

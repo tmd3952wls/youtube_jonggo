@@ -1,0 +1,35 @@
+{
+ "text": "손님은 1,190만원에서 꿈쩍도 안 했고",
+ "words": [
+  {
+   "word": "손님은",
+   "start": 0.04,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "1,190만원에서",
+   "start": 0.403,
+   "end": 1.49,
+   "aligned": true
+  },
+  {
+   "word": "꿈쩍도",
+   "start": 1.571,
+   "end": 1.974,
+   "aligned": true
+  },
+  {
+   "word": "안",
+   "start": 2.014,
+   "end": 2.074,
+   "aligned": true
+  },
+  {
+   "word": "했고",
+   "start": 2.115,
+   "end": 2.336,
+   "aligned": true
+  }
+ ]
+}

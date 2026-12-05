@@ -1,0 +1,173 @@
+[
+  {
+    "text": "반지 권총으로",
+    "start": 0.0,
+    "end": 0.979,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.5
+  },
+  {
+    "text": "1,260만원 부른 손님",
+    "start": 0.979,
+    "end": 2.5,
+    "method": "whisperx",
+    "prop_start": 0.53,
+    "seg_start": 0.0,
+    "seg_end": 2.5
+  },
+  {
+    "text": "평범한 반지 같지만",
+    "start": 2.5,
+    "end": 3.559,
+    "method": "whisperx",
+    "prop_start": 2.5,
+    "seg_start": 2.5,
+    "seg_end": 4.733
+  },
+  {
+    "text": "6연발 진짜 총",
+    "start": 3.559,
+    "end": 4.733,
+    "method": "whisperx",
+    "prop_start": 3.395,
+    "seg_start": 2.5,
+    "seg_end": 4.733
+  },
+  {
+    "text": "릭이 총기 전문가를 부르자",
+    "start": 10.067,
+    "end": 11.633,
+    "method": "whisperx",
+    "prop_start": 10.067,
+    "seg_start": 10.067,
+    "seg_end": 11.633
+  },
+  {
+    "text": "1800년대 프랑스",
+    "start": 13.333,
+    "end": 14.35,
+    "method": "whisperx",
+    "prop_start": 13.333,
+    "seg_start": 13.333,
+    "seg_end": 15.367
+  },
+  {
+    "text": "부자들의 반지인데",
+    "start": 14.35,
+    "end": 15.367,
+    "method": "whisperx",
+    "prop_start": 14.663,
+    "seg_start": 13.333,
+    "seg_end": 15.367
+  },
+  {
+    "text": "드라이버로 풀어서 6발을 넣고",
+    "start": 16.967,
+    "end": 18.7,
+    "method": "whisperx",
+    "prop_start": 16.967,
+    "seg_start": 16.967,
+    "seg_end": 18.7
+  },
+  {
+    "text": "쏘면 옆으로 불꽃까지 튀었다고",
+    "start": 18.7,
+    "end": 20.433,
+    "method": "whisperx",
+    "prop_start": 18.7,
+    "seg_start": 18.7,
+    "seg_end": 20.433
+  },
+  {
+    "text": "근데 경매에선 두",
+    "start": 24.5,
+    "end": 25.476,
+    "method": "whisperx",
+    "prop_start": 24.5,
+    "seg_start": 24.5,
+    "seg_end": 26.5
+  },
+  {
+    "text": "사람이 맞붙어서",
+    "start": 25.476,
+    "end": 26.5,
+    "method": "whisperx",
+    "prop_start": 25.745,
+    "seg_start": 24.5,
+    "seg_end": 26.5
+  },
+  {
+    "text": "그렇게 980만원까지 불렀지만",
+    "start": 38.833,
+    "end": 40.667,
+    "method": "whisperx",
+    "prop_start": 38.833,
+    "seg_start": 38.833,
+    "seg_end": 40.667
+  },
+  {
+    "text": "손님은 1,190만원에서",
+    "start": 40.667,
+    "end": 42.188,
+    "method": "whisperx",
+    "prop_start": 40.667,
+    "seg_start": 40.667,
+    "seg_end": 43.1
+  },
+  {
+    "text": "꿈쩍도 안 했고",
+    "start": 42.188,
+    "end": 43.1,
+    "method": "whisperx",
+    "prop_start": 42.454,
+    "seg_start": 40.667,
+    "seg_end": 43.1
+  },
+  {
+    "text": "결국 반지 권총",
+    "start": 44.433,
+    "end": 45.371,
+    "method": "whisperx",
+    "prop_start": 44.433,
+    "seg_start": 44.433,
+    "seg_end": 46.2
+  },
+  {
+    "text": "거래는 불발",
+    "start": 45.371,
+    "end": 46.2,
+    "method": "whisperx",
+    "prop_start": 45.143,
+    "seg_start": 44.433,
+    "seg_end": 46.2
+  },
+  {
+    "text": "릭이 부른 980만원은",
+    "start": 46.2,
+    "end": 47.667,
+    "method": "whisperx",
+    "prop_start": 46.2,
+    "seg_start": 46.2,
+    "seg_end": 47.667
+  },
+  {
+    "text": "감정가보다",
+    "start": 47.667,
+    "end": 48.423,
+    "method": "whisperx",
+    "prop_start": 47.667,
+    "seg_start": 47.667,
+    "seg_end": 50.0
+  },
+  {
+    "text": "140만원이나 높았죠",
+    "start": 48.423,
+    "end": 50.0,
+    "method": "whisperx",
+    "prop_start": 48.107,
+    "seg_start": 47.667,
+    "seg_end": 50.0
+  }
+]

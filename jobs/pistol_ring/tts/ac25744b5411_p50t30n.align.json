@@ -1,0 +1,23 @@
+{
+ "text": "릭이 부른 980만원은",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.041,
+   "end": 0.203,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 0.304,
+   "end": 0.425,
+   "aligned": true
+  },
+  {
+   "word": "980만원은",
+   "start": 0.446,
+   "end": 0.79,
+   "aligned": true
+  }
+ ]
+}

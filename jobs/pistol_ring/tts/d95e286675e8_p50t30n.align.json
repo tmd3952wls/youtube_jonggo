@@ -1,0 +1,29 @@
+{
+ "text": "쏘면 옆으로 불꽃까지 튀었다고",
+ "words": [
+  {
+   "word": "쏘면",
+   "start": 0.081,
+   "end": 0.284,
+   "aligned": true
+  },
+  {
+   "word": "옆으로",
+   "start": 0.345,
+   "end": 0.629,
+   "aligned": true
+  },
+  {
+   "word": "불꽃까지",
+   "start": 0.71,
+   "end": 1.156,
+   "aligned": true
+  },
+  {
+   "word": "튀었다고",
+   "start": 1.237,
+   "end": 1.602,
+   "aligned": true
+  }
+ ]
+}

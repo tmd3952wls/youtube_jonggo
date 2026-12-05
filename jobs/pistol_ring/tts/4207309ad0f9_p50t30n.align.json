@@ -1,0 +1,35 @@
+{
+ "text": "반지 권총으로 1,260만원 부른 손님",
+ "words": [
+  {
+   "word": "반지",
+   "start": 0.04,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "권총으로",
+   "start": 0.343,
+   "end": 1.008,
+   "aligned": true
+  },
+  {
+   "word": "1,260만원",
+   "start": 1.029,
+   "end": 1.835,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 1.936,
+   "end": 2.077,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 2.158,
+   "end": 2.339,
+   "aligned": true
+  }
+ ]
+}

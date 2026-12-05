@@ -1,0 +1,23 @@
+{
+ "text": "감정가보다 140만원이나 높았죠",
+ "words": [
+  {
+   "word": "감정가보다",
+   "start": 0.04,
+   "end": 0.645,
+   "aligned": true
+  },
+  {
+   "word": "140만원이나",
+   "start": 0.806,
+   "end": 1.591,
+   "aligned": true
+  },
+  {
+   "word": "높았죠",
+   "start": 1.631,
+   "end": 2.115,
+   "aligned": true
+  }
+ ]
+}

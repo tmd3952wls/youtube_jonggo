@@ -1,0 +1,29 @@
+{
+ "text": "드라이버로 풀어서 6발을 넣고",
+ "words": [
+  {
+   "word": "드라이버로",
+   "start": 0.02,
+   "end": 0.385,
+   "aligned": true
+  },
+  {
+   "word": "풀어서",
+   "start": 0.466,
+   "end": 0.81,
+   "aligned": true
+  },
+  {
+   "word": "6발을",
+   "start": 1.033,
+   "end": 1.337,
+   "aligned": true
+  },
+  {
+   "word": "넣고",
+   "start": 1.398,
+   "end": 1.58,
+   "aligned": true
+  }
+ ]
+}
