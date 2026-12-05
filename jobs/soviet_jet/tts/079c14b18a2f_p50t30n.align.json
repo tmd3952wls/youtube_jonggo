@@ -1,0 +1,41 @@
+{
+ "text": "엔진도 기체도 부식 하나 없이 깨끗",
+ "words": [
+  {
+   "word": "엔진도",
+   "start": 0.02,
+   "end": 0.384,
+   "aligned": true
+  },
+  {
+   "word": "기체도",
+   "start": 0.444,
+   "end": 0.787,
+   "aligned": true
+  },
+  {
+   "word": "부식",
+   "start": 0.888,
+   "end": 1.09,
+   "aligned": true
+  },
+  {
+   "word": "하나",
+   "start": 1.151,
+   "end": 1.332,
+   "aligned": true
+  },
+  {
+   "word": "없이",
+   "start": 1.373,
+   "end": 1.595,
+   "aligned": true
+  },
+  {
+   "word": "깨끗",
+   "start": 1.655,
+   "end": 1.857,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+  "title_lines": [
+    {
+      "text": "2억8천만원 부른",
+      "color": "yellow"
+    },
+    {
+      "text": "소련 전투기의 결말",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "2억8천만원짜리 소련 전투기, 릭이 끝내 안 산 이유?!",
+    "description": "탑건 출신 조종사가 직접 몰아 본 소련 L-39 전투기! 상태는 완벽했지만 릭을 겁먹게 한 건 따로 있었다... #전당포사나이들 #릭해리슨 #전투기 #탑건 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "전투기",
+      "소련",
+      "L-39",
+      "탑건",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "소련 전투기로 [big:yellow:2억8천만원] 부른 손님",
+      "broll_t": 56.0,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "체코에서 만든 [cyan:L-39] 훈련기라는데",
+      "broll_t": 29.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 12,
+      "to_id": 13,
+      "subs": [
+        "@감정사 [cyan:17년차] 전투기 조종사",
+        "@감정사 [cyan:탑건] 졸업생이에요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 38,
+      "to_id": 38,
+      "subs": [
+        "@릭 전 제트기는 [orange:1도] 몰라요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 39,
+      "to_id": 39,
+      "subs": [
+        "{big} @감정사 [green:시작 좋네요]"
+      ],
+      "sfx": "pop/037_카툰 팝",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "엔진부터 [cyan:조종석]까지 직접 점검하는데",
+      "broll_t": 93.3,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/6770.mp4",
+          "t": 4.6,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "엔진도 기체도 [green:부식 하나 없이] 깨끗",
+      "broll_t": 88.4,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 75,
+      "to_id": 77,
+      "subs": [
+        "@감정사 첨리, 타 볼래요?",
+        "@첨리 사양할게요",
+        "@첨리 [orange:보험]이 없어서요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 78,
+      "to_id": 79,
+      "subs": [
+        "@감정사 같이 타실래요?",
+        "{big} @릭 [red:아뇨]"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 84,
+      "subs": [
+        "@릭 [orange:무서워요]",
+        "@릭 그게 다예요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 혼자 [cyan:시험 비행]에 나섰다",
+      "broll_t": 186.0,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/46956.mp4",
+          "t": 11.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "360도 회전에도 [green:고장 하나] 없었고",
+      "broll_t": 199.0,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 122,
+      "to_id": 123,
+      "subs": [
+        "@감정사 이 기종은 [yellow:1억4천만원]부터",
+        "@감정사 [yellow:14억원] 가까이도 가요"
+      ],
+      "sfx": "ding/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "감정가는 [yellow:2억3,800만원]에서",
+      "broll_t": 206.5,
+      "broll_id": 0,
+      "sfx": "ding/467_코인4"
+    },
+    {
+      "type": "narration",
+      "text": "[yellow:2억5,200만원] 사이",
+      "broll_t": 195.5,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "문제는 [red:유지비]였는데",
+      "broll_t": 175.7,
+      "broll_id": 0,
+      "sfx": "question/171_먼가 이상할때 띠용"
+    },
+    {
+      "type": "clip",
+      "from_id": 139,
+      "to_id": 139,
+      "subs": [
+        "{big} @감정사 대략 [red:700만원]"
+      ],
+      "sfx": "surprise/375_Shocked4",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 142,
+      "to_id": 142,
+      "subs": [
+        "@릭 와... [orange:한 달에]요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 151,
+      "to_id": 152,
+      "subs": [
+        "@릭 얼마 원하세요?",
+        "{big} @손님 [yellow:2억8천만원]"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 166,
+      "to_id": 166,
+      "subs": [
+        "@손님 [yellow:2억1천만원]이면 생각해 볼게요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭은 [yellow:1억1,200만원]에서 꿈쩍도 안 했고",
+      "broll_t": 340.8,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음",
+      "ext": [
+        {
+          "file": "ext/46953.mp4",
+          "t": 7.6,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 174,
+      "to_id": 175,
+      "skip_words": 7,
+      "subs": [
+        "@릭 이거 손댔다간",
+        "{big} @릭 [red:쫄딱 망해요]"
+      ],
+      "sfx": "fail/099_허무한 결말",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 전투기 거래는 [red:불발]",
+      "broll_t": 166.0,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "세워만 둬도 한 달 [red:700만원]",
+      "broll_t": 41.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "1년이면 [red:8,400만원]이 날아가죠",
+      "broll_t": 3.5,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": []
+}

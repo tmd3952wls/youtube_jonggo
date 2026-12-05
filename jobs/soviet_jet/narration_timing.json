@@ -1,0 +1,200 @@
+[
+  {
+    "text": "소련 전투기로",
+    "start": 0.0,
+    "end": 0.753,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.2
+  },
+  {
+    "text": "2억8천만원",
+    "start": 0.753,
+    "end": 1.596,
+    "method": "whisperx",
+    "prop_start": 0.503,
+    "seg_start": 0.0,
+    "seg_end": 2.2
+  },
+  {
+    "text": "부른 손님",
+    "start": 1.596,
+    "end": 2.2,
+    "method": "whisperx",
+    "prop_start": 1.869,
+    "seg_start": 0.0,
+    "seg_end": 2.2
+  },
+  {
+    "text": "체코에서 만든",
+    "start": 2.2,
+    "end": 3.036,
+    "method": "whisperx",
+    "prop_start": 2.2,
+    "seg_start": 2.2,
+    "seg_end": 4.633
+  },
+  {
+    "text": "L-39 훈련기라는데",
+    "start": 3.036,
+    "end": 4.633,
+    "method": "whisperx",
+    "prop_start": 2.888,
+    "seg_start": 2.2,
+    "seg_end": 4.633
+  },
+  {
+    "text": "엔진부터 조종석까지",
+    "start": 10.267,
+    "end": 11.489,
+    "method": "whisperx",
+    "prop_start": 10.267,
+    "seg_start": 10.267,
+    "seg_end": 12.667
+  },
+  {
+    "text": "직접 점검하는데",
+    "start": 11.489,
+    "end": 12.667,
+    "method": "whisperx",
+    "prop_start": 11.901,
+    "seg_start": 10.267,
+    "seg_end": 12.667
+  },
+  {
+    "text": "엔진도 기체도 부식",
+    "start": 12.667,
+    "end": 13.768,
+    "method": "whisperx",
+    "prop_start": 12.667,
+    "seg_start": 12.667,
+    "seg_end": 14.6
+  },
+  {
+    "text": "하나 없이 깨끗",
+    "start": 13.768,
+    "end": 14.6,
+    "method": "whisperx",
+    "prop_start": 13.934,
+    "seg_start": 12.667,
+    "seg_end": 14.6
+  },
+  {
+    "text": "결국 혼자 시험",
+    "start": 19.767,
+    "end": 20.582,
+    "method": "whisperx",
+    "prop_start": 19.767,
+    "seg_start": 19.767,
+    "seg_end": 21.433
+  },
+  {
+    "text": "비행에 나섰다",
+    "start": 20.582,
+    "end": 21.437,
+    "method": "whisperx",
+    "prop_start": 20.829,
+    "seg_start": 19.767,
+    "seg_end": 21.433
+  },
+  {
+    "text": "360도 회전에도",
+    "start": 21.433,
+    "end": 22.547,
+    "method": "whisperx",
+    "prop_start": 21.433,
+    "seg_start": 21.433,
+    "seg_end": 23.533
+  },
+  {
+    "text": "고장 하나 없었고",
+    "start": 22.547,
+    "end": 23.533,
+    "method": "whisperx",
+    "prop_start": 22.177,
+    "seg_start": 21.433,
+    "seg_end": 23.533
+  },
+  {
+    "text": "감정가는 2억3,800만원에서",
+    "start": 28.333,
+    "end": 30.3,
+    "method": "whisperx",
+    "prop_start": 28.333,
+    "seg_start": 28.333,
+    "seg_end": 30.3
+  },
+  {
+    "text": "2억5,200만원 사이",
+    "start": 30.3,
+    "end": 31.667,
+    "method": "whisperx",
+    "prop_start": 30.3,
+    "seg_start": 30.3,
+    "seg_end": 31.667
+  },
+  {
+    "text": "문제는 유지비였는데",
+    "start": 31.667,
+    "end": 32.867,
+    "method": "whisperx",
+    "prop_start": 31.667,
+    "seg_start": 31.667,
+    "seg_end": 32.867
+  },
+  {
+    "text": "릭은 1억1,200만원에서",
+    "start": 37.967,
+    "end": 39.727,
+    "method": "whisperx",
+    "prop_start": 37.967,
+    "seg_start": 37.967,
+    "seg_end": 40.667
+  },
+  {
+    "text": "꿈쩍도 안 했고",
+    "start": 39.727,
+    "end": 40.667,
+    "method": "whisperx",
+    "prop_start": 39.966,
+    "seg_start": 37.967,
+    "seg_end": 40.667
+  },
+  {
+    "text": "결국 전투기 거래는 불발",
+    "start": 43.033,
+    "end": 44.6,
+    "method": "whisperx",
+    "prop_start": 43.033,
+    "seg_start": 43.033,
+    "seg_end": 44.6
+  },
+  {
+    "text": "세워만 둬도 한 달 700만원",
+    "start": 44.6,
+    "end": 46.333,
+    "method": "whisperx",
+    "prop_start": 44.6,
+    "seg_start": 44.6,
+    "seg_end": 46.333
+  },
+  {
+    "text": "1년이면 8,400만원이",
+    "start": 46.333,
+    "end": 47.877,
+    "method": "whisperx",
+    "prop_start": 46.333,
+    "seg_start": 46.333,
+    "seg_end": 48.633
+  },
+  {
+    "text": "날아가죠",
+    "start": 47.877,
+    "end": 48.633,
+    "method": "whisperx",
+    "prop_start": 48.067,
+    "seg_start": 46.333,
+    "seg_end": 48.633
+  }
+]

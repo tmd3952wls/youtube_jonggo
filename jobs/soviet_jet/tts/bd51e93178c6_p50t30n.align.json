@@ -1,0 +1,35 @@
+{
+ "text": "결국 혼자 시험 비행에 나섰다",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.261,
+   "aligned": true
+  },
+  {
+   "word": "혼자",
+   "start": 0.342,
+   "end": 0.563,
+   "aligned": true
+  },
+  {
+   "word": "시험",
+   "start": 0.664,
+   "end": 0.784,
+   "aligned": true
+  },
+  {
+   "word": "비행에",
+   "start": 0.865,
+   "end": 1.187,
+   "aligned": true
+  },
+  {
+   "word": "나섰다",
+   "start": 1.227,
+   "end": 1.67,
+   "aligned": true
+  }
+ ]
+}

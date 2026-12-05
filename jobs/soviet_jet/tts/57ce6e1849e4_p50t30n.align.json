@@ -1,0 +1,35 @@
+{
+ "text": "릭은 1억1,200만원에서 꿈쩍도 안 했고",
+ "words": [
+  {
+   "word": "릭은",
+   "start": 0.06,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "1억1,200만원에서",
+   "start": 0.302,
+   "end": 1.75,
+   "aligned": true
+  },
+  {
+   "word": "꿈쩍도",
+   "start": 1.81,
+   "end": 2.152,
+   "aligned": true
+  },
+  {
+   "word": "안",
+   "start": 2.192,
+   "end": 2.233,
+   "aligned": true
+  },
+  {
+   "word": "했고",
+   "start": 2.273,
+   "end": 2.494,
+   "aligned": true
+  }
+ ]
+}

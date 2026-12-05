@@ -1,0 +1,35 @@
+{
+ "text": "탑건 출신 조종사가 직접 점검하는데",
+ "words": [
+  {
+   "word": "탑건",
+   "start": 0.02,
+   "end": 0.283,
+   "aligned": true
+  },
+  {
+   "word": "출신",
+   "start": 0.384,
+   "end": 0.626,
+   "aligned": true
+  },
+  {
+   "word": "조종사가",
+   "start": 0.687,
+   "end": 1.192,
+   "aligned": true
+  },
+  {
+   "word": "직접",
+   "start": 1.293,
+   "end": 1.536,
+   "aligned": true
+  },
+  {
+   "word": "점검하는데",
+   "start": 1.617,
+   "end": 2.223,
+   "aligned": true
+  }
+ ]
+}

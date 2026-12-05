@@ -1,0 +1,29 @@
+{
+ "text": "체코에서 만든 L-39 훈련기라는데",
+ "words": [
+  {
+   "word": "체코에서",
+   "start": 0.081,
+   "end": 0.584,
+   "aligned": true
+  },
+  {
+   "word": "만든",
+   "start": 0.645,
+   "end": 0.866,
+   "aligned": true
+  },
+  {
+   "word": "L-39",
+   "start": 0.886,
+   "end": 1.511,
+   "aligned": true
+  },
+  {
+   "word": "훈련기라는데",
+   "start": 1.591,
+   "end": 2.256,
+   "aligned": true
+  }
+ ]
+}

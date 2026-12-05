@@ -1,0 +1,35 @@
+{
+ "text": "세워만 둬도 한 달 700만원",
+ "words": [
+  {
+   "word": "세워만",
+   "start": 0.081,
+   "end": 0.424,
+   "aligned": true
+  },
+  {
+   "word": "둬도",
+   "start": 0.505,
+   "end": 0.707,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.747,
+   "end": 0.828,
+   "aligned": true
+  },
+  {
+   "word": "달",
+   "start": 0.909,
+   "end": 0.97,
+   "aligned": true
+  },
+  {
+   "word": "700만원",
+   "start": 0.99,
+   "end": 1.616,
+   "aligned": true
+  }
+ ]
+}

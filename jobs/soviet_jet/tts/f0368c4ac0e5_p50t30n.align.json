@@ -1,0 +1,35 @@
+{
+ "text": "소련 전투기로 2억8천만원 부른 손님",
+ "words": [
+  {
+   "word": "소련",
+   "start": 0.06,
+   "end": 0.261,
+   "aligned": true
+  },
+  {
+   "word": "전투기로",
+   "start": 0.341,
+   "end": 0.743,
+   "aligned": true
+  },
+  {
+   "word": "2억8천만원",
+   "start": 0.803,
+   "end": 1.566,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 1.646,
+   "end": 1.767,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 1.867,
+   "end": 2.028,
+   "aligned": true
+  }
+ ]
+}

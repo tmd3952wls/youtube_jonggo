@@ -1,0 +1,23 @@
+{
+ "text": "1년이면 8,400만원이 날아가죠",
+ "words": [
+  {
+   "word": "1년이면",
+   "start": 0.121,
+   "end": 0.545,
+   "aligned": true
+  },
+  {
+   "word": "8,400만원이",
+   "start": 0.847,
+   "end": 1.534,
+   "aligned": true
+  },
+  {
+   "word": "날아가죠",
+   "start": 1.594,
+   "end": 2.099,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "text": "문제는 유지비였는데",
+ "words": [
+  {
+   "word": "문제는",
+   "start": 0.061,
+   "end": 0.366,
+   "aligned": true
+  },
+  {
+   "word": "유지비였는데",
+   "start": 0.428,
+   "end": 1.059,
+   "aligned": true
+  }
+ ]
+}

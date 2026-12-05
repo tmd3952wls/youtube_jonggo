@@ -1,0 +1,29 @@
+{
+ "text": "엔진부터 조종석까지 직접 점검하는데",
+ "words": [
+  {
+   "word": "엔진부터",
+   "start": 0.02,
+   "end": 0.525,
+   "aligned": true
+  },
+  {
+   "word": "조종석까지",
+   "start": 0.586,
+   "end": 1.191,
+   "aligned": true
+  },
+  {
+   "word": "직접",
+   "start": 1.272,
+   "end": 1.514,
+   "aligned": true
+  },
+  {
+   "word": "점검하는데",
+   "start": 1.595,
+   "end": 2.181,
+   "aligned": true
+  }
+ ]
+}

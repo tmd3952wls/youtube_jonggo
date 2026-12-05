@@ -1,0 +1,15 @@
+{
+  "company": "Soviet-bloc L-39 Albatros jet trainer brought by seller Tex; inspected and test-flown by Matt (Marine F-18 pilot, TOPGUN graduate, former Blue Angels pilot)",
+  "product": "Pawn Stars clip 'HIGH STAKES NEGOTIATION for Soviet Fighter Jet (Season 5)' (YouTube id sLkbO3tMFj8, Pawn Stars official channel, episode 'Mile High Club').",
+  "facts": [
+    {"fact": "L-39 Albatross, built in Czechoslovakia, advanced jet trainer of the Soviet bloc.", "source": "transcript ids 17-21"},
+    {"fact": "Rick: 'I don't know nothing about a jet' / Matt: 'That's a good start'.", "source": "ids 38-39"},
+    {"fact": "Engine no leaks; paint good, no corrosion.", "source": "ids 42-50"},
+    {"fact": "Rick refuses to fly: 'No.' ... 'I'm scared. It's that simple.'", "source": "ids 78-84"},
+    {"fact": "Matt test-flies; L-39s range from about $100,000 to close to $1 million; this one $170,000-$180,000.", "source": "ids 98-125"},
+    {"fact": "Maintenance just sitting on the ground (hangar + flying): about $5,000 a month.", "source": "ids 130-141"},
+    {"fact": "Seller asks $200,000; would consider $150,000; Rick goes $80,000 and no more; no deal ('I'm gonna lose my ass').", "source": "ids 151-177"}
+  ],
+  "epilogue_numbers": "$5,000/month = 700만원; x12 = $60,000 = 8,400만원 (1 USD = 1,400 KRW)",
+  "sources": ["https://www.youtube.com/watch?v=sLkbO3tMFj8"]
+}

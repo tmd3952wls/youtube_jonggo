@@ -1,0 +1,35 @@
+{
+ "text": "360도 회전에도 고장 하나 없었고",
+ "words": [
+  {
+   "word": "360도",
+   "start": 0.04,
+   "end": 0.662,
+   "aligned": true
+  },
+  {
+   "word": "회전에도",
+   "start": 0.743,
+   "end": 1.104,
+   "aligned": true
+  },
+  {
+   "word": "고장",
+   "start": 1.164,
+   "end": 1.385,
+   "aligned": true
+  },
+  {
+   "word": "하나",
+   "start": 1.445,
+   "end": 1.606,
+   "aligned": true
+  },
+  {
+   "word": "없었고",
+   "start": 1.666,
+   "end": 1.987,
+   "aligned": true
+  }
+ ]
+}

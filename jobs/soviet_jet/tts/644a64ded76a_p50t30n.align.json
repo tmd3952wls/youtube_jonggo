@@ -1,0 +1,17 @@
+{
+ "text": "2억5,200만원 사이",
+ "words": [
+  {
+   "word": "2억5,200만원",
+   "start": 0.223,
+   "end": 1.034,
+   "aligned": true
+  },
+  {
+   "word": "사이",
+   "start": 1.136,
+   "end": 1.278,
+   "aligned": true
+  }
+ ]
+}
