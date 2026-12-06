@@ -1,0 +1,41 @@
+{
+ "text": "일본도 한 자루로 14억원 부른 손님",
+ "words": [
+  {
+   "word": "일본도",
+   "start": 0.04,
+   "end": 0.341,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.402,
+   "end": 0.462,
+   "aligned": true
+  },
+  {
+   "word": "자루로",
+   "start": 0.542,
+   "end": 0.743,
+   "aligned": true
+  },
+  {
+   "word": "14억원",
+   "start": 0.823,
+   "end": 1.265,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 1.365,
+   "end": 1.466,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 1.546,
+   "end": 1.727,
+   "aligned": true
+  }
+ ]
+}

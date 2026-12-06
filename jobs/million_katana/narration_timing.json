@@ -1,0 +1,227 @@
+[
+  {
+    "text": "일본도 한 자루로",
+    "start": 0.0,
+    "end": 0.773,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.9
+  },
+  {
+    "text": "14억원 부른 손님",
+    "start": 0.773,
+    "end": 1.9,
+    "method": "whisperx",
+    "prop_start": 0.531,
+    "seg_start": 0.0,
+    "seg_end": 1.9
+  },
+  {
+    "text": "유명 장인 서명까지",
+    "start": 1.9,
+    "end": 3.113,
+    "method": "whisperx",
+    "prop_start": 1.9,
+    "seg_start": 1.9,
+    "seg_end": 4.233
+  },
+  {
+    "text": "새겨진 칼이라며",
+    "start": 3.113,
+    "end": 4.233,
+    "method": "whisperx",
+    "prop_start": 3.482,
+    "seg_start": 1.9,
+    "seg_end": 4.233
+  },
+  {
+    "text": "일본 사람이 보더니",
+    "start": 6.467,
+    "end": 7.405,
+    "method": "whisperx",
+    "prop_start": 6.467,
+    "seg_start": 6.467,
+    "seg_end": 8.833
+  },
+  {
+    "text": "엄청 비싸다고 했다는데",
+    "start": 7.405,
+    "end": 8.833,
+    "method": "whisperx",
+    "prop_start": 7.253,
+    "seg_start": 6.467,
+    "seg_end": 8.833
+  },
+  {
+    "text": "코리는 630만원에",
+    "start": 9.633,
+    "end": 10.89,
+    "method": "whisperx",
+    "prop_start": 9.633,
+    "seg_start": 9.633,
+    "seg_end": 11.933
+  },
+  {
+    "text": "산 칼을 복원해서",
+    "start": 10.89,
+    "end": 11.933,
+    "method": "whisperx",
+    "prop_start": 11.203,
+    "seg_start": 9.633,
+    "seg_end": 11.933
+  },
+  {
+    "text": "얼마를 원하냐고 묻자",
+    "start": 17.233,
+    "end": 18.533,
+    "method": "whisperx",
+    "prop_start": 17.233,
+    "seg_start": 17.233,
+    "seg_end": 18.533
+  },
+  {
+    "text": "코리가 일본도",
+    "start": 19.333,
+    "end": 20.086,
+    "method": "whisperx",
+    "prop_start": 19.333,
+    "seg_start": 19.333,
+    "seg_end": 21.067
+  },
+  {
+    "text": "전문가를 부르자",
+    "start": 20.086,
+    "end": 21.067,
+    "method": "whisperx",
+    "prop_start": 20.139,
+    "seg_start": 19.333,
+    "seg_end": 21.067
+  },
+  {
+    "text": "3만3천 겹 강철로",
+    "start": 21.067,
+    "end": 22.263,
+    "method": "whisperx",
+    "prop_start": 21.067,
+    "seg_start": 21.067,
+    "seg_end": 22.967
+  },
+  {
+    "text": "만든 칼이라",
+    "start": 22.263,
+    "end": 22.967,
+    "method": "whisperx",
+    "prop_start": 22.478,
+    "seg_start": 21.067,
+    "seg_end": 22.967
+  },
+  {
+    "text": "1200년대 진품이라면 시세가",
+    "start": 24.833,
+    "end": 26.767,
+    "method": "whisperx",
+    "prop_start": 24.833,
+    "seg_start": 24.833,
+    "seg_end": 26.767
+  },
+  {
+    "text": "손잡이를 풀어",
+    "start": 32.433,
+    "end": 33.151,
+    "method": "whisperx",
+    "prop_start": 32.433,
+    "seg_start": 32.433,
+    "seg_end": 34.267
+  },
+  {
+    "text": "서명을 확인하는데",
+    "start": 33.151,
+    "end": 34.267,
+    "method": "whisperx",
+    "prop_start": 32.987,
+    "seg_start": 32.433,
+    "seg_end": 34.267
+  },
+  {
+    "text": "손잡이 속 이름은",
+    "start": 34.267,
+    "end": 35.04,
+    "method": "whisperx",
+    "prop_start": 34.267,
+    "seg_start": 34.267,
+    "seg_end": 36.067
+  },
+  {
+    "text": "없는 장인이었고",
+    "start": 35.04,
+    "end": 36.067,
+    "method": "whisperx",
+    "prop_start": 34.965,
+    "seg_start": 34.267,
+    "seg_end": 36.067
+  },
+  {
+    "text": "15년 전 중국에서",
+    "start": 39.3,
+    "end": 40.384,
+    "method": "whisperx",
+    "prop_start": 39.3,
+    "seg_start": 39.3,
+    "seg_end": 41.1
+  },
+  {
+    "text": "만든 칼이라",
+    "start": 40.384,
+    "end": 41.1,
+    "method": "whisperx",
+    "prop_start": 40.61,
+    "seg_start": 39.3,
+    "seg_end": 41.1
+  },
+  {
+    "text": "결국 일본도 거래는 불발",
+    "start": 46.133,
+    "end": 47.667,
+    "method": "whisperx",
+    "prop_start": 46.133,
+    "seg_start": 46.133,
+    "seg_end": 47.667
+  },
+  {
+    "text": "14억원 부른",
+    "start": 47.667,
+    "end": 48.461,
+    "method": "whisperx",
+    "prop_start": 47.667,
+    "seg_start": 47.667,
+    "seg_end": 49.5
+  },
+  {
+    "text": "칼의 진짜 값은",
+    "start": 48.461,
+    "end": 49.5,
+    "method": "whisperx",
+    "prop_start": 48.899,
+    "seg_start": 47.667,
+    "seg_end": 49.5
+  },
+  {
+    "text": "고작 7만원,",
+    "start": 49.5,
+    "end": 50.261,
+    "method": "whisperx",
+    "prop_start": 49.5,
+    "seg_start": 49.5,
+    "seg_end": 51.467
+  },
+  {
+    "text": "2만 배 차이였죠",
+    "start": 50.261,
+    "end": 51.467,
+    "method": "whisperx",
+    "prop_start": 50.53,
+    "seg_start": 49.5,
+    "seg_end": 51.467
+  }
+]

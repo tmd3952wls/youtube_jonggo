@@ -1,0 +1,35 @@
+{
+ "text": "14억원 부른 칼의 진짜 값은",
+ "words": [
+  {
+   "word": "14억원",
+   "start": 0.08,
+   "end": 0.583,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 0.663,
+   "end": 0.784,
+   "aligned": true
+  },
+  {
+   "word": "칼의",
+   "start": 0.844,
+   "end": 1.045,
+   "aligned": true
+  },
+  {
+   "word": "진짜",
+   "start": 1.105,
+   "end": 1.386,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 1.447,
+   "end": 1.708,
+   "aligned": true
+  }
+ ]
+}

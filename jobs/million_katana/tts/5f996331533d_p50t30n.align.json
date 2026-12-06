@@ -1,0 +1,23 @@
+{
+ "text": "1200년대 진품이라면 시세가",
+ "words": [
+  {
+   "word": "1200년대",
+   "start": 0.161,
+   "end": 0.644,
+   "aligned": true
+  },
+  {
+   "word": "진품이라면",
+   "start": 0.704,
+   "end": 1.288,
+   "aligned": true
+  },
+  {
+   "word": "시세가",
+   "start": 1.409,
+   "end": 1.751,
+   "aligned": true
+  }
+ ]
+}

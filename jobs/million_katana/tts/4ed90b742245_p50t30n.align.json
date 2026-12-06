@@ -1,0 +1,35 @@
+{
+ "text": "코리는 630만원에 산 칼을 복원해서",
+ "words": [
+  {
+   "word": "코리는",
+   "start": 0.04,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "630만원에",
+   "start": 0.543,
+   "end": 1.227,
+   "aligned": true
+  },
+  {
+   "word": "산",
+   "start": 1.307,
+   "end": 1.368,
+   "aligned": true
+  },
+  {
+   "word": "칼을",
+   "start": 1.468,
+   "end": 1.649,
+   "aligned": true
+  },
+  {
+   "word": "복원해서",
+   "start": 1.73,
+   "end": 2.172,
+   "aligned": true
+  }
+ ]
+}

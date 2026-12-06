@@ -1,0 +1,29 @@
+{
+ "text": "코리가 일본도 전문가를 부르자",
+ "words": [
+  {
+   "word": "코리가",
+   "start": 0.04,
+   "end": 0.361,
+   "aligned": true
+  },
+  {
+   "word": "일본도",
+   "start": 0.442,
+   "end": 0.743,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.803,
+   "end": 1.265,
+   "aligned": true
+  },
+  {
+   "word": "부르자",
+   "start": 1.345,
+   "end": 1.586,
+   "aligned": true
+  }
+ ]
+}

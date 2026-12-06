@@ -1,0 +1,41 @@
+{
+ "text": "일본 사람이 보더니 엄청 비싸다고 했다는데",
+ "words": [
+  {
+   "word": "일본",
+   "start": 0.04,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "사람이",
+   "start": 0.363,
+   "end": 0.625,
+   "aligned": true
+  },
+  {
+   "word": "보더니",
+   "start": 0.706,
+   "end": 0.928,
+   "aligned": true
+  },
+  {
+   "word": "엄청",
+   "start": 0.988,
+   "end": 1.251,
+   "aligned": true
+  },
+  {
+   "word": "비싸다고",
+   "start": 1.311,
+   "end": 1.714,
+   "aligned": true
+  },
+  {
+   "word": "했다는데",
+   "start": 1.735,
+   "end": 2.178,
+   "aligned": true
+  }
+ ]
+}

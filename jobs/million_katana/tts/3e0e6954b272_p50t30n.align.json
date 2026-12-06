@@ -1,0 +1,35 @@
+{
+ "text": "고작 7만원, 2만 배 차이였죠",
+ "words": [
+  {
+   "word": "고작",
+   "start": 0.02,
+   "end": 0.203,
+   "aligned": true
+  },
+  {
+   "word": "7만원,",
+   "start": 0.365,
+   "end": 0.75,
+   "aligned": true
+  },
+  {
+   "word": "2만",
+   "start": 0.811,
+   "end": 1.034,
+   "aligned": true
+  },
+  {
+   "word": "배",
+   "start": 1.115,
+   "end": 1.176,
+   "aligned": true
+  },
+  {
+   "word": "차이였죠",
+   "start": 1.237,
+   "end": 1.744,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "손잡이를 풀어 서명을 확인하는데",
+ "words": [
+  {
+   "word": "손잡이를",
+   "start": 0.04,
+   "end": 0.465,
+   "aligned": true
+  },
+  {
+   "word": "풀어",
+   "start": 0.546,
+   "end": 0.687,
+   "aligned": true
+  },
+  {
+   "word": "서명을",
+   "start": 0.768,
+   "end": 1.091,
+   "aligned": true
+  },
+  {
+   "word": "확인하는데",
+   "start": 1.172,
+   "end": 1.657,
+   "aligned": true
+  }
+ ]
+}

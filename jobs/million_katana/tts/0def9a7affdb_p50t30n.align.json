@@ -1,0 +1,35 @@
+{
+ "text": "3만3천 겹 강철로 만든 칼이라",
+ "words": [
+  {
+   "word": "3만3천",
+   "start": 0.06,
+   "end": 0.563,
+   "aligned": true
+  },
+  {
+   "word": "겹",
+   "start": 0.623,
+   "end": 0.724,
+   "aligned": true
+  },
+  {
+   "word": "강철로",
+   "start": 0.824,
+   "end": 1.206,
+   "aligned": true
+  },
+  {
+   "word": "만든",
+   "start": 1.246,
+   "end": 1.467,
+   "aligned": true
+  },
+  {
+   "word": "칼이라",
+   "start": 1.548,
+   "end": 1.769,
+   "aligned": true
+  }
+ ]
+}

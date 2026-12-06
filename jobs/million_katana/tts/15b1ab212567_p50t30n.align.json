@@ -1,0 +1,35 @@
+{
+ "text": "유명 장인 서명까지 새겨진 칼이라며",
+ "words": [
+  {
+   "word": "유명",
+   "start": 0.06,
+   "end": 0.221,
+   "aligned": true
+  },
+  {
+   "word": "장인",
+   "start": 0.421,
+   "end": 0.622,
+   "aligned": true
+  },
+  {
+   "word": "서명까지",
+   "start": 0.702,
+   "end": 1.183,
+   "aligned": true
+  },
+  {
+   "word": "새겨진",
+   "start": 1.263,
+   "end": 1.624,
+   "aligned": true
+  },
+  {
+   "word": "칼이라며",
+   "start": 1.745,
+   "end": 2.166,
+   "aligned": true
+  }
+ ]
+}

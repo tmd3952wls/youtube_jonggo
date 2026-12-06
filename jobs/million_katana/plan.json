@@ -1,0 +1,337 @@
+{
+  "title_lines": [
+    {
+      "text": "14억원 부른 일본도",
+      "color": "yellow"
+    },
+    {
+      "text": "감정 결과는?",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "14억원 부른 사무라이 칼, 전문가 감정 결과가 충격적인 이유?!",
+    "description": "유명 장인이 만들었다는 일본도로 14억원을 부른 손님! 일본도 전문가가 손잡이를 풀어 보자 드러난 진실은... #전당포사나이들 #코리 #일본도 #카타나 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "코리해리슨",
+      "일본도",
+      "카타나",
+      "사무라이",
+      "골동품",
+      "감정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "일본도 한 자루로 [big:yellow:14억원] 부른 손님",
+      "broll_t": 109.2,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "유명 장인 [cyan:서명]까지 새겨진 칼이라며",
+      "broll_t": 87.5,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 17,
+      "to_id": 17,
+      "subs": [
+        "@손님 [orange:복제품]만 모으다가 // @손님 [cyan:진품]은 처음이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "일본 사람이 보더니 [green:엄청 비싸다]고 했다는데",
+      "broll_t": 148.3,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/13028.mp4",
+          "t": 8.2,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 14,
+      "to_id": 14,
+      "skip_words": 2,
+      "subs": [
+        "@손님 값은 [yellow:끝이 없죠]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "코리는 [yellow:630만원]에 산 칼을 복원해서",
+      "broll_t": 204.25,
+      "broll_id": 0,
+      "sfx": "ding/201_코인5"
+    },
+    {
+      "type": "clip",
+      "from_id": 32,
+      "to_id": 32,
+      "skip_words": 5,
+      "subs": [
+        "@코리 [green:2,100만원]이 됐거든요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 34,
+      "to_id": 34,
+      "subs": [
+        "@코리 이건 [green:꼭] 사야겠어요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 48,
+      "to_id": 49,
+      "subs": [
+        "@코리 손님한텐 미안하지만",
+        "@코리 [orange:엄청] 조심해야 돼요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "얼마를 원하냐고 묻자",
+      "broll_t": 111.3,
+      "broll_id": 0,
+      "sfx": "question/015_띠동띠동(물음표)"
+    },
+    {
+      "type": "clip",
+      "from_id": 56,
+      "to_id": 56,
+      "subs": [
+        "{big} @손님 [yellow:14억원]이요"
+      ],
+      "sfx": "surprise/375_Shocked4",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "코리가 일본도 전문가를 부르자",
+      "broll_t": 166.9,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:3만3천 겹] 강철로 만든 칼이라",
+      "broll_t": 155.5,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/23921.mp4",
+          "t": 28.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 74,
+      "to_id": 74,
+      "subs": [
+        "@감정사 [cyan:기관총] 총신까지 잘랐대요"
+      ],
+      "sfx": "pop/037_카툰 팝",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "1200년대 진품이라면 시세가",
+      "broll_t": 187.2,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 78,
+      "to_id": 78,
+      "skip_words": 3,
+      "subs": [
+        "{big} @감정사 [green:최대 56억원]"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 79,
+      "to_id": 80,
+      "skip_words": 2,
+      "subs": [
+        "@감정사 1200년대 칼이 [green:멀쩡한] 건",
+        "@감정사 정말 [orange:드물어요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 82,
+      "to_id": 82,
+      "skip_words": 1,
+      "subs": [
+        "@코리 그래서 [orange:진짜]예요?"
+      ],
+      "sfx": "tension/253_긴장된 심장박동",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "손잡이를 풀어 [cyan:서명]을 확인하는데",
+      "broll_t": 214.8,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "손잡이 속 이름은 [red:없는] 장인이었고",
+      "broll_t": 211.9,
+      "broll_id": 0,
+      "sfx": "question/171_먼가 이상할때 띠용",
+      "ext": [
+        {
+          "file": "ext/23921.mp4",
+          "t": 7.8,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 92,
+      "to_id": 93,
+      "skip_words": 4,
+      "subs": [
+        "@감정사 사실 [orange:가마쿠라] 시대 칼의",
+        "{big} @감정사 [red:복제품]이에요"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "15년 전 [red:중국]에서 만든 칼이라",
+      "broll_t": 228.4,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 97,
+      "to_id": 97,
+      "skip_words": 6,
+      "subs": [
+        "{big} @감정사 [red:7만~28만원]"
+      ],
+      "sfx": "fail/572_Wrong",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 100,
+      "to_id": 100,
+      "subs": [
+        "@코리 [red:7만원]짜리 칼 둘 데 없어요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 106,
+      "to_id": 106,
+      "subs": [
+        "@손님 진짜 같아서 [orange:저도] 속았죠"
+      ],
+      "sfx": "fail/099_허무한 결말",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 108,
+      "to_id": 108,
+      "skip_words": 1,
+      "subs": [
+        "@손님 그래도 [green:많이] 배웠어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 일본도 거래는 [red:불발]",
+      "broll_t": 253.7,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "[yellow:14억원] 부른 칼의 진짜 값은",
+      "broll_t": 49.6,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "고작 [red:7만원], 2만 배 차이였죠",
+      "broll_t": 115.3,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 177.6,
+      "to": 181.2,
+      "cx": 0.38,
+      "cy": 0.3,
+      "h": 0.6
+    },
+    {
+      "from": 256.15,
+      "to": 257.0,
+      "cx": 0.6,
+      "cy": 0.35,
+      "h": 0.8
+    },
+    {
+      "from": 49.5,
+      "to": 51.6,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1.0
+    }
+  ]
+}

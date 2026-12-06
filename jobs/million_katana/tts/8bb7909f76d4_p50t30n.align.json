@@ -1,0 +1,35 @@
+{
+ "text": "손잡이 속 이름은 없는 장인이었고",
+ "words": [
+  {
+   "word": "손잡이",
+   "start": 0.04,
+   "end": 0.301,
+   "aligned": true
+  },
+  {
+   "word": "속",
+   "start": 0.421,
+   "end": 0.482,
+   "aligned": true
+  },
+  {
+   "word": "이름은",
+   "start": 0.502,
+   "end": 0.762,
+   "aligned": true
+  },
+  {
+   "word": "없는",
+   "start": 0.823,
+   "end": 1.043,
+   "aligned": true
+  },
+  {
+   "word": "장인이었고",
+   "start": 1.123,
+   "end": 1.585,
+   "aligned": true
+  }
+ ]
+}

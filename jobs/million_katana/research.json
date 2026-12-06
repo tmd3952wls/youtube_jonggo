@@ -1,0 +1,19 @@
+{
+  "company": "Seller Chuck brings a 'Koeda Ishida' signed katana to Corey; Japanese sword specialist Mike Yamasaki appraises it",
+  "product": "Pawn Stars clip 'RARE KATANA WORTH UP TO $1 MILLION (Season 8)' (YouTube id hFFzf8tW-sk, Pawn Stars official channel).",
+  "facts": [
+    {"fact": "Seller: ancient Japanese katana signed by 'Koeda Ishida', interested in selling.", "source": "transcript ids 2-3"},
+    {"fact": "A Japanese visitor saw it in his office and said it was worth a lot of money; told value $20,000-$100,000; 'sky's the limit'.", "source": "ids 7-14"},
+    {"fact": "Seller: likes reproductions, never had an original.", "source": "id 17"},
+    {"fact": "Corey: shop bought a Japanese sword for $4,500, after restoration worth $15,000; 'I've got to have it'.", "source": "ids 31-34"},
+    {"fact": "Corey: not trying to be a jerk but needs to be extremely careful; ton of fakes.", "source": "ids 48-50"},
+    {"fact": "Asking price: 'a million bucks'.", "source": "ids 55-56"},
+    {"fact": "Expert: laminated, about 33,000 layers of steel; WWII footage of one cutting through a machine gun barrel.", "source": "ids 69-74"},
+    {"fact": "Swords from the late 1200s worth $50,000 up to $4 million; really rare to find one fully intact.", "source": "ids 76-80"},
+    {"fact": "Tang signature reads a different maker; there is no such maker as 'Ishida Koeda'; Kamakura swords signed on the opposite side.", "source": "ids 85-90"},
+    {"fact": "It is a reproduction of a Kamakura-period sword, made in China about 15 years ago; these go for $50-$200.", "source": "ids 92-97"},
+    {"fact": "Corey: no deal, no room for $50 swords. Seller: it looks real, it fooled me; learned a lot.", "source": "ids 98-108"}
+  ],
+  "epilogue_numbers": "Asking $1,000,000 = 14억원 vs real value from $50 = 7만원 -> 20,000x (1 USD = 1,400 KRW)",
+  "sources": ["https://www.youtube.com/watch?v=hFFzf8tW-sk"]
+}
