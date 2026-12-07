@@ -1,0 +1,47 @@
+{
+ "text": "건지러 한 번 가는 데만 14억원이 넘는대요",
+ "words": [
+  {
+   "word": "건지러",
+   "start": 0.061,
+   "end": 0.424,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.484,
+   "end": 0.565,
+   "aligned": true
+  },
+  {
+   "word": "번",
+   "start": 0.646,
+   "end": 0.747,
+   "aligned": true
+  },
+  {
+   "word": "가는",
+   "start": 0.827,
+   "end": 1.029,
+   "aligned": true
+  },
+  {
+   "word": "데만",
+   "start": 1.09,
+   "end": 1.292,
+   "aligned": true
+  },
+  {
+   "word": "14억원이",
+   "start": 1.594,
+   "end": 1.957,
+   "aligned": true
+  },
+  {
+   "word": "넘는대요",
+   "start": 2.018,
+   "end": 2.563,
+   "aligned": true
+  }
+ ]
+}

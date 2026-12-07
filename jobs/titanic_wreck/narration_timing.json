@@ -1,0 +1,218 @@
+[
+  {
+    "text": "녹슨 쇳조각 하나로",
+    "start": 0.0,
+    "end": 1.037,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.667
+  },
+  {
+    "text": "21억6천만원",
+    "start": 1.037,
+    "end": 2.044,
+    "method": "whisperx",
+    "prop_start": 0.765,
+    "seg_start": 0.0,
+    "seg_end": 2.667
+  },
+  {
+    "text": "부른 남자",
+    "start": 2.044,
+    "end": 2.667,
+    "method": "whisperx",
+    "prop_start": 2.295,
+    "seg_start": 0.0,
+    "seg_end": 2.667
+  },
+  {
+    "text": "릭이 영국 친구",
+    "start": 2.667,
+    "end": 3.461,
+    "method": "whisperx",
+    "prop_start": 2.667,
+    "seg_start": 2.667,
+    "seg_end": 4.867
+  },
+  {
+    "text": "전당포에 놀러 갔는데",
+    "start": 3.461,
+    "end": 4.867,
+    "method": "whisperx",
+    "prop_start": 3.589,
+    "seg_start": 2.667,
+    "seg_end": 4.867
+  },
+  {
+    "text": "그냥 녹슨 쇳조각처럼 보이지만",
+    "start": 6.3,
+    "end": 8.1,
+    "method": "whisperx",
+    "prop_start": 6.3,
+    "seg_start": 6.3,
+    "seg_end": 8.1
+  },
+  {
+    "text": "빙산 반대편 멀쩡한",
+    "start": 11.133,
+    "end": 12.417,
+    "method": "whisperx",
+    "prop_start": 11.133,
+    "seg_start": 11.133,
+    "seg_end": 13.3
+  },
+  {
+    "text": "쪽 선체라는데",
+    "start": 12.417,
+    "end": 13.3,
+    "method": "whisperx",
+    "prop_start": 12.705,
+    "seg_start": 11.133,
+    "seg_end": 13.3
+  },
+  {
+    "text": "건지러 한 번 가는 데만",
+    "start": 20.667,
+    "end": 22.211,
+    "method": "whisperx",
+    "prop_start": 20.667,
+    "seg_start": 20.667,
+    "seg_end": 23.233
+  },
+  {
+    "text": "14억원이 넘는대요",
+    "start": 22.211,
+    "end": 23.233,
+    "method": "whisperx",
+    "prop_start": 21.708,
+    "seg_start": 20.667,
+    "seg_end": 23.233
+  },
+  {
+    "text": "거기서 떼어 낸 조각이라",
+    "start": 23.233,
+    "end": 24.406,
+    "method": "whisperx",
+    "prop_start": 23.233,
+    "seg_start": 23.233,
+    "seg_end": 25.533
+  },
+  {
+    "text": "서류도 다 있다는데",
+    "start": 24.406,
+    "end": 25.533,
+    "method": "whisperx",
+    "prop_start": 24.2,
+    "seg_start": 23.233,
+    "seg_end": 25.533
+  },
+  {
+    "text": "파는 물건이냐고 묻자",
+    "start": 26.767,
+    "end": 28.033,
+    "method": "whisperx",
+    "prop_start": 26.767,
+    "seg_start": 26.767,
+    "seg_end": 28.033
+  },
+  {
+    "text": "릭이 얼마냐고 묻자",
+    "start": 29.3,
+    "end": 30.433,
+    "method": "whisperx",
+    "prop_start": 29.3,
+    "seg_start": 29.3,
+    "seg_end": 30.433
+  },
+  {
+    "text": "릭 입에서 욕이",
+    "start": 33.4,
+    "end": 34.222,
+    "method": "whisperx",
+    "prop_start": 33.4,
+    "seg_start": 33.4,
+    "seg_end": 34.933
+  },
+  {
+    "text": "튀어나오는데",
+    "start": 34.222,
+    "end": 34.933,
+    "method": "whisperx",
+    "prop_start": 34.464,
+    "seg_start": 33.4,
+    "seg_end": 34.933
+  },
+  {
+    "text": "하지만 쇳덩이에 그",
+    "start": 40.633,
+    "end": 41.587,
+    "method": "whisperx",
+    "prop_start": 40.633,
+    "seg_start": 40.633,
+    "seg_end": 42.667
+  },
+  {
+    "text": "돈은 못 쓴다는 릭",
+    "start": 41.587,
+    "end": 42.667,
+    "method": "whisperx",
+    "prop_start": 41.647,
+    "seg_start": 40.633,
+    "seg_end": 42.667
+  },
+  {
+    "text": "결국 타이타닉",
+    "start": 44.4,
+    "end": 45.159,
+    "method": "whisperx",
+    "prop_start": 44.4,
+    "seg_start": 44.4,
+    "seg_end": 46.2
+  },
+  {
+    "text": "조각 거래는 불발",
+    "start": 45.159,
+    "end": 46.2,
+    "method": "whisperx",
+    "prop_start": 44.972,
+    "seg_start": 44.4,
+    "seg_end": 46.2
+  },
+  {
+    "text": "타이타닉에서 건진",
+    "start": 46.2,
+    "end": 47.253,
+    "method": "whisperx",
+    "prop_start": 46.2,
+    "seg_start": 46.2,
+    "seg_end": 48.767
+  },
+  {
+    "text": "가장 큰 조각은 15톤",
+    "start": 47.253,
+    "end": 48.767,
+    "method": "whisperx",
+    "prop_start": 47.025,
+    "seg_start": 46.2,
+    "seg_end": 48.767
+  },
+  {
+    "text": "릭이 사는 라스베이거스에",
+    "start": 48.767,
+    "end": 49.961,
+    "method": "whisperx",
+    "prop_start": 48.767,
+    "seg_start": 48.767,
+    "seg_end": 51.067
+  },
+  {
+    "text": "전시돼 있대요",
+    "start": 49.961,
+    "end": 51.067,
+    "method": "whisperx",
+    "prop_start": 49.153,
+    "seg_start": 48.767,
+    "seg_end": 51.067
+  }
+]

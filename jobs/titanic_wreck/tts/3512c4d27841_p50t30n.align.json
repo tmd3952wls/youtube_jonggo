@@ -1,0 +1,41 @@
+{
+ "text": "녹슨 쇳조각 하나로 21억6천만원 부른 남자",
+ "words": [
+  {
+   "word": "녹슨",
+   "start": 0.04,
+   "end": 0.322,
+   "aligned": true
+  },
+  {
+   "word": "쇳조각",
+   "start": 0.342,
+   "end": 0.745,
+   "aligned": true
+  },
+  {
+   "word": "하나로",
+   "start": 0.825,
+   "end": 1.067,
+   "aligned": true
+  },
+  {
+   "word": "21억6천만원",
+   "start": 1.087,
+   "end": 2.013,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 2.094,
+   "end": 2.235,
+   "aligned": true
+  },
+  {
+   "word": "남자",
+   "start": 2.315,
+   "end": 2.517,
+   "aligned": true
+  }
+ ]
+}

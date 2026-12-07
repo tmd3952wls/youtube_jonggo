@@ -1,0 +1,29 @@
+{
+ "text": "그냥 녹슨 쇳조각처럼 보이지만",
+ "words": [
+  {
+   "word": "그냥",
+   "start": 0.02,
+   "end": 0.221,
+   "aligned": true
+  },
+  {
+   "word": "녹슨",
+   "start": 0.322,
+   "end": 0.583,
+   "aligned": true
+  },
+  {
+   "word": "쇳조각처럼",
+   "start": 0.603,
+   "end": 1.227,
+   "aligned": true
+  },
+  {
+   "word": "보이지만",
+   "start": 1.307,
+   "end": 1.629,
+   "aligned": true
+  }
+ ]
+}

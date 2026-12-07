@@ -1,0 +1,644 @@
+[
+  {
+    "id": 0,
+    "start": 0.34,
+    "end": 3.08,
+    "text": "I just landed in London for my much needed vacation."
+  },
+  {
+    "id": 1,
+    "start": 3.18,
+    "end": 4.78,
+    "text": "Now I'm headed out to the city of Chester"
+  },
+  {
+    "id": 2,
+    "start": 4.88,
+    "end": 6.68,
+    "text": "to check out my buddy's pot shop."
+  },
+  {
+    "id": 3,
+    "start": 6.78,
+    "end": 13.47,
+    "text": "Hey, guys, what's up?"
+  },
+  {
+    "id": 4,
+    "start": 13.57,
+    "end": 14.37,
+    "text": "Hey, Rick."
+  },
+  {
+    "id": 5,
+    "start": 14.47,
+    "end": 15.27,
+    "text": "Long time no see."
+  },
+  {
+    "id": 6,
+    "start": 15.37,
+    "end": 16.97,
+    "text": "You too."
+  },
+  {
+    "id": 7,
+    "start": 17.07,
+    "end": 18.07,
+    "text": "This is a little Mark."
+  },
+  {
+    "id": 8,
+    "start": 18.17,
+    "end": 18.97,
+    "text": "Hello."
+  },
+  {
+    "id": 9,
+    "start": 19.07,
+    "end": 19.77,
+    "text": "Hi, mate. Good to meet you."
+  },
+  {
+    "id": 10,
+    "start": 19.87,
+    "end": 20.67,
+    "text": "How's it going?"
+  },
+  {
+    "id": 11,
+    "start": 20.77,
+    "end": 21.57,
+    "text": "Good, good."
+  },
+  {
+    "id": 12,
+    "start": 21.67,
+    "end": 22.57,
+    "text": "So this is it, huh?"
+  },
+  {
+    "id": 13,
+    "start": 22.67,
+    "end": 23.47,
+    "text": "Yeah, that's it, mate."
+  },
+  {
+    "id": 14,
+    "start": 23.57,
+    "end": 25.41,
+    "text": "This is the little shop."
+  },
+  {
+    "id": 15,
+    "start": 25.51,
+    "end": 26.85,
+    "text": "It's a quite English shop, you know."
+  },
+  {
+    "id": 16,
+    "start": 26.95,
+    "end": 27.75,
+    "text": "OK."
+  },
+  {
+    "id": 17,
+    "start": 27.85,
+    "end": 28.65,
+    "text": "Well, show me around."
+  },
+  {
+    "id": 18,
+    "start": 28.75,
+    "end": 29.71,
+    "text": "Yeah, let's have a look around."
+  },
+  {
+    "id": 19,
+    "start": 29.81,
+    "end": 31.45,
+    "text": "I've known Rick for about five years."
+  },
+  {
+    "id": 20,
+    "start": 31.55,
+    "end": 33.39,
+    "text": "We met at a coin show in Las Vegas."
+  },
+  {
+    "id": 21,
+    "start": 33.49,
+    "end": 34.65,
+    "text": "Been friends ever since."
+  },
+  {
+    "id": 22,
+    "start": 34.65,
+    "end": 36.93,
+    "text": "I mean, East Polish shop's good, but it's American"
+  },
+  {
+    "id": 23,
+    "start": 36.93,
+    "end": 38.09,
+    "text": "at the end of the day."
+  },
+  {
+    "id": 24,
+    "start": 38.09,
+    "end": 39.65,
+    "text": "He's got 200 years of history."
+  },
+  {
+    "id": 25,
+    "start": 39.65,
+    "end": 42.13,
+    "text": "We've got 2,000 years of history."
+  },
+  {
+    "id": 26,
+    "start": 42.13,
+    "end": 44.13,
+    "text": "He's got nothing compared to us."
+  },
+  {
+    "id": 27,
+    "start": 44.13,
+    "end": 49.19,
+    "text": "Now, I've got something here that will blow his socks off."
+  },
+  {
+    "id": 28,
+    "start": 49.19,
+    "end": 50.19,
+    "text": "OK."
+  },
+  {
+    "id": 29,
+    "start": 50.19,
+    "end": 52.79,
+    "text": "This is what you've been looking for all your life."
+  },
+  {
+    "id": 30,
+    "start": 52.79,
+    "end": 53.79,
+    "text": "All right."
+  },
+  {
+    "id": 31,
+    "start": 53.79,
+    "end": 54.79,
+    "text": "Ready?"
+  },
+  {
+    "id": 32,
+    "start": 54.79,
+    "end": 55.79,
+    "text": "Ready."
+  },
+  {
+    "id": 33,
+    "start": 55.79,
+    "end": 56.79,
+    "text": "Yeah."
+  },
+  {
+    "id": 34,
+    "start": 56.79,
+    "end": 57.79,
+    "text": "Ready?"
+  },
+  {
+    "id": 35,
+    "start": 57.79,
+    "end": 60.58,
+    "text": "I'm ready."
+  },
+  {
+    "id": 36,
+    "start": 60.58,
+    "end": 61.58,
+    "text": "Wow."
+  },
+  {
+    "id": 37,
+    "start": 61.58,
+    "end": 63.1,
+    "text": "It's absolutely beautiful."
+  },
+  {
+    "id": 38,
+    "start": 63.1,
+    "end": 64.1,
+    "text": "What is it?"
+  },
+  {
+    "id": 39,
+    "start": 64.1,
+    "end": 68.57,
+    "text": "Well, you think it's a piece of rusty metal, don't you?"
+  },
+  {
+    "id": 40,
+    "start": 68.57,
+    "end": 70.81,
+    "text": "Well, it is a piece of rusty metal."
+  },
+  {
+    "id": 41,
+    "start": 70.81,
+    "end": 74.05,
+    "text": "Remember that really famous ship that would never sink?"
+  },
+  {
+    "id": 42,
+    "start": 74.05,
+    "end": 75.05,
+    "text": "Oh, the Titanic."
+  },
+  {
+    "id": 43,
+    "start": 75.05,
+    "end": 76.05,
+    "text": "That's it."
+  },
+  {
+    "id": 44,
+    "start": 76.05,
+    "end": 77.81,
+    "text": "That's part of the Titanic's hull."
+  },
+  {
+    "id": 45,
+    "start": 77.81,
+    "end": 79.81,
+    "text": "So is this where it ran into the iceberg?"
+  },
+  {
+    "id": 46,
+    "start": 79.81,
+    "end": 81.93,
+    "text": "No, the opposite side, the good side."
+  },
+  {
+    "id": 47,
+    "start": 81.93,
+    "end": 82.93,
+    "text": "All right."
+  },
+  {
+    "id": 48,
+    "start": 82.93,
+    "end": 84.33,
+    "text": "They sent down the little submarine"
+  },
+  {
+    "id": 49,
+    "start": 84.33,
+    "end": 85.81,
+    "text": "and it broke off a piece or?"
+  },
+  {
+    "id": 50,
+    "start": 85.81,
+    "end": 87.17,
+    "text": "It was the massive operation."
+  },
+  {
+    "id": 51,
+    "start": 87.17,
+    "end": 89.21,
+    "text": "They sent down several submarines."
+  },
+  {
+    "id": 52,
+    "start": 89.21,
+    "end": 92.09,
+    "text": "They broke off the big piece of 20 tons"
+  },
+  {
+    "id": 53,
+    "start": 92.09,
+    "end": 93.09,
+    "text": "and brought it up."
+  },
+  {
+    "id": 54,
+    "start": 93.09,
+    "end": 94.37,
+    "text": "And then from the big piece,"
+  },
+  {
+    "id": 55,
+    "start": 94.37,
+    "end": 96.09,
+    "text": "they took these samples off."
+  },
+  {
+    "id": 56,
+    "start": 96.09,
+    "end": 97.77,
+    "text": "So got all the paperwork for it."
+  },
+  {
+    "id": 57,
+    "start": 97.77,
+    "end": 99.33,
+    "text": "Not many people have touched that."
+  },
+  {
+    "id": 58,
+    "start": 99.33,
+    "end": 100.93,
+    "text": "That's amazing, isn't it, really?"
+  },
+  {
+    "id": 59,
+    "start": 100.93,
+    "end": 102.21,
+    "text": "That is amazing."
+  },
+  {
+    "id": 60,
+    "start": 102.21,
+    "end": 104.65,
+    "text": "It's amazing how much it's worth, because you just can't get it."
+  },
+  {
+    "id": 61,
+    "start": 104.65,
+    "end": 106.17,
+    "text": "So is it for sale?"
+  },
+  {
+    "id": 62,
+    "start": 106.17,
+    "end": 107.17,
+    "text": "Everything's for sale, mate."
+  },
+  {
+    "id": 63,
+    "start": 107.17,
+    "end": 108.89,
+    "text": "You know that. I'll sell anything."
+  },
+  {
+    "id": 64,
+    "start": 108.89,
+    "end": 109.97,
+    "text": "How much you want for it?"
+  },
+  {
+    "id": 65,
+    "start": 109.97,
+    "end": 111.29,
+    "text": "This is a gem."
+  },
+  {
+    "id": 66,
+    "start": 111.29,
+    "end": 113.61,
+    "text": "I've had an offer on this a few days ago."
+  },
+  {
+    "id": 67,
+    "start": 113.61,
+    "end": 116.33,
+    "text": "If you can beat it, you can buy it off me."
+  },
+  {
+    "id": 68,
+    "start": 116.33,
+    "end": 118.29,
+    "text": "How much?"
+  },
+  {
+    "id": 69,
+    "start": 118.29,
+    "end": 119.73,
+    "text": "How much do you reckon?"
+  },
+  {
+    "id": 70,
+    "start": 119.73,
+    "end": 121.49,
+    "text": "That's a number I have no idea on."
+  },
+  {
+    "id": 71,
+    "start": 121.49,
+    "end": 123.85,
+    "text": "I just don't. I mean, I've never..."
+  },
+  {
+    "id": 72,
+    "start": 123.85,
+    "end": 126.53,
+    "text": "I've never tried to research a piece of the titanic."
+  },
+  {
+    "id": 73,
+    "start": 126.53,
+    "end": 130.97,
+    "text": "That is going to cost you 1.2 million pounds."
+  },
+  {
+    "id": 74,
+    "start": 130.97,
+    "end": 132.77,
+    "text": "F***. Yeah."
+  },
+  {
+    "id": 75,
+    "start": 132.77,
+    "end": 134.77,
+    "text": "If you could make anything over 1.2 million,"
+  },
+  {
+    "id": 76,
+    "start": 134.77,
+    "end": 136.97,
+    "text": "that's a massive offer I've had the two days ago."
+  },
+  {
+    "id": 77,
+    "start": 136.97,
+    "end": 141.21,
+    "text": "1.2 million pound. If you could beat that, it's yours, mate."
+  },
+  {
+    "id": 78,
+    "start": 141.21,
+    "end": 143.77,
+    "text": "OK, so what else do you have?"
+  },
+  {
+    "id": 79,
+    "start": 143.77,
+    "end": 145.77,
+    "text": "What point... Come on. That's a good piece."
+  },
+  {
+    "id": 80,
+    "start": 145.77,
+    "end": 149.49,
+    "text": "Imagine breaking up into several pieces and putting it into frames and stuff."
+  },
+  {
+    "id": 81,
+    "start": 149.49,
+    "end": 151.21,
+    "text": "You're making fortune out of that."
+  },
+  {
+    "id": 82,
+    "start": 151.21,
+    "end": 152.61,
+    "text": "Out of my price range."
+  },
+  {
+    "id": 83,
+    "start": 152.61,
+    "end": 154.41,
+    "text": "What do you got in, like, rock and roll stuff?"
+  },
+  {
+    "id": 84,
+    "start": 154.41,
+    "end": 157.05,
+    "text": "All I know is I'm not dropping 1.2 million pounds"
+  },
+  {
+    "id": 85,
+    "start": 157.05,
+    "end": 158.65,
+    "text": "on a chunk of metal."
+  },
+  {
+    "id": 86,
+    "start": 158.65,
+    "end": 162.45,
+    "text": "Unless it's a really big chunk of gold."
+  },
+  {
+    "id": 87,
+    "start": 162.45,
+    "end": 165.49,
+    "text": "The guys gave me a Beatles tour of Liverpool as a gift."
+  },
+  {
+    "id": 88,
+    "start": 165.49,
+    "end": 167.45,
+    "text": "And since it's pretty close to Big Mark's shop,"
+  },
+  {
+    "id": 89,
+    "start": 167.45,
+    "end": 168.81,
+    "text": "he's tagging along."
+  },
+  {
+    "id": 90,
+    "start": 168.81,
+    "end": 170.01,
+    "text": "Welcome aboard the Manchurian missions."
+  },
+  {
+    "id": 91,
+    "start": 170.01,
+    "end": 170.81,
+    "text": "My name's Neil."
+  },
+  {
+    "id": 92,
+    "start": 170.81,
+    "end": 172.41,
+    "text": "We're going to take you into the suburbs of Liverpool"
+  },
+  {
+    "id": 93,
+    "start": 172.41,
+    "end": 173.61,
+    "text": "and show you some of the places"
+  },
+  {
+    "id": 94,
+    "start": 173.61,
+    "end": 175.09,
+    "text": "made famous by the Beatles."
+  },
+  {
+    "id": 95,
+    "start": 175.09,
+    "end": 177.29,
+    "text": "Including some of the bath places, the schools,"
+  },
+  {
+    "id": 96,
+    "start": 177.29,
+    "end": 179.41,
+    "text": "the homes, maybe a bar or two."
+  },
+  {
+    "id": 97,
+    "start": 179.41,
+    "end": 181.17,
+    "text": "We'll get the chance you never know."
+  },
+  {
+    "id": 98,
+    "start": 181.17,
+    "end": 182.89,
+    "text": "The Beatles have influenced my life,"
+  },
+  {
+    "id": 99,
+    "start": 182.89,
+    "end": 184.25,
+    "text": "have influenced this country."
+  },
+  {
+    "id": 100,
+    "start": 184.25,
+    "end": 188.81,
+    "text": "our culture. I've been singing my head off. Rick's been singing for a great time."
+  },
+  {
+    "id": 101,
+    "start": 188.81,
+    "end": 194.01,
+    "text": "The tour was great. We went on Penney Lane. We went to Strawberry Fields. We went to George"
+  },
+  {
+    "id": 102,
+    "start": 194.01,
+    "end": 198.33,
+    "text": "Harrison's house, Lenin's. I mean everybody. It was a ball."
+  },
+  {
+    "id": 103,
+    "start": 198.33,
+    "end": 201.25,
+    "text": "This has been one of the best vacations of my life."
+  },
+  {
+    "id": 104,
+    "start": 201.25,
+    "end": 202.25,
+    "text": "Did you enjoy that?"
+  },
+  {
+    "id": 105,
+    "start": 202.25,
+    "end": 203.25,
+    "text": "It had a blast."
+  },
+  {
+    "id": 106,
+    "start": 203.25,
+    "end": 205.89,
+    "text": "I really have to go back to Vegas now."
+  }
+]

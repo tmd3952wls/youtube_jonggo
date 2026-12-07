@@ -1,0 +1,41 @@
+{
+ "text": "릭이 영국 친구 전당포에 놀러 갔는데",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.06,
+   "end": 0.261,
+   "aligned": true
+  },
+  {
+   "word": "영국",
+   "start": 0.301,
+   "end": 0.482,
+   "aligned": true
+  },
+  {
+   "word": "친구",
+   "start": 0.563,
+   "end": 0.784,
+   "aligned": true
+  },
+  {
+   "word": "전당포에",
+   "start": 0.844,
+   "end": 1.306,
+   "aligned": true
+  },
+  {
+   "word": "놀러",
+   "start": 1.366,
+   "end": 1.567,
+   "aligned": true
+  },
+  {
+   "word": "갔는데",
+   "start": 1.627,
+   "end": 1.949,
+   "aligned": true
+  }
+ ]
+}

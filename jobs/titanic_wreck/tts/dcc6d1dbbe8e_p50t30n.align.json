@@ -1,0 +1,41 @@
+{
+ "text": "타이타닉에서 건진 가장 큰 조각은 15톤",
+ "words": [
+  {
+   "word": "타이타닉에서",
+   "start": 0.04,
+   "end": 0.662,
+   "aligned": true
+  },
+  {
+   "word": "건진",
+   "start": 0.722,
+   "end": 1.003,
+   "aligned": true
+  },
+  {
+   "word": "가장",
+   "start": 1.103,
+   "end": 1.344,
+   "aligned": true
+  },
+  {
+   "word": "큰",
+   "start": 1.444,
+   "end": 1.545,
+   "aligned": true
+  },
+  {
+   "word": "조각은",
+   "start": 1.645,
+   "end": 2.106,
+   "aligned": true
+  },
+  {
+   "word": "15톤",
+   "start": 2.126,
+   "end": 2.327,
+   "aligned": true
+  }
+ ]
+}

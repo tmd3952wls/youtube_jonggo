@@ -1,0 +1,47 @@
+{
+ "text": "거기서 떼어 낸 조각이라 서류도 다 있다는데",
+ "words": [
+  {
+   "word": "거기서",
+   "start": 0.02,
+   "end": 0.301,
+   "aligned": true
+  },
+  {
+   "word": "떼어",
+   "start": 0.361,
+   "end": 0.481,
+   "aligned": true
+  },
+  {
+   "word": "낸",
+   "start": 0.582,
+   "end": 0.662,
+   "aligned": true
+  },
+  {
+   "word": "조각이라",
+   "start": 0.742,
+   "end": 1.143,
+   "aligned": true
+  },
+  {
+   "word": "서류도",
+   "start": 1.223,
+   "end": 1.524,
+   "aligned": true
+  },
+  {
+   "word": "다",
+   "start": 1.584,
+   "end": 1.665,
+   "aligned": true
+  },
+  {
+   "word": "있다는데",
+   "start": 1.705,
+   "end": 2.126,
+   "aligned": true
+  }
+ ]
+}

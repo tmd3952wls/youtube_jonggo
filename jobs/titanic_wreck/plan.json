@@ -1,0 +1,390 @@
+{
+  "title_lines": [
+    {
+      "text": "녹슨 쇳조각 하나에",
+      "color": "yellow"
+    },
+    {
+      "text": "21억6천만원?!",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "녹슨 쇳조각 하나에 21억6천만원?! 정체는 타이타닉",
+    "description": "영국 친구 전당포에 놀러 간 릭 앞에 나온 녹슨 쇳조각, 알고 보니 타이타닉 선체 조각! 부른 값은 무려 21억6천만원... #전당포사나이들 #릭해리슨 #타이타닉 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "타이타닉",
+      "Titanic",
+      "골동품",
+      "흥정",
+      "영국전당포"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "녹슨 쇳조각 하나로 [big:yellow:21억6천만원] 부른 남자",
+      "broll_t": 68.0,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "릭이 영국 친구 전당포에 놀러 갔는데",
+      "broll_t": 15.0,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 27,
+      "to_id": 27,
+      "subs": [
+        "@마크 릭이 [orange:기절]할 물건이죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 6
+    },
+    {
+      "type": "clip",
+      "from_id": 38,
+      "to_id": 38,
+      "subs": [
+        "@릭 이게 [cyan:뭐]예요?"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그냥 녹슨 쇳조각처럼 보이지만",
+      "broll_t": 77.4,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 41,
+      "to_id": 41,
+      "skip_words": 4,
+      "subs": [
+        "@마크 절대 안 가라앉는다던 [cyan:그 배]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 42,
+      "to_id": 42,
+      "subs": [
+        "{big} @릭 [cyan:타이타닉]?"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 44,
+      "to_id": 44,
+      "subs": [
+        "@마크 타이타닉 [cyan:선체] 조각이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "빙산 반대편 [green:멀쩡한] 쪽 선체라는데",
+      "broll_t": 79.9,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 48,
+      "to_id": 49,
+      "subs": [
+        "@릭 작은 잠수정을 보내서",
+        "@릭 [orange:떼어] 온 거예요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 51,
+      "to_id": 53,
+      "subs": [
+        "@마크 잠수정을 [cyan:여러 대] 보내",
+        "@마크 [cyan:20톤]짜리 조각을",
+        "@마크 통째로 건졌죠"
+      ],
+      "sfx": "pop/037_카툰 팝",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "건지러 한 번 가는 데만 [yellow:14억원]이 넘는대요",
+      "broll_t": 50.3,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동"
+    },
+    {
+      "type": "narration",
+      "text": "거기서 떼어 낸 조각이라 [green:서류]도 다 있다는데",
+      "broll_t": 95.5,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬",
+      "ext": [
+        {
+          "file": "ext/28741.mp4",
+          "t": 6.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 58,
+      "to_id": 58,
+      "subs": [
+        "@마크 [green:대단]하죠?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "파는 물건이냐고 묻자",
+      "broll_t": 27.0,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 63,
+      "to_id": 63,
+      "subs": [
+        "@마크 저야 [green:뭐든] 다 팔죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭이 얼마냐고 묻자",
+      "broll_t": 44.7,
+      "broll_id": 0,
+      "sfx": "question/103_띠요용(바운스)"
+    },
+    {
+      "type": "clip",
+      "from_id": 66,
+      "to_id": 66,
+      "subs": [
+        "@마크 며칠 전에 [orange:제안]도 받았어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 68,
+      "to_id": 68,
+      "subs": [
+        "@릭 [yellow:얼마]요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 73,
+      "to_id": 73,
+      "skip_words": 6,
+      "subs": [
+        "{big} @마크 [yellow:21억6천만원]"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭 입에서 [red:욕]이 튀어나오는데",
+      "broll_t": 93.2,
+      "broll_id": 0,
+      "sfx": "surprise/375_Shocked4"
+    },
+    {
+      "type": "clip",
+      "from_id": 77,
+      "to_id": 77,
+      "drop_end_words": 3,
+      "subs": [
+        "@마크 그 이상 주면 [green:팔게요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 78,
+      "to_id": 78,
+      "subs": [
+        "{big} @릭 [orange:딴 건] 없어요?"
+      ],
+      "sfx": "question/171_먼가 이상할때 띠용",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 79,
+      "to_id": 80,
+      "skip_words": 2,
+      "drop_end_words": 9,
+      "subs": [
+        "@마크 에이, [green:좋은] 물건이에요",
+        "@마크 [cyan:쪼개서] 팔면..."
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "subs": [
+        "@릭 [orange:로큰롤] 물건은요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "narration",
+      "text": "하지만 쇳덩이에 그 돈은 못 쓴다는 릭",
+      "broll_t": 149.0,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/15772.mp4",
+          "t": 3.6,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 86,
+      "to_id": 86,
+      "subs": [
+        "{big} @릭 [yellow:금덩이]면 몰라도"
+      ],
+      "sfx": "pop/301_Poink",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 타이타닉 조각 거래는 [red:불발]",
+      "broll_t": 130.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "타이타닉에서 건진 가장 큰 조각은 [cyan:15톤]",
+      "broll_t": 134.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "릭이 사는 [green:라스베이거스]에 전시돼 있대요",
+      "broll_t": 59.6,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 86.2,
+      "to": 91.3,
+      "cx": 0.6,
+      "cy": 0.37,
+      "h": 0.72
+    },
+    {
+      "from": 44.6,
+      "to": 50.1,
+      "cx": 0.63,
+      "cy": 0.36,
+      "h": 0.85
+    },
+    {
+      "from": 76.1,
+      "to": 77.3,
+      "cx": 0.6,
+      "cy": 0.36,
+      "h": 0.8
+    },
+    {
+      "from": 82.9,
+      "to": 86.6,
+      "cx": 0.3,
+      "cy": 0.38,
+      "h": 0.8
+    },
+    {
+      "from": 114.6,
+      "to": 117.5,
+      "cx": 0.3,
+      "cy": 0.38,
+      "h": 0.8
+    },
+    {
+      "from": 139.4,
+      "to": 143.5,
+      "cx": 0.27,
+      "cy": 0.38,
+      "h": 0.8
+    },
+    {
+      "from": 143.5,
+      "to": 146.8,
+      "cx": 0.5,
+      "cy": 0.38,
+      "h": 0.8
+    },
+    {
+      "from": 58.5,
+      "to": 62.7,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 77.3,
+      "to": 82.9,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 62.7,
+      "to": 64.7,
+      "cx": 0.15,
+      "cy": 0.38,
+      "h": 0.85
+    }
+  ]
+}

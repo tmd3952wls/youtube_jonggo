@@ -1,0 +1,29 @@
+{
+ "text": "릭 입에서 욕이 튀어나오는데",
+ "words": [
+  {
+   "word": "릭",
+   "start": 0.061,
+   "end": 0.122,
+   "aligned": true
+  },
+  {
+   "word": "입에서",
+   "start": 0.203,
+   "end": 0.568,
+   "aligned": true
+  },
+  {
+   "word": "욕이",
+   "start": 0.628,
+   "end": 0.811,
+   "aligned": true
+  },
+  {
+   "word": "튀어나오는데",
+   "start": 0.872,
+   "end": 1.379,
+   "aligned": true
+  }
+ ]
+}

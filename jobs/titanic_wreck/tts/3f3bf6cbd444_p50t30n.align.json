@@ -1,0 +1,35 @@
+{
+ "text": "빙산 반대편 멀쩡한 쪽 선체라는데",
+ "words": [
+  {
+   "word": "빙산",
+   "start": 0.04,
+   "end": 0.344,
+   "aligned": true
+  },
+  {
+   "word": "반대편",
+   "start": 0.424,
+   "end": 0.808,
+   "aligned": true
+  },
+  {
+   "word": "멀쩡한",
+   "start": 0.889,
+   "end": 1.233,
+   "aligned": true
+  },
+  {
+   "word": "쪽",
+   "start": 1.334,
+   "end": 1.395,
+   "aligned": true
+  },
+  {
+   "word": "선체라는데",
+   "start": 1.496,
+   "end": 2.041,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "파는 물건이냐고 묻자",
+ "words": [
+  {
+   "word": "파는",
+   "start": 0.02,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "물건이냐고",
+   "start": 0.323,
+   "end": 0.828,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 0.888,
+   "end": 1.09,
+   "aligned": true
+  }
+ ]
+}

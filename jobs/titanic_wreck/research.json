@@ -1,0 +1,51 @@
+{
+  "company": "Rick visits his friend Big Mark's pawn shop (Royal Pawn) in Chester, England; Mark shows a piece of the Titanic's hull",
+  "product": "Pawn Stars clip '$1,200,000 Price Tag for Remnant of the Titanic Wreckage! (Season 8)' (YouTube id Eq7n9yGxgY8, Pawn Stars official channel, Season 8 Episode 20 'London Pawning').",
+  "facts": [
+    {
+      "fact": "Rick lands in London on vacation and visits his buddy's pawn shop in Chester.",
+      "source": "transcript ids 0-2"
+    },
+    {
+      "fact": "Mark: 'I've got something here that will blow his socks off.'",
+      "source": "id 27"
+    },
+    {
+      "fact": "It looks like a piece of rusty metal; it is part of the Titanic's hull (the good side, not the iceberg side).",
+      "source": "ids 39-46"
+    },
+    {
+      "fact": "Rick asks if it's where it hit the iceberg; Mark: no, the opposite side, the good side.",
+      "source": "ids 45-46"
+    },
+    {
+      "fact": "On-screen broadcast caption: 'Each trip to recover pieces and artifacts from the Titanic costs over $1 million' (= 14억원 at 1,400 KRW/USD).",
+      "source": "broadcast caption at 86.4-91.0s"
+    },
+    {
+      "fact": "Several submarines were sent down; they broke off a big piece of 20 tons, brought it up, and samples were taken from it; paperwork included.",
+      "source": "ids 50-56"
+    },
+    {
+      "fact": "Mark had an offer a few days ago; if Rick can beat it he can buy it.",
+      "source": "ids 65-67"
+    },
+    {
+      "fact": "Price: 1.2 million pounds. Rick swears (bleeped).",
+      "source": "ids 73-77"
+    },
+    {
+      "fact": "Mark: break it into pieces and frame them, make a fortune. Rick: out of my price range; won't drop 1.2 million pounds on a chunk of metal unless it's a really big chunk of gold.",
+      "source": "ids 79-86"
+    },
+    {
+      "fact": "The largest recovered piece of Titanic ('The Big Piece', starboard hull, recovered 1998, about 15 tons) is displayed at Titanic: The Artifact Exhibition, Luxor hotel, Las Vegas.",
+      "source": "https://en.wikipedia.org/wiki/The_Big_Piece ; https://rmstitanicinc.com/exhibitions/titanic-las-vegas/"
+    }
+  ],
+  "currency": "1.2 million GBP x about 1,800 KRW/GBP (Oct 2026 market ~1,786) = 21억6천만원",
+  "sources": [
+    "https://www.youtube.com/watch?v=Eq7n9yGxgY8",
+    "https://en.wikipedia.org/wiki/The_Big_Piece"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+ "text": "하지만 쇳덩이에 그 돈은 못 쓴다는 릭",
+ "words": [
+  {
+   "word": "하지만",
+   "start": 0.0,
+   "end": 0.261,
+   "aligned": true
+  },
+  {
+   "word": "쇳덩이에",
+   "start": 0.281,
+   "end": 0.803,
+   "aligned": true
+  },
+  {
+   "word": "그",
+   "start": 0.883,
+   "end": 0.963,
+   "aligned": true
+  },
+  {
+   "word": "돈은",
+   "start": 1.004,
+   "end": 1.204,
+   "aligned": true
+  },
+  {
+   "word": "못",
+   "start": 1.285,
+   "end": 1.345,
+   "aligned": true
+  },
+  {
+   "word": "쓴다는",
+   "start": 1.445,
+   "end": 1.746,
+   "aligned": true
+  },
+  {
+   "word": "릭",
+   "start": 1.847,
+   "end": 1.867,
+   "aligned": true
+  }
+ ]
+}

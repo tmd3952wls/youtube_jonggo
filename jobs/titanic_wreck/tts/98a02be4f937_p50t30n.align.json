@@ -1,0 +1,35 @@
+{
+ "text": "결국 타이타닉 조각 거래는 불발",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.04,
+   "end": 0.263,
+   "aligned": true
+  },
+  {
+   "word": "타이타닉",
+   "start": 0.344,
+   "end": 0.708,
+   "aligned": true
+  },
+  {
+   "word": "조각",
+   "start": 0.809,
+   "end": 0.991,
+   "aligned": true
+  },
+  {
+   "word": "거래는",
+   "start": 1.071,
+   "end": 1.334,
+   "aligned": true
+  },
+  {
+   "word": "불발",
+   "start": 1.456,
+   "end": 1.638,
+   "aligned": true
+  }
+ ]
+}
