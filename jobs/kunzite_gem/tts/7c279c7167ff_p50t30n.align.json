@@ -1,0 +1,29 @@
+{
+ "text": "무게가 323.8캐럿이니 최소 1,344만원",
+ "words": [
+  {
+   "word": "무게가",
+   "start": 0.08,
+   "end": 0.361,
+   "aligned": true
+  },
+  {
+   "word": "323.8캐럿이니",
+   "start": 0.381,
+   "end": 1.704,
+   "aligned": true
+  },
+  {
+   "word": "최소",
+   "start": 1.804,
+   "end": 2.004,
+   "aligned": true
+  },
+  {
+   "word": "1,344만원",
+   "start": 2.084,
+   "end": 2.445,
+   "aligned": true
+  }
+ ]
+}

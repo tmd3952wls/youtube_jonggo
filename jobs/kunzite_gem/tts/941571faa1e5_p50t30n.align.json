@@ -1,0 +1,35 @@
+{
+ "text": "릭은 반도 안 되는 700만원",
+ "words": [
+  {
+   "word": "릭은",
+   "start": 0.02,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "반도",
+   "start": 0.322,
+   "end": 0.544,
+   "aligned": true
+  },
+  {
+   "word": "안",
+   "start": 0.584,
+   "end": 0.645,
+   "aligned": true
+  },
+  {
+   "word": "되는",
+   "start": 0.725,
+   "end": 0.866,
+   "aligned": true
+  },
+  {
+   "word": "700만원",
+   "start": 0.886,
+   "end": 1.491,
+   "aligned": true
+  }
+ ]
+}

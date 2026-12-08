@@ -1,0 +1,35 @@
+{
+ "text": "감정사를 부른다니 못 믿냐고 묻자",
+ "words": [
+  {
+   "word": "감정사를",
+   "start": 0.04,
+   "end": 0.603,
+   "aligned": true
+  },
+  {
+   "word": "부른다니",
+   "start": 0.704,
+   "end": 1.066,
+   "aligned": true
+  },
+  {
+   "word": "못",
+   "start": 1.126,
+   "end": 1.206,
+   "aligned": true
+  },
+  {
+   "word": "믿냐고",
+   "start": 1.247,
+   "end": 1.588,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 1.669,
+   "end": 1.83,
+   "aligned": true
+  }
+ ]
+}

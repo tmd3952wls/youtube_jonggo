@@ -1,0 +1,29 @@
+{
+ "text": "집안 대대로 내려온 쿤자이트라는데",
+ "words": [
+  {
+   "word": "집안",
+   "start": 0.06,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "대대로",
+   "start": 0.342,
+   "end": 0.624,
+   "aligned": true
+  },
+  {
+   "word": "내려온",
+   "start": 0.685,
+   "end": 0.906,
+   "aligned": true
+  },
+  {
+   "word": "쿤자이트라는데",
+   "start": 1.007,
+   "end": 1.692,
+   "aligned": true
+  }
+ ]
+}

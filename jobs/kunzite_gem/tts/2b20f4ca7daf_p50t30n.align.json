@@ -1,0 +1,35 @@
+{
+ "text": "조지 쿤즈의 이름을 딴 거래요",
+ "words": [
+  {
+   "word": "조지",
+   "start": 0.061,
+   "end": 0.283,
+   "aligned": true
+  },
+  {
+   "word": "쿤즈의",
+   "start": 0.303,
+   "end": 0.789,
+   "aligned": true
+  },
+  {
+   "word": "이름을",
+   "start": 0.849,
+   "end": 1.112,
+   "aligned": true
+  },
+  {
+   "word": "딴",
+   "start": 1.193,
+   "end": 1.314,
+   "aligned": true
+  },
+  {
+   "word": "거래요",
+   "start": 1.395,
+   "end": 1.759,
+   "aligned": true
+  }
+ ]
+}

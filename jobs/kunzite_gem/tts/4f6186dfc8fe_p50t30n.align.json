@@ -1,0 +1,35 @@
+{
+ "text": "빛 굴절 검사기까지 돌려 보는데",
+ "words": [
+  {
+   "word": "빛",
+   "start": 0.02,
+   "end": 0.04,
+   "aligned": true
+  },
+  {
+   "word": "굴절",
+   "start": 0.202,
+   "end": 0.465,
+   "aligned": true
+  },
+  {
+   "word": "검사기까지",
+   "start": 0.526,
+   "end": 1.153,
+   "aligned": true
+  },
+  {
+   "word": "돌려",
+   "start": 1.214,
+   "end": 1.396,
+   "aligned": true
+  },
+  {
+   "word": "보는데",
+   "start": 1.477,
+   "end": 1.76,
+   "aligned": true
+  }
+ ]
+}

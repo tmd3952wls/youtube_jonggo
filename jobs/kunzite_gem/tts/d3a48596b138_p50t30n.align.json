@@ -1,0 +1,29 @@
+{
+ "text": "이 보석은 1900년쯤에야 발견됐다며",
+ "words": [
+  {
+   "word": "이",
+   "start": 0.02,
+   "end": 0.101,
+   "aligned": true
+  },
+  {
+   "word": "보석은",
+   "start": 0.181,
+   "end": 0.523,
+   "aligned": true
+  },
+  {
+   "word": "1900년쯤에야",
+   "start": 0.744,
+   "end": 1.65,
+   "aligned": true
+  },
+  {
+   "word": "발견됐다며",
+   "start": 1.73,
+   "end": 2.374,
+   "aligned": true
+  }
+ ]
+}

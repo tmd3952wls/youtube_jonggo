@@ -1,0 +1,29 @@
+{
+ "text": "쿤자이트란 이름은 티파니 보석상",
+ "words": [
+  {
+   "word": "쿤자이트란",
+   "start": 0.04,
+   "end": 0.566,
+   "aligned": true
+  },
+  {
+   "word": "이름은",
+   "start": 0.606,
+   "end": 0.869,
+   "aligned": true
+  },
+  {
+   "word": "티파니",
+   "start": 0.97,
+   "end": 1.314,
+   "aligned": true
+  },
+  {
+   "word": "보석상",
+   "start": 1.395,
+   "end": 1.738,
+   "aligned": true
+  }
+ ]
+}

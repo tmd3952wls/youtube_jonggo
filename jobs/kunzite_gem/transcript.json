@@ -1,0 +1,530 @@
+[
+  {
+    "id": 0,
+    "start": 0.27,
+    "end": 2.23,
+    "text": "Rick, what's going on?"
+  },
+  {
+    "id": 1,
+    "start": 2.27,
+    "end": 3.73,
+    "text": "Davey, what's up?"
+  },
+  {
+    "id": 2,
+    "start": 3.77,
+    "end": 5.23,
+    "text": "I need some money."
+  },
+  {
+    "id": 3,
+    "start": 5.27,
+    "end": 6.27,
+    "text": "Okay."
+  },
+  {
+    "id": 4,
+    "start": 6.31,
+    "end": 7.67,
+    "text": "Got a family heirloom."
+  },
+  {
+    "id": 5,
+    "start": 7.71,
+    "end": 9.87,
+    "text": "So check that out."
+  },
+  {
+    "id": 6,
+    "start": 9.91,
+    "end": 11.91,
+    "text": "It's a Kuhnsite."
+  },
+  {
+    "id": 7,
+    "start": 11.95,
+    "end": 12.95,
+    "text": "A Kuhnsite."
+  },
+  {
+    "id": 8,
+    "start": 12.97,
+    "end": 14.91,
+    "text": "Kuhnsite."
+  },
+  {
+    "id": 9,
+    "start": 14.95,
+    "end": 17.75,
+    "text": "You sure it's just not a fancy piece of glass?"
+  },
+  {
+    "id": 10,
+    "start": 17.79,
+    "end": 20.05,
+    "text": "It's been in my family for generations and generations."
+  },
+  {
+    "id": 11,
+    "start": 20.09,
+    "end": 21.55,
+    "text": "That's all I know."
+  },
+  {
+    "id": 12,
+    "start": 21.59,
+    "end": 24.19,
+    "text": "They only discovered the stone like right around 1900,"
+  },
+  {
+    "id": 13,
+    "start": 24.23,
+    "end": 26.99,
+    "text": "so it hasn't been in for generations and generations."
+  },
+  {
+    "id": 14,
+    "start": 27.03,
+    "end": 28.29,
+    "text": "Age generation?"
+  },
+  {
+    "id": 15,
+    "start": 28.29,
+    "end": 33.29,
+    "text": "I come to see the guys at the pawn shop quite often."
+  },
+  {
+    "id": 16,
+    "start": 33.29,
+    "end": 35.29,
+    "text": "They can retail the stuff. I can't."
+  },
+  {
+    "id": 17,
+    "start": 35.29,
+    "end": 37.29,
+    "text": "I'm gonna get 15 grand out of Rick."
+  },
+  {
+    "id": 18,
+    "start": 37.29,
+    "end": 39.29,
+    "text": "I mean, it's gotta happen."
+  },
+  {
+    "id": 19,
+    "start": 39.29,
+    "end": 42.29,
+    "text": "I'd rather have the money than a pink gem."
+  },
+  {
+    "id": 20,
+    "start": 42.29,
+    "end": 44.29,
+    "text": "All right, do you know anything about it?"
+  },
+  {
+    "id": 21,
+    "start": 44.29,
+    "end": 47.29,
+    "text": "Yeah, I guess it's an evening stone or something."
+  },
+  {
+    "id": 22,
+    "start": 47.29,
+    "end": 49.29,
+    "text": "Yeah, the reason they call it an evening stone"
+  },
+  {
+    "id": 23,
+    "start": 49.29,
+    "end": 52.29,
+    "text": "is because Kunzai can actually fade in sunlight."
+  },
+  {
+    "id": 24,
+    "start": 52.29,
+    "end": 55.29,
+    "text": "So it's jewelry you're supposed to wear in the evening."
+  },
+  {
+    "id": 25,
+    "start": 55.29,
+    "end": 57.29,
+    "text": "They're really rare."
+  },
+  {
+    "id": 26,
+    "start": 57.29,
+    "end": 59.09,
+    "text": "More money to take."
+  },
+  {
+    "id": 27,
+    "start": 59.09,
+    "end": 61.13,
+    "text": "I'm going to have Jeff, my gemologist, check it out."
+  },
+  {
+    "id": 28,
+    "start": 61.13,
+    "end": 62.13,
+    "text": "Well, you don't trust me?"
+  },
+  {
+    "id": 29,
+    "start": 62.13,
+    "end": 63.89,
+    "text": "You don't think it's real?"
+  },
+  {
+    "id": 30,
+    "start": 63.89,
+    "end": 66.4,
+    "text": "No, I don't."
+  },
+  {
+    "id": 31,
+    "start": 66.4,
+    "end": 67.4,
+    "text": "Come on."
+  },
+  {
+    "id": 32,
+    "start": 67.4,
+    "end": 68.6,
+    "text": "You know it's real."
+  },
+  {
+    "id": 33,
+    "start": 68.6,
+    "end": 70.4,
+    "text": "I thought me and Rick were better buddies"
+  },
+  {
+    "id": 34,
+    "start": 70.4,
+    "end": 72.6,
+    "text": "because I didn't think he'd need to see a gemologist."
+  },
+  {
+    "id": 35,
+    "start": 72.6,
+    "end": 73.6,
+    "text": "You know what I mean?"
+  },
+  {
+    "id": 36,
+    "start": 73.6,
+    "end": 75.9,
+    "text": "He didn't need no fancy machine to see that it was real."
+  },
+  {
+    "id": 37,
+    "start": 75.9,
+    "end": 77.6,
+    "text": "He could trust me."
+  },
+  {
+    "id": 38,
+    "start": 77.6,
+    "end": 78.6,
+    "text": "What's up, man?"
+  },
+  {
+    "id": 39,
+    "start": 78.6,
+    "end": 81.6,
+    "text": "Davey says this is Koonzite."
+  },
+  {
+    "id": 40,
+    "start": 81.6,
+    "end": 83.0,
+    "text": "Well, that'd be cool."
+  },
+  {
+    "id": 41,
+    "start": 83.0,
+    "end": 84.5,
+    "text": "Let's do some tests."
+  },
+  {
+    "id": 42,
+    "start": 84.5,
+    "end": 86.4,
+    "text": "When Rick walked into my office,"
+  },
+  {
+    "id": 43,
+    "start": 86.4,
+    "end": 89.16,
+    "text": "I was pretty excited, because I don't always see kunzite,"
+  },
+  {
+    "id": 44,
+    "start": 89.16,
+    "end": 91.56,
+    "text": "let alone of one of this size."
+  },
+  {
+    "id": 45,
+    "start": 91.56,
+    "end": 94.2,
+    "text": "All stones have clarity characteristics"
+  },
+  {
+    "id": 46,
+    "start": 94.2,
+    "end": 96.24,
+    "text": "which can help identify them."
+  },
+  {
+    "id": 47,
+    "start": 96.24,
+    "end": 99.64,
+    "text": "If it's glass, most likely there's going to be air bubbles."
+  },
+  {
+    "id": 48,
+    "start": 99.64,
+    "end": 102.08,
+    "text": "And so what I can see in here"
+  },
+  {
+    "id": 49,
+    "start": 102.08,
+    "end": 108.0,
+    "text": "are inclusions that tell me that this is natural."
+  },
+  {
+    "id": 50,
+    "start": 108.0,
+    "end": 111.76,
+    "text": "So far, good news, right?"
+  },
+  {
+    "id": 51,
+    "start": 111.76,
+    "end": 112.76,
+    "text": "Yeah. Yeah."
+  },
+  {
+    "id": 52,
+    "start": 112.76,
+    "end": 114.72,
+    "text": "But I won't know if it's a natural kunzite"
+  },
+  {
+    "id": 53,
+    "start": 114.72,
+    "end": 116.16,
+    "text": "until I do other tests."
+  },
+  {
+    "id": 54,
+    "start": 116.16,
+    "end": 118.76,
+    "text": "It's a kunzite. It's a kunzite."
+  },
+  {
+    "id": 55,
+    "start": 118.76,
+    "end": 120.2,
+    "text": "We're gonna find out if you're lying."
+  },
+  {
+    "id": 56,
+    "start": 120.2,
+    "end": 125.84,
+    "text": "This is a refractive index machine and it measures the way light goes through the stone and from that"
+  },
+  {
+    "id": 57,
+    "start": 125.84,
+    "end": 128.76,
+    "text": "We can tell if this is a natural Kunzite or if it's something else"
+  },
+  {
+    "id": 58,
+    "start": 129.16,
+    "end": 134.39,
+    "text": "And as I can see through here"
+  },
+  {
+    "id": 59,
+    "start": 134.39,
+    "end": 142.42,
+    "text": "It has the right refractive index to be Kunzite. So yes, this is a real Kunzite"
+  },
+  {
+    "id": 60,
+    "start": 142.42,
+    "end": 147.86,
+    "text": "It is a natural Kunzite. Ah, I told you I told you it was real. How much money?"
+  },
+  {
+    "id": 61,
+    "start": 149.38,
+    "end": 151.22,
+    "text": "How's those go for?"
+  },
+  {
+    "id": 62,
+    "start": 151.22,
+    "end": 158.26,
+    "text": "Something of this nature with this size and with this color. I'd probably estimate 30 to $50 a carrot"
+  },
+  {
+    "id": 63,
+    "start": 159.18,
+    "end": 163.77,
+    "text": "Okay, how many carats is away?"
+  },
+  {
+    "id": 64,
+    "start": 164.41,
+    "end": 166.41,
+    "text": "323.8 carats"
+  },
+  {
+    "id": 65,
+    "start": 167.17,
+    "end": 170.03,
+    "text": "So we're talking at $30 a carrot right at"
+  },
+  {
+    "id": 66,
+    "start": 170.85,
+    "end": 173.05,
+    "text": "9600 bucks right in that neighborhood. Yeah ballpark"
+  },
+  {
+    "id": 67,
+    "start": 173.89,
+    "end": 181.81,
+    "text": "All right. Thanks, Jeff 30 to $50 a carrot gives this a retail value of somewhere between nine and sixteen thousand dollars"
+  },
+  {
+    "id": 68,
+    "start": 181.81,
+    "end": 185.81,
+    "text": "Knowing Davey, he's gonna try and squeeze me for all it's worth."
+  },
+  {
+    "id": 69,
+    "start": 185.81,
+    "end": 188.81,
+    "text": "Well, it's real."
+  },
+  {
+    "id": 70,
+    "start": 188.81,
+    "end": 190.81,
+    "text": "I feel it's worth 15 grand."
+  },
+  {
+    "id": 71,
+    "start": 190.81,
+    "end": 195.31,
+    "text": "$9,600 if I need one."
+  },
+  {
+    "id": 72,
+    "start": 195.31,
+    "end": 197.31,
+    "text": "I don't need one, okay?"
+  },
+  {
+    "id": 73,
+    "start": 197.31,
+    "end": 200.31,
+    "text": "It's big. It deserves big money."
+  },
+  {
+    "id": 74,
+    "start": 200.31,
+    "end": 202.75,
+    "text": "I'll give you five grand."
+  },
+  {
+    "id": 75,
+    "start": 202.75,
+    "end": 206.92,
+    "text": "I mean, just plain and simple."
+  },
+  {
+    "id": 76,
+    "start": 206.92,
+    "end": 209.92,
+    "text": "It's gonna sit for a long time."
+  },
+  {
+    "id": 77,
+    "start": 209.92,
+    "end": 211.92,
+    "text": "15 grand, five grand, 10 grand."
+  },
+  {
+    "id": 78,
+    "start": 211.92,
+    "end": 212.92,
+    "text": "I'll go 10 Gs."
+  },
+  {
+    "id": 79,
+    "start": 212.92,
+    "end": 213.92,
+    "text": "No."
+  },
+  {
+    "id": 80,
+    "start": 213.92,
+    "end": 214.92,
+    "text": "Please?"
+  },
+  {
+    "id": 81,
+    "start": 214.92,
+    "end": 219.56,
+    "text": "I have to mount it in something which is gonna cost me a fortune because it's"
+  },
+  {
+    "id": 82,
+    "start": 219.56,
+    "end": 222.3,
+    "text": "gonna use a lot of gold because it's gonna be a big mounting. Where are we"
+  },
+  {
+    "id": 83,
+    "start": 222.3,
+    "end": 234.48,
+    "text": "gonna end? Meet in the middle? 75? I'll give you six grand. 7,500. Six grand. 65?"
+  },
+  {
+    "id": 84,
+    "start": 234.48,
+    "end": 240.6,
+    "text": "You're winning. I was at 15 grand. Come on, Rick. Be a little bit more reasonable."
+  },
+  {
+    "id": 85,
+    "start": 240.6,
+    "end": 251.2,
+    "text": "All right, 65. All right. Give me your ID. I don't hate Rick. I like to"
+  },
+  {
+    "id": 86,
+    "start": 251.2,
+    "end": 257.04,
+    "text": "business with Rick and Corey. But you know, sometimes they win, sometimes I win. I mean,"
+  },
+  {
+    "id": 87,
+    "start": 257.04,
+    "end": 263.04,
+    "text": "this one, they won. Don't make fun of my picture. I was much younger then."
+  }
+]

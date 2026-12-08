@@ -1,0 +1,22 @@
+{
+  "company": "Davey (regular seller, 'Davey Deals') brings a huge pink kunzite gem, a 'family heirloom', to Rick at the Gold & Silver Pawn Shop",
+  "product": "Pawn Stars clip 'RARE GEM WORTH BIG MONEY (Season 8)' (YouTube id vnqt2JTtSd0, Pawn Stars official channel, Season 8 'Bad to the Bone'), 12.3M views.",
+  "facts": [
+    {"fact": "Davey: it's a family heirloom, a kunzite. Rick: you sure it's not a fancy piece of glass?", "source": "transcript ids 4-9"},
+    {"fact": "Davey: been in my family for generations. Rick: they only discovered the stone around 1900, so not generations and generations.", "source": "ids 10-13"},
+    {"fact": "Davey (interview): I'm gonna get 15 grand out of Rick.", "source": "id 17"},
+    {"fact": "Rick: called an evening stone because kunzite can fade in sunlight, jewelry to wear in the evening.", "source": "ids 22-24"},
+    {"fact": "Rick calls gemologist Jeff Mason, G.G.; Davey: you don't trust me? Rick: No, I don't.", "source": "ids 27-30"},
+    {"fact": "Jeff: inclusions show it is natural (glass would have air bubbles); refractive index test confirms a real, natural kunzite.", "source": "ids 45-60"},
+    {"fact": "Jeff: $30-50 per carat; scale shows 323.8 carats; Rick: at $30 a carat about $9,600.", "source": "ids 62-66"},
+    {"fact": "Rick (interview): retail value somewhere between $9,000 and $16,000.", "source": "id 67"},
+    {"fact": "Negotiation: Davey $15,000 -> Rick $5,000 -> Davey $10,000 -> Rick $6,000 -> Davey $7,500 -> Rick $6,000 -> Davey $6,500 -> Rick: All right, 65 (deal at $6,500). On-screen price captions confirm each step.", "source": "ids 70-85, broadcast price captions 189-243s"},
+    {"fact": "Rick: has to mount it, which will cost a fortune in gold because it's a big mounting.", "source": "ids 81-82"},
+    {"fact": "Broadcast caption: Kunzite named for Tiffany & Co.'s chief jeweler George Frederick Kunz.", "source": "broadcast caption 114-123s"},
+    {"fact": "Davey (interview): sometimes they win, sometimes I win; this one, they won.", "source": "ids 86-87"}
+  ],
+  "currency": "1 USD = 1,400 KRW: $15,000 = 2,100만원, $5,000 = 700만원, $10,000 = 1,400만원, $6,000 = 840만원, $7,500 = 1,050만원, $6,500 = 910만원, $9,600 = 1,344만원, $16,000 = 2,240만원",
+  "sources": [
+    "https://www.youtube.com/watch?v=vnqt2JTtSd0"
+  ]
+}

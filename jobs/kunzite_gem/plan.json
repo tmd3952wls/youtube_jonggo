@@ -1,0 +1,392 @@
+{
+  "title_lines": [
+    {
+      "text": "핑크 보석 하나로",
+      "color": "yellow"
+    },
+    {
+      "text": "2,100만원 부른 손님",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "핑크 보석 하나로 2,100만원?! 감정 결과는",
+    "description": "집안 대대로 내려왔다는 323.8캐럿 핑크 보석 쿤자이트, 손님은 2,100만원을 부르는데... 릭과의 피 말리는 흥정 결말은? #전당포사나이들 #릭해리슨 #쿤자이트 #보석 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "쿤자이트",
+      "Kunzite",
+      "보석",
+      "흥정",
+      "보석감정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "핑크 보석 하나로 [big:yellow:2,100만원] 부른 남자",
+      "broll_t": 171.7,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "집안 대대로 내려온 [cyan:쿤자이트]라는데",
+      "broll_t": 13.2,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "narration",
+      "text": "이 보석은 [orange:1900년]쯤에야 발견됐다며",
+      "broll_t": 50.4,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 13,
+      "to_id": 13,
+      "drop_end_words": 2,
+      "subs": [
+        "@릭 [orange:대대로]일 리가 없죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 14,
+      "to_id": 14,
+      "subs": [
+        "@데이비 그럼 [pink:한 대]만요?"
+      ],
+      "sfx": "question/171_먼가 이상할때 띠용",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 19,
+      "to_id": 19,
+      "skip_words": 2,
+      "subs": [
+        "@데이비 보석보다 [green:현금]이 좋죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "햇빛에 색이 바래 [pink:밤에만] 끼는 귀한 보석",
+      "broll_t": 43.5,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/47476.mp4",
+          "t": 2.0,
+          "dur": 1.2
+        },
+        {
+          "file": "ext/50782.mp4",
+          "t": 9.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 26,
+      "to_id": 26,
+      "subs": [
+        "@데이비 그럼 [green:더] 받아야겠네!"
+      ],
+      "sfx": "pop/301_Poink",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "감정사를 부른다니 못 믿냐고 묻자",
+      "broll_t": 77.6,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 30,
+      "to_id": 32,
+      "subs": [
+        "@릭 [red:네], 못 믿어요",
+        "@데이비 에이~",
+        "@데이비 [green:진짜]인 거 알잖아요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "현미경 속에 [cyan:천연] 흔적이 보이자",
+      "broll_t": 97.3,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 54,
+      "to_id": 55,
+      "skip_words": 3,
+      "subs": [
+        "@데이비 [cyan:쿤자이트]라니까요",
+        "@릭 [orange:거짓말]인지 곧 알겠죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "빛 굴절 검사기까지 돌려 보는데",
+      "broll_t": 123.2,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 59,
+      "to_id": 59,
+      "skip_words": 5,
+      "drop_end_words": 7,
+      "subs": [
+        "{big} @감정사 [red:진짜] 쿤자이트!"
+      ],
+      "sfx": "success/379_Correct",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 61,
+      "to_id": 61,
+      "subs": [
+        "@릭 이거 [yellow:얼마] 해요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 62,
+      "to_id": 62,
+      "skip_words": 11,
+      "subs": [
+        "@감정사 캐럿당 [yellow:4만2천원]에서 7만원"
+      ],
+      "sfx": "ding/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "무게가 [cyan:323.8캐럿]이니 최소 [yellow:1,344만원]",
+      "broll_t": 161.9,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동"
+    },
+    {
+      "type": "narration",
+      "text": "그런데 손님이 부른 값은",
+      "broll_t": 147.5,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 70,
+      "to_id": 70,
+      "skip_words": 3,
+      "subs": [
+        "{big} @데이비 [yellow:2,100만원]!"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭은 반도 안 되는 [big:red:700만원]",
+      "broll_t": 186.9,
+      "broll_id": 0,
+      "sfx": "surprise/375_Shocked4"
+    },
+    {
+      "type": "clip",
+      "from_id": 76,
+      "to_id": 76,
+      "subs": [
+        "@릭 [orange:오래] 안 팔릴 물건이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 77,
+      "to_id": 78,
+      "subs": [
+        "@데이비 2,100만원, 700만원…",
+        "@데이비 [yellow:1,400만원] 해요!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 81,
+      "to_id": 81,
+      "drop_end_words": 2,
+      "subs": [
+        "@릭 금 틀 짜는 데만 [orange:한 재산]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "skip_words": 2,
+      "drop_end_words": 9,
+      "subs": [
+        "@데이비 반반 양보, [yellow:1,050만원]?"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "skip_words": 13,
+      "drop_end_words": 1,
+      "subs": [
+        "@릭 [red:840만원]!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "skip_words": 15,
+      "subs": [
+        "@데이비 [yellow:910만원]?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 85,
+      "to_id": 85,
+      "drop_end_words": 13,
+      "subs": [
+        "{big} @릭 [green:910만원] 콜!"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 87,
+      "to_id": 87,
+      "drop_end_words": 11,
+      "subs": [
+        "@데이비 이번엔 [red:릭]이 이겼네요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:910만원]에 거래 성사",
+      "broll_t": 253.1,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/51651.mp4",
+          "t": 4.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "쿤자이트란 이름은 [cyan:티파니] 보석상",
+      "broll_t": 143.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "조지 쿤즈의 이름을 딴 거래요",
+      "broll_t": 52.5,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 147.4,
+      "to": 151.2,
+      "cx": 0.36,
+      "cy": 0.4,
+      "h": 1.0
+    },
+    {
+      "from": 117.1,
+      "to": 118.9,
+      "cx": 0.68,
+      "cy": 0.35,
+      "h": 0.7
+    },
+    {
+      "from": 118.9,
+      "to": 121.1,
+      "cx": 0.22,
+      "cy": 0.35,
+      "h": 0.7
+    },
+    {
+      "from": 77.5,
+      "to": 81.2,
+      "cx": 0.25,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 50.3,
+      "to": 52.4,
+      "cx": 0.3,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 216.3,
+      "to": 219.6,
+      "cx": 0.18,
+      "cy": 0.4,
+      "h": 0.75
+    },
+    {
+      "from": 243.3,
+      "to": 250.8,
+      "cx": 0.62,
+      "cy": 0.42,
+      "h": 1.0
+    }
+  ]
+}

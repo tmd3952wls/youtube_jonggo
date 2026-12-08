@@ -1,0 +1,47 @@
+{
+ "text": "햇빛에 색이 바래 밤에만 끼는 귀한 보석",
+ "words": [
+  {
+   "word": "햇빛에",
+   "start": 0.0,
+   "end": 0.321,
+   "aligned": true
+  },
+  {
+   "word": "색이",
+   "start": 0.402,
+   "end": 0.562,
+   "aligned": true
+  },
+  {
+   "word": "바래",
+   "start": 0.623,
+   "end": 0.803,
+   "aligned": true
+  },
+  {
+   "word": "밤에만",
+   "start": 0.904,
+   "end": 1.285,
+   "aligned": true
+  },
+  {
+   "word": "끼는",
+   "start": 1.386,
+   "end": 1.547,
+   "aligned": true
+  },
+  {
+   "word": "귀한",
+   "start": 1.647,
+   "end": 1.848,
+   "aligned": true
+  },
+  {
+   "word": "보석",
+   "start": 1.928,
+   "end": 2.089,
+   "aligned": true
+  }
+ ]
+}

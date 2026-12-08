@@ -1,0 +1,41 @@
+{
+ "text": "핑크 보석 하나로 2,100만원 부른 남자",
+ "words": [
+  {
+   "word": "핑크",
+   "start": 0.02,
+   "end": 0.241,
+   "aligned": true
+  },
+  {
+   "word": "보석",
+   "start": 0.302,
+   "end": 0.503,
+   "aligned": true
+  },
+  {
+   "word": "하나로",
+   "start": 0.563,
+   "end": 0.865,
+   "aligned": true
+  },
+  {
+   "word": "2,100만원",
+   "start": 0.885,
+   "end": 1.549,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 1.63,
+   "end": 1.79,
+   "aligned": true
+  },
+  {
+   "word": "남자",
+   "start": 1.851,
+   "end": 2.092,
+   "aligned": true
+  }
+ ]
+}

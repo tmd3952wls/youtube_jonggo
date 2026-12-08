@@ -1,0 +1,29 @@
+{
+ "text": "결국 910만원에 거래 성사",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "910만원에",
+   "start": 0.262,
+   "end": 1.13,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.19,
+   "end": 1.372,
+   "aligned": true
+  },
+  {
+   "word": "성사",
+   "start": 1.453,
+   "end": 1.675,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+[
+  {
+    "text": "핑크 보석 하나로",
+    "start": 0.0,
+    "end": 0.835,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.233
+  },
+  {
+    "text": "2,100만원 부른 남자",
+    "start": 0.835,
+    "end": 2.233,
+    "method": "whisperx",
+    "prop_start": 0.574,
+    "seg_start": 0.0,
+    "seg_end": 2.233
+  },
+  {
+    "text": "집안 대대로 내려온",
+    "start": 2.233,
+    "end": 3.19,
+    "method": "whisperx",
+    "prop_start": 2.233,
+    "seg_start": 2.233,
+    "seg_end": 4.1
+  },
+  {
+    "text": "쿤자이트라는데",
+    "start": 3.19,
+    "end": 4.1,
+    "method": "whisperx",
+    "prop_start": 3.005,
+    "seg_start": 2.233,
+    "seg_end": 4.1
+  },
+  {
+    "text": "이 보석은 1900년쯤에야",
+    "start": 4.1,
+    "end": 5.78,
+    "method": "whisperx",
+    "prop_start": 4.1,
+    "seg_start": 4.1,
+    "seg_end": 6.633
+  },
+  {
+    "text": "발견됐다며",
+    "start": 5.78,
+    "end": 6.633,
+    "method": "whisperx",
+    "prop_start": 6.199,
+    "seg_start": 4.1,
+    "seg_end": 6.633
+  },
+  {
+    "text": "햇빛에 색이 바래",
+    "start": 10.633,
+    "end": 11.487,
+    "method": "whisperx",
+    "prop_start": 10.633,
+    "seg_start": 10.633,
+    "seg_end": 12.833
+  },
+  {
+    "text": "밤에만 끼는 귀한 보석",
+    "start": 11.487,
+    "end": 12.833,
+    "method": "whisperx",
+    "prop_start": 11.337,
+    "seg_start": 10.633,
+    "seg_end": 12.833
+  },
+  {
+    "text": "감정사를 부른다니",
+    "start": 14.167,
+    "end": 15.243,
+    "method": "whisperx",
+    "prop_start": 14.167,
+    "seg_start": 14.167,
+    "seg_end": 16.167
+  },
+  {
+    "text": "못 믿냐고 묻자",
+    "start": 15.243,
+    "end": 16.167,
+    "method": "whisperx",
+    "prop_start": 15.231,
+    "seg_start": 14.167,
+    "seg_end": 16.167
+  },
+  {
+    "text": "현미경 속에 천연",
+    "start": 18.467,
+    "end": 19.511,
+    "method": "whisperx",
+    "prop_start": 18.467,
+    "seg_start": 18.467,
+    "seg_end": 20.3
+  },
+  {
+    "text": "흔적이 보이자",
+    "start": 19.511,
+    "end": 20.3,
+    "method": "whisperx",
+    "prop_start": 19.749,
+    "seg_start": 18.467,
+    "seg_end": 20.3
+  },
+  {
+    "text": "빛 굴절 검사기까지",
+    "start": 22.1,
+    "end": 23.264,
+    "method": "whisperx",
+    "prop_start": 22.1,
+    "seg_start": 22.1,
+    "seg_end": 24.0
+  },
+  {
+    "text": "돌려 보는데",
+    "start": 23.264,
+    "end": 24.0,
+    "method": "whisperx",
+    "prop_start": 23.289,
+    "seg_start": 22.1,
+    "seg_end": 24.0
+  },
+  {
+    "text": "무게가 323.8캐럿이니",
+    "start": 27.767,
+    "end": 29.521,
+    "method": "whisperx",
+    "prop_start": 27.767,
+    "seg_start": 27.767,
+    "seg_end": 30.867
+  },
+  {
+    "text": "최소 1,344만원",
+    "start": 29.521,
+    "end": 30.867,
+    "method": "whisperx",
+    "prop_start": 29.35,
+    "seg_start": 27.767,
+    "seg_end": 30.867
+  },
+  {
+    "text": "그런데 손님이 부른 값은",
+    "start": 30.867,
+    "end": 32.233,
+    "method": "whisperx",
+    "prop_start": 30.867,
+    "seg_start": 30.867,
+    "seg_end": 32.233
+  },
+  {
+    "text": "릭은 반도 안",
+    "start": 33.067,
+    "end": 33.742,
+    "method": "whisperx",
+    "prop_start": 33.067,
+    "seg_start": 33.067,
+    "seg_end": 34.7
+  },
+  {
+    "text": "되는 700만원",
+    "start": 33.742,
+    "end": 34.7,
+    "method": "whisperx",
+    "prop_start": 33.524,
+    "seg_start": 33.067,
+    "seg_end": 34.7
+  },
+  {
+    "text": "결국 910만원에 거래 성사",
+    "start": 46.5,
+    "end": 48.3,
+    "method": "whisperx",
+    "prop_start": 46.5,
+    "seg_start": 46.5,
+    "seg_end": 48.3
+  },
+  {
+    "text": "쿤자이트란 이름은",
+    "start": 48.3,
+    "end": 49.22,
+    "method": "whisperx",
+    "prop_start": 48.3,
+    "seg_start": 48.3,
+    "seg_end": 50.233
+  },
+  {
+    "text": "티파니 보석상",
+    "start": 49.22,
+    "end": 50.233,
+    "method": "whisperx",
+    "prop_start": 49.051,
+    "seg_start": 48.3,
+    "seg_end": 50.233
+  },
+  {
+    "text": "조지 쿤즈의",
+    "start": 50.233,
+    "end": 51.032,
+    "method": "whisperx",
+    "prop_start": 50.233,
+    "seg_start": 50.233,
+    "seg_end": 52.2
+  },
+  {
+    "text": "이름을 딴 거래요",
+    "start": 51.032,
+    "end": 52.2,
+    "method": "whisperx",
+    "prop_start": 50.937,
+    "seg_start": 50.233,
+    "seg_end": 52.2
+  }
+]

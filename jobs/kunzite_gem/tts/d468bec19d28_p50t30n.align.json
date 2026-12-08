@@ -1,0 +1,35 @@
+{
+ "text": "현미경 속에 천연 흔적이 보이자",
+ "words": [
+  {
+   "word": "현미경",
+   "start": 0.02,
+   "end": 0.344,
+   "aligned": true
+  },
+  {
+   "word": "속에",
+   "start": 0.567,
+   "end": 0.729,
+   "aligned": true
+  },
+  {
+   "word": "천연",
+   "start": 0.83,
+   "end": 1.033,
+   "aligned": true
+  },
+  {
+   "word": "흔적이",
+   "start": 1.094,
+   "end": 1.397,
+   "aligned": true
+  },
+  {
+   "word": "보이자",
+   "start": 1.499,
+   "end": 1.742,
+   "aligned": true
+  }
+ ]
+}
