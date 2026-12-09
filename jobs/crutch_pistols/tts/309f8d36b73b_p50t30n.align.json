@@ -1,0 +1,29 @@
+{
+ "text": "권총 숨긴 목발이 3,500만원?",
+ "words": [
+  {
+   "word": "권총",
+   "start": 0.081,
+   "end": 0.344,
+   "aligned": true
+  },
+  {
+   "word": "숨긴",
+   "start": 0.425,
+   "end": 0.647,
+   "aligned": true
+  },
+  {
+   "word": "목발이",
+   "start": 0.728,
+   "end": 1.032,
+   "aligned": true
+  },
+  {
+   "word": "3,500만원?",
+   "start": 1.052,
+   "end": 1.497,
+   "aligned": true
+  }
+ ]
+}

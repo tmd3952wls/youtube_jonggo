@@ -1,0 +1,209 @@
+[
+  {
+    "text": "권총 숨긴 목발이",
+    "start": 0.0,
+    "end": 1.002,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.0
+  },
+  {
+    "text": "3,500만원?",
+    "start": 1.002,
+    "end": 2.0,
+    "method": "whisperx",
+    "prop_start": 0.601,
+    "seg_start": 0.0,
+    "seg_end": 2.0
+  },
+  {
+    "text": "평범한 목발",
+    "start": 4.167,
+    "end": 4.944,
+    "method": "whisperx",
+    "prop_start": 4.167,
+    "seg_start": 4.167,
+    "seg_end": 7.067
+  },
+  {
+    "text": "같지만 200년 넘은",
+    "start": 4.944,
+    "end": 6.215,
+    "method": "whisperx",
+    "prop_start": 4.676,
+    "seg_start": 4.167,
+    "seg_end": 7.067
+  },
+  {
+    "text": "총이 숨어 있다",
+    "start": 6.215,
+    "end": 7.067,
+    "method": "whisperx",
+    "prop_start": 6.372,
+    "seg_start": 4.167,
+    "seg_end": 7.067
+  },
+  {
+    "text": "릭도 처음 보는 물건이라",
+    "start": 7.067,
+    "end": 8.304,
+    "method": "whisperx",
+    "prop_start": 7.067,
+    "seg_start": 7.067,
+    "seg_end": 9.533
+  },
+  {
+    "text": "전문가를 부르는데",
+    "start": 8.304,
+    "end": 9.533,
+    "method": "whisperx",
+    "prop_start": 8.759,
+    "seg_start": 7.067,
+    "seg_end": 9.533
+  },
+  {
+    "text": "부싯돌 권총을",
+    "start": 11.4,
+    "end": 12.278,
+    "method": "whisperx",
+    "prop_start": 11.4,
+    "seg_start": 11.4,
+    "seg_end": 13.667
+  },
+  {
+    "text": "목발에 이식했다는데",
+    "start": 12.278,
+    "end": 13.667,
+    "method": "whisperx",
+    "prop_start": 12.003,
+    "seg_start": 11.4,
+    "seg_end": 13.667
+  },
+  {
+    "text": "값은 직접 쏴 봐야",
+    "start": 18.033,
+    "end": 19.175,
+    "method": "whisperx",
+    "prop_start": 18.033,
+    "seg_start": 18.033,
+    "seg_end": 20.4
+  },
+  {
+    "text": "안다며 사격장으로",
+    "start": 19.175,
+    "end": 20.4,
+    "method": "whisperx",
+    "prop_start": 19.624,
+    "seg_start": 18.033,
+    "seg_end": 20.4
+  },
+  {
+    "text": "사과를 겨누고",
+    "start": 23.633,
+    "end": 24.431,
+    "method": "whisperx",
+    "prop_start": 23.633,
+    "seg_start": 23.633,
+    "seg_end": 25.667
+  },
+  {
+    "text": "탕! 정확히 명중",
+    "start": 24.431,
+    "end": 25.667,
+    "method": "whisperx",
+    "prop_start": 24.109,
+    "seg_start": 23.633,
+    "seg_end": 25.667
+  },
+  {
+    "text": "경매에 내면",
+    "start": 28.767,
+    "end": 29.424,
+    "method": "whisperx",
+    "prop_start": 28.767,
+    "seg_start": 28.767,
+    "seg_end": 30.633
+  },
+  {
+    "text": "3,500만원",
+    "start": 29.424,
+    "end": 30.633,
+    "method": "whisperx",
+    "prop_start": 29.2,
+    "seg_start": 28.767,
+    "seg_end": 30.633
+  },
+  {
+    "text": "릭의 첫 제안은",
+    "start": 35.2,
+    "end": 35.982,
+    "method": "whisperx",
+    "prop_start": 35.2,
+    "seg_start": 35.2,
+    "seg_end": 36.733
+  },
+  {
+    "text": "1,400만원",
+    "start": 35.982,
+    "end": 36.733,
+    "method": "whisperx",
+    "prop_start": 35.687,
+    "seg_start": 35.2,
+    "seg_end": 36.733
+  },
+  {
+    "text": "결국 2,100만원에",
+    "start": 42.767,
+    "end": 43.912,
+    "method": "whisperx",
+    "prop_start": 42.767,
+    "seg_start": 42.767,
+    "seg_end": 44.633
+  },
+  {
+    "text": "거래 성사",
+    "start": 43.912,
+    "end": 44.633,
+    "method": "whisperx",
+    "prop_start": 44.242,
+    "seg_start": 42.767,
+    "seg_end": 44.633
+  },
+  {
+    "text": "새겨진 이름은 트라팔가르 해전",
+    "start": 44.633,
+    "end": 46.257,
+    "method": "whisperx",
+    "prop_start": 44.633,
+    "seg_start": 44.633,
+    "seg_end": 47.0
+  },
+  {
+    "text": "모리스 대령",
+    "start": 46.257,
+    "end": 47.0,
+    "method": "whisperx",
+    "prop_start": 45.228,
+    "seg_start": 44.633,
+    "seg_end": 47.0
+  },
+  {
+    "text": "그 해전에서 실제로",
+    "start": 47.0,
+    "end": 48.013,
+    "method": "whisperx",
+    "prop_start": 47.0,
+    "seg_start": 47.0,
+    "seg_end": 49.467
+  },
+  {
+    "text": "다리를 크게 다쳤대요",
+    "start": 48.013,
+    "end": 49.467,
+    "method": "whisperx",
+    "prop_start": 47.839,
+    "seg_start": 47.0,
+    "seg_end": 49.467
+  }
+]

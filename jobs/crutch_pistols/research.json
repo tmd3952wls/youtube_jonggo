@@ -1,0 +1,19 @@
+{
+  "company": "A seller brings a pair of antique crutches with flintlock pistols built into them to Rick and Chumlee at the Gold & Silver Pawn Shop",
+  "product": "Pawn Stars clip 'RARE PISTOLS WORTH A TON OF MONEY (Season 17)' (YouTube id DZ_f0E1HXVc, Pawn Stars official channel, Season 17 'Silver, Slots & Robots'), about 8.56M views.",
+  "facts": [
+    {"fact": "Seller: they're not only crutches, they had a pistol on them.", "source": "transcript id 0"},
+    {"fact": "Rick has no clue what they are and calls a buddy; Chumlee jokes Rick doesn't know anything and won't admit it.", "source": "ids 2-3, 13-14"},
+    {"fact": "Expert Alex Cranmer (CEO of International Military Antiques, on-screen caption): flintlocks, late 18th / early 19th century, grafted onto an existing pair of crutches with brass washers; loaded, brought up and fired.", "source": "ids 10-11, 20-35, caption 48-52s"},
+    {"fact": "Alex wants to test fire before pricing; at the range Chumlee volunteers and fires at apples; both work.", "source": "ids 36-37, 52-71, frames 181-197s"},
+    {"fact": "Alex: engraving of the name of Captain Morris and association with Trafalgar; at the right auction $25,000.", "source": "ids 74-78"},
+    {"fact": "Negotiation: seller wants $25,000 -> Rick $10,000 -> seller $20,000 -> Rick $13,000 -> seller $15,000 -> Rick: I'll risk it at 15 (deal $15,000). Broadcast price captions confirm each step.", "source": "ids 89-110, captions 244-291s"},
+    {"fact": "Captain James Nicoll Morris commanded HMS Colossus at Trafalgar (1805) and was severely wounded in the leg (knee per Wikipedia/RMG; thigh per Noonans) but stayed on deck.", "source": "https://en.wikipedia.org/wiki/James_Nicoll_Morris, https://www.noonans.co.uk/auctions/archive/lot-archive/results/489667"}
+  ],
+  "currency": "1 USD = 1,400 KRW: $25,000 = 3,500만원, $10,000 = 1,400만원, $20,000 = 2,800만원, $13,000 = 1,820만원, $15,000 = 2,100만원",
+  "sources": [
+    "https://www.youtube.com/watch?v=DZ_f0E1HXVc",
+    "https://en.wikipedia.org/wiki/James_Nicoll_Morris",
+    "https://marketrealist.com/pawn-stars-guest-brings-pistol-attached-crutches-gets-big-money"
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "title_lines": [
+    {
+      "text": "권총이 숨겨진",
+      "color": "yellow"
+    },
+    {
+      "text": "200년 전 목발의 정체",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "권총 숨긴 200년 전 목발, 감정가가 3,500만원?!",
+    "description": "그냥 목발인 줄 알았는데 손잡이에 부싯돌 권총이 달렸다?! 사격장에서 직접 쏴 보고 받은 감정가와 릭과의 흥정 결말은? #전당포사나이들 #릭해리슨 #첨리 #골동품 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "첨리",
+      "목발권총",
+      "플린트락",
+      "골동품",
+      "흥정",
+      "트라팔가르"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "권총 숨긴 목발이 [big:yellow:3,500만원]?",
+      "broll_t": 164.0,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 0,
+      "to_id": 0,
+      "skip_words": 18,
+      "subs": [
+        "@손님 그냥 목발이 아니라 // @손님 [orange:권총]이 달렸어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "평범한 목발 같지만 [orange:200년] 넘은 총이 숨어 있다",
+      "broll_t": 10.05,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/5475.mp4",
+          "t": 12.0,
+          "dur": 1.2
+        },
+        {
+          "file": "ext/5478.mp4",
+          "t": 2.0,
+          "dur": 1.2,
+          "fx": 0.62
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "릭도 [cyan:처음] 보는 물건이라 전문가를 부르는데",
+      "broll_t": 18.8,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 13,
+      "to_id": 14,
+      "subs": [
+        "@첨리 릭은 [orange:하나도] 모르면서",
+        "@첨리 인정을 안 해요"
+      ],
+      "sfx": "question/171_먼가 이상할때 띠용",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "부싯돌 권총을 목발에 [orange:이식]했다는데",
+      "broll_t": 65.45,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 33,
+      "to_id": 35,
+      "subs": [
+        "@감정사 장전해 뒀다가",
+        "@감정사 들어서 [red:쏘는] 거죠",
+        "@손님 [green:끝내주네요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "값은 [orange:직접 쏴 봐야] 안다며 사격장으로",
+      "broll_t": 147.75,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 54,
+      "to_id": 56,
+      "subs": [
+        "@감정사 쏴 볼 [orange:지원자]?",
+        "@첨리 그러려고 왔죠",
+        "@릭 [red:이거라도] 잘해야지"
+      ],
+      "sfx": "pop/301_Poink",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "narration",
+      "text": "사과를 겨누고 [red:탕!] 정확히 [green:명중]",
+      "broll_t": 181.52,
+      "broll_id": 0,
+      "sfx": "impact/084_폭발 -b묵직"
+    },
+    {
+      "type": "clip",
+      "from_id": 71,
+      "to_id": 71,
+      "drop_end_words": 5,
+      "subs": [
+        "@첨리 [green:이렇게] 쏘는 거죠! // @릭 총도 되고 첨리도 [red:살았네]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 73,
+      "to_id": 73,
+      "subs": [
+        "@릭 그래서 [yellow:얼마]예요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "경매에 내면 [big:yellow:3,500만원]",
+      "broll_t": 227.85,
+      "broll_id": 0,
+      "sfx": "ding/185_Ting"
+    },
+    {
+      "type": "clip",
+      "from_id": 89,
+      "to_id": 91,
+      "subs": [
+        "@릭 얼마 받을래요?",
+        "@손님 [yellow:3,500만원]이래요",
+        "@손님 그거 다 주세요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 92,
+      "to_id": 92,
+      "drop_end_words": 1,
+      "subs": [
+        "@릭 [red:꿈] 깨세요"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 93,
+      "to_id": 93,
+      "drop_end_words": 6,
+      "subs": [
+        "@릭 경매는 돈 받기까지 [orange:한참]이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭의 첫 제안은 [big:red:1,400만원]",
+      "broll_t": 253.9,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동"
+    },
+    {
+      "type": "clip",
+      "from_id": 97,
+      "to_id": 97,
+      "subs": [
+        "@손님 3,500이니 [yellow:2,800만원] 가죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 102,
+      "to_id": 102,
+      "skip_words": 1,
+      "subs": [
+        "@릭 공정하게 [orange:1,820만원]"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 103,
+      "subs": [
+        "@손님 [yellow:2,100만원]은요?"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 108,
+      "to_id": 109,
+      "skip_words": 6,
+      "subs": [
+        "@릭 에라 모르겠다",
+        "{big} @릭 [green:2,100만원] 콜!"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:2,100만원]에 거래 성사",
+      "broll_t": 288.95,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "새겨진 이름은 트라팔가르 해전 [cyan:모리스 대령]",
+      "broll_t": 73.3,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "그 해전에서 실제로 [red:다리]를 크게 다쳤대요",
+      "broll_t": 40.05,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 163.85,
+      "to": 167.2,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 5.87,
+      "to": 8.97,
+      "cx": 0.3,
+      "cy": 0.4,
+      "h": 1.0
+    },
+    {
+      "from": 89.97,
+      "to": 102.57,
+      "cx": 0.42,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 131.6,
+      "to": 133.63,
+      "cx": 0.43,
+      "cy": 0.38,
+      "h": 0.6
+    },
+    {
+      "from": 133.63,
+      "to": 135.13,
+      "cx": 0.4,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 246.83,
+      "to": 248.83,
+      "cx": 0.33,
+      "cy": 0.35,
+      "h": 0.8
+    },
+    {
+      "from": 262.47,
+      "to": 269.53,
+      "cx": 0.52,
+      "cy": 0.3,
+      "h": 0.75
+    },
+    {
+      "from": 282.87,
+      "to": 288.87,
+      "cx": 0.45,
+      "cy": 0.3,
+      "h": 0.75
+    },
+    {
+      "from": 288.87,
+      "to": 291.7,
+      "cx": 0.64,
+      "cy": 0.55,
+      "h": 1.0
+    },
+    {
+      "from": 303.13,
+      "to": 305.9,
+      "cx": 0.45,
+      "cy": 0.65,
+      "h": 1.0
+    }
+  ]
+}

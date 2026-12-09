@@ -1,0 +1,41 @@
+{
+ "text": "값은 직접 쏴 봐야 안다며 사격장으로",
+ "words": [
+  {
+   "word": "값은",
+   "start": 0.04,
+   "end": 0.323,
+   "aligned": true
+  },
+  {
+   "word": "직접",
+   "start": 0.404,
+   "end": 0.647,
+   "aligned": true
+  },
+  {
+   "word": "쏴",
+   "start": 0.667,
+   "end": 0.768,
+   "aligned": true
+  },
+  {
+   "word": "봐야",
+   "start": 0.95,
+   "end": 1.152,
+   "aligned": true
+  },
+  {
+   "word": "안다며",
+   "start": 1.192,
+   "end": 1.576,
+   "aligned": true
+  },
+  {
+   "word": "사격장으로",
+   "start": 1.677,
+   "end": 2.243,
+   "aligned": true
+  }
+ ]
+}

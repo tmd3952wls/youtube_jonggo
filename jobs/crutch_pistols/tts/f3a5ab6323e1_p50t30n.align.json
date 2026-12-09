@@ -1,0 +1,53 @@
+{
+ "text": "평범한 목발 같지만 200년 넘은 총이 숨어 있다",
+ "words": [
+  {
+   "word": "평범한",
+   "start": 0.04,
+   "end": 0.464,
+   "aligned": true
+  },
+  {
+   "word": "목발",
+   "start": 0.524,
+   "end": 0.787,
+   "aligned": true
+  },
+  {
+   "word": "같지만",
+   "start": 0.827,
+   "end": 1.17,
+   "aligned": true
+  },
+  {
+   "word": "200년",
+   "start": 1.19,
+   "end": 1.775,
+   "aligned": true
+  },
+  {
+   "word": "넘은",
+   "start": 1.835,
+   "end": 2.017,
+   "aligned": true
+  },
+  {
+   "word": "총이",
+   "start": 2.098,
+   "end": 2.259,
+   "aligned": true
+  },
+  {
+   "word": "숨어",
+   "start": 2.36,
+   "end": 2.521,
+   "aligned": true
+  },
+  {
+   "word": "있다",
+   "start": 2.562,
+   "end": 2.884,
+   "aligned": true
+  }
+ ]
+}

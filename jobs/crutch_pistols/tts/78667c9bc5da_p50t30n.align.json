@@ -1,0 +1,29 @@
+{
+ "text": "부싯돌 권총을 목발에 이식했다는데",
+ "words": [
+  {
+   "word": "부싯돌",
+   "start": 0.02,
+   "end": 0.424,
+   "aligned": true
+  },
+  {
+   "word": "권총을",
+   "start": 0.524,
+   "end": 0.867,
+   "aligned": true
+  },
+  {
+   "word": "목발에",
+   "start": 0.928,
+   "end": 1.271,
+   "aligned": true
+  },
+  {
+   "word": "이식했다는데",
+   "start": 1.311,
+   "end": 2.017,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "경매에 내면 3,500만원",
+ "words": [
+  {
+   "word": "경매에",
+   "start": 0.04,
+   "end": 0.404,
+   "aligned": true
+  },
+  {
+   "word": "내면",
+   "start": 0.464,
+   "end": 0.686,
+   "aligned": true
+  },
+  {
+   "word": "3,500만원",
+   "start": 0.707,
+   "end": 1.11,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "새겨진 이름은 트라팔가르 해전 모리스 대령",
+ "words": [
+  {
+   "word": "새겨진",
+   "start": 0.061,
+   "end": 0.363,
+   "aligned": true
+  },
+  {
+   "word": "이름은",
+   "start": 0.383,
+   "end": 0.645,
+   "aligned": true
+  },
+  {
+   "word": "트라팔가르",
+   "start": 0.726,
+   "end": 1.271,
+   "aligned": true
+  },
+  {
+   "word": "해전",
+   "start": 1.331,
+   "end": 1.593,
+   "aligned": true
+  },
+  {
+   "word": "모리스",
+   "start": 1.674,
+   "end": 1.997,
+   "aligned": true
+  },
+  {
+   "word": "대령",
+   "start": 2.037,
+   "end": 2.198,
+   "aligned": true
+  }
+ ]
+}

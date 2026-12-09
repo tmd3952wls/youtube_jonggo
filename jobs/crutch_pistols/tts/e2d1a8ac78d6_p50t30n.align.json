@@ -1,0 +1,41 @@
+{
+ "text": "릭도 처음 보는 물건이라 전문가를 부르는데",
+ "words": [
+  {
+   "word": "릭도",
+   "start": 0.04,
+   "end": 0.261,
+   "aligned": true
+  },
+  {
+   "word": "처음",
+   "start": 0.322,
+   "end": 0.523,
+   "aligned": true
+  },
+  {
+   "word": "보는",
+   "start": 0.603,
+   "end": 0.764,
+   "aligned": true
+  },
+  {
+   "word": "물건이라",
+   "start": 0.865,
+   "end": 1.227,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 1.287,
+   "end": 1.75,
+   "aligned": true
+  },
+  {
+   "word": "부르는데",
+   "start": 1.851,
+   "end": 2.192,
+   "aligned": true
+  }
+ ]
+}

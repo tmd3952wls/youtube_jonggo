@@ -1,0 +1,29 @@
+{
+ "text": "릭의 첫 제안은 1,400만원",
+ "words": [
+  {
+   "word": "릭의",
+   "start": 0.041,
+   "end": 0.223,
+   "aligned": true
+  },
+  {
+   "word": "첫",
+   "start": 0.284,
+   "end": 0.365,
+   "aligned": true
+  },
+  {
+   "word": "제안은",
+   "start": 0.446,
+   "end": 0.731,
+   "aligned": true
+  },
+  {
+   "word": "1,400만원",
+   "start": 0.832,
+   "end": 1.4,
+   "aligned": true
+  }
+ ]
+}

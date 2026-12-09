@@ -1,0 +1,35 @@
+{
+ "text": "사과를 겨누고 탕! 정확히 명중",
+ "words": [
+  {
+   "word": "사과를",
+   "start": 0.081,
+   "end": 0.383,
+   "aligned": true
+  },
+  {
+   "word": "겨누고",
+   "start": 0.464,
+   "end": 0.727,
+   "aligned": true
+  },
+  {
+   "word": "탕!",
+   "start": 0.848,
+   "end": 0.969,
+   "aligned": true
+  },
+  {
+   "word": "정확히",
+   "start": 1.13,
+   "end": 1.554,
+   "aligned": true
+  },
+  {
+   "word": "명중",
+   "start": 1.615,
+   "end": 1.897,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "그 해전에서 실제로 다리를 크게 다쳤대요",
+ "words": [
+  {
+   "word": "그",
+   "start": 0.02,
+   "end": 0.08,
+   "aligned": true
+  },
+  {
+   "word": "해전에서",
+   "start": 0.14,
+   "end": 0.561,
+   "aligned": true
+  },
+  {
+   "word": "실제로",
+   "start": 0.662,
+   "end": 0.982,
+   "aligned": true
+  },
+  {
+   "word": "다리를",
+   "start": 1.063,
+   "end": 1.363,
+   "aligned": true
+  },
+  {
+   "word": "크게",
+   "start": 1.444,
+   "end": 1.624,
+   "aligned": true
+  },
+  {
+   "word": "다쳤대요",
+   "start": 1.684,
+   "end": 2.266,
+   "aligned": true
+  }
+ ]
+}
