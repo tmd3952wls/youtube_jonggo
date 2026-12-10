@@ -1,0 +1,35 @@
+{
+ "text": "결국 릭은 화폐 전문가를 부르는데",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.283,
+   "aligned": true
+  },
+  {
+   "word": "릭은",
+   "start": 0.384,
+   "end": 0.586,
+   "aligned": true
+  },
+  {
+   "word": "화폐",
+   "start": 0.667,
+   "end": 0.909,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.99,
+   "end": 1.435,
+   "aligned": true
+  },
+  {
+   "word": "부르는데",
+   "start": 1.536,
+   "end": 1.92,
+   "aligned": true
+  }
+ ]
+}

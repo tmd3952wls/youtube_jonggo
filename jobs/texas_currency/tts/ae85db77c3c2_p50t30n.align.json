@@ -1,0 +1,17 @@
+{
+ "text": "1,400만원도 넘었대요",
+ "words": [
+  {
+   "word": "1,400만원도",
+   "start": 0.04,
+   "end": 0.783,
+   "aligned": true
+  },
+  {
+   "word": "넘었대요",
+   "start": 0.843,
+   "end": 1.305,
+   "aligned": true
+  }
+ ]
+}

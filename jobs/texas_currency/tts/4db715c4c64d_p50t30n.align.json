@@ -1,0 +1,35 @@
+{
+ "text": "텍사스가 따로 나라였던 시절 돈인데",
+ "words": [
+  {
+   "word": "텍사스가",
+   "start": 0.02,
+   "end": 0.485,
+   "aligned": true
+  },
+  {
+   "word": "따로",
+   "start": 0.566,
+   "end": 0.728,
+   "aligned": true
+  },
+  {
+   "word": "나라였던",
+   "start": 0.808,
+   "end": 1.213,
+   "aligned": true
+  },
+  {
+   "word": "시절",
+   "start": 1.293,
+   "end": 1.495,
+   "aligned": true
+  },
+  {
+   "word": "돈인데",
+   "start": 1.536,
+   "end": 1.879,
+   "aligned": true
+  }
+ ]
+}

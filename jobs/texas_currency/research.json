@@ -1,0 +1,22 @@
+{
+  "company": "Brett, a business owner, brings nine Republic of Texas notes and one Government of Texas $10 note (1838-1840) to Rick Harrison at the Gold & Silver Pawn Shop",
+  "product": "Pawn Stars clip '$650,000 for ONE-OF-A-KIND Texas Currency (Season 6)' (YouTube id BzBm_7iAD4w, Pawn Stars official channel, Season 6 'Chum-p Change', aired 2012), about 4.16M views.",
+  "facts": [
+    {"fact": "Seller (on-screen caption 'BRETT Owner'): his business invested in the notes and it is time to refund the business.", "source": "transcript ids 7-9, caption at 27-31s"},
+    {"fact": "Nine Republic of Texas notes plus one Government of Texas note; notes produced 1838-1840; Texas was its own country for nine years before annexation in 1845.", "source": "ids 10-11, 31-33, 35"},
+    {"fact": "Asking price: about $25,000 for the nine notes and $650,000 for the Government of Texas note; Rick repeats '650,000'.", "source": "ids 47-51, broadcast price tags 117-148s"},
+    {"fact": "Seller: it is the only known uncirculated specimen graded (PMG 64 Choice Uncirculated); nothing to compare the price to.", "source": "ids 54-62, close-up 133-137s"},
+    {"fact": "Expert Jay, owner of Americana Stamp & Coin Galleries: 'not even in the ballpark... over the moon, over the planets, over the stars'.", "source": "ids 109-110, caption 169-172s"},
+    {"fact": "Jay: 'Has anyone offered you a quarter of that?' Seller: 'I've turned down that offer.' Jay: 'You better run and take it.' (quarter of $650,000 = $162,500)", "source": "ids 111-115"},
+    {"fact": "Jay: the $10 note would retail for $5,000 to $7,000, and on a great day at a great auction $10,000. Seller: 'I paid more than that.'", "source": "ids 118-121"},
+    {"fact": "Jay: 'It's a free country, and people can ask whatever they want.' Rick: 'we're really far apart... Jay's my guy, I got to listen to him.' No deal.", "source": "ids 140-156"},
+    {"fact": "Seller afterwards: the expert doesn't have a clue what he's talking about.", "source": "ids 162-165"},
+    {"fact": "Market Realist confirms: $25,000 for nine Republic notes, $650,000 for the Government of Texas bill, expert Jay valued it $5,000-$7,000 ($10,000 on a great day), no deal.", "source": "https://marketrealist.com/pawn-stars-guest-slams-expert-as-rick-harrison-refuses-to-match-price"}
+  ],
+  "currency": "1 USD = 1,400 KRW: $650,000 = 9억1천만원, $162,500 = 2억2,750만원, $5,000~$7,000 = 700만~980만원, $10,000 = 1,400만원",
+  "sources": [
+    "https://www.youtube.com/watch?v=BzBm_7iAD4w",
+    "https://www.tvmaze.com/episodes/48654/pawn-stars-6x05-chum-p-change",
+    "https://marketrealist.com/pawn-stars-guest-slams-expert-as-rick-harrison-refuses-to-match-price"
+  ]
+}

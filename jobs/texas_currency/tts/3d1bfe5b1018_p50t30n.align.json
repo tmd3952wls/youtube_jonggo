@@ -1,0 +1,29 @@
+{
+ "text": "전문가가 매긴 진짜 값은",
+ "words": [
+  {
+   "word": "전문가가",
+   "start": 0.04,
+   "end": 0.485,
+   "aligned": true
+  },
+  {
+   "word": "매긴",
+   "start": 0.545,
+   "end": 0.727,
+   "aligned": true
+  },
+  {
+   "word": "진짜",
+   "start": 0.808,
+   "end": 1.091,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 1.131,
+   "end": 1.373,
+   "aligned": true
+  }
+ ]
+}

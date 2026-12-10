@@ -1,0 +1,29 @@
+{
+ "text": "나머지 9장은 장당 42만~84만원",
+ "words": [
+  {
+   "word": "나머지",
+   "start": 0.02,
+   "end": 0.281,
+   "aligned": true
+  },
+  {
+   "word": "9장은",
+   "start": 0.362,
+   "end": 0.643,
+   "aligned": true
+  },
+  {
+   "word": "장당",
+   "start": 0.723,
+   "end": 0.984,
+   "aligned": true
+  },
+  {
+   "word": "42만~84만원",
+   "start": 1.004,
+   "end": 1.527,
+   "aligned": true
+  }
+ ]
+}

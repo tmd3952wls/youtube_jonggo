@@ -1,0 +1,35 @@
+{
+ "text": "옛날 지폐 한 장에 9억1천만원?",
+ "words": [
+  {
+   "word": "옛날",
+   "start": 0.04,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "지폐",
+   "start": 0.342,
+   "end": 0.543,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.583,
+   "end": 0.704,
+   "aligned": true
+  },
+  {
+   "word": "장에",
+   "start": 0.724,
+   "end": 0.865,
+   "aligned": true
+  },
+  {
+   "word": "9억1천만원?",
+   "start": 0.946,
+   "end": 1.569,
+   "aligned": true
+  }
+ ]
+}

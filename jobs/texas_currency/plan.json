@@ -1,0 +1,381 @@
+{
+  "title_lines": [
+    {
+      "text": "텍사스 옛 지폐 한 장에",
+      "color": "yellow"
+    },
+    {
+      "text": "9억1천만원 부른 손님",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "옛날 지폐 한 장에 9억1천만원?! 전문가 감정가는",
+    "description": "텍사스가 따로 나라였던 시절의 지폐 한 장에 9억1천만원을 부른 손님! 화폐 전문가가 매긴 진짜 값과 거래 결말은? #전당포사나이들 #릭해리슨 #옛날지폐 #화폐수집 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "텍사스공화국",
+      "옛날지폐",
+      "화폐수집",
+      "골동품",
+      "흥정",
+      "감정가"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "옛날 지폐 한 장에 [big:yellow:9억1천만원]?",
+      "broll_t": 5.25,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 47,
+      "to_id": 47,
+      "skip_words": 2,
+      "subs": [
+        "@릭 그래서 [yellow:얼마] 원하세요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 50,
+      "to_id": 50,
+      "skip_words": 8,
+      "subs": [
+        "@손님 [yellow:9억1천만원]이요"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 51,
+      "to_id": 51,
+      "subs": [
+        "{big} @릭 [red:9억1천만원]?!"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭이 산 어떤 물건보다 [red:비싼] 값인데",
+      "broll_t": 99.05,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "텍사스가 따로 [cyan:나라]였던 시절 돈인데",
+      "broll_t": 30.85,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/24354.mp4",
+          "t": 8.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 8,
+      "to_id": 9,
+      "skip_words": 8,
+      "subs": [
+        "@손님 회사가 [orange:투자]한 건데",
+        "@손님 이제 돈을 돌려받아야죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "세상에 단 한 장뿐인 [orange:최상급]이라는데",
+      "broll_t": 133.45,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "ext": [
+        {
+          "file": "ext/18302.mp4",
+          "t": 10.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 61,
+      "to_id": 62,
+      "subs": [
+        "@릭 비교할 가격도 [orange:없는] 거죠?",
+        "@손님 없어요"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 릭은 화폐 [cyan:전문가]를 부르는데",
+      "broll_t": 344.05,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 86,
+      "to_id": 86,
+      "skip_words": 2,
+      "subs": [
+        "@전문가 [green:귀한] 물건일 수도 있겠네요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "나머지 9장은 장당 [orange:42만~84만원]",
+      "broll_t": 209.35,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음"
+    },
+    {
+      "type": "narration",
+      "text": "문제의 한 장은 [red:달나라] 가격이라는데",
+      "broll_t": 262.35,
+      "broll_id": 0,
+      "sfx": "question/171_먼가 이상할때 띠용"
+    },
+    {
+      "type": "narration",
+      "text": "[yellow:2억2,750만원] 준다는 제안도 거절했다니",
+      "broll_t": 266.75,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 115,
+      "to_id": 115,
+      "drop_end_words": 4,
+      "subs": [
+        "@전문가 당장 가서 [green:받으세요]!"
+      ],
+      "sfx": "pop/301_Poink",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "전문가가 매긴 [cyan:진짜] 값은",
+      "broll_t": 283.75,
+      "broll_id": 0,
+      "sfx": "whoosh/087_스르륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 119,
+      "to_id": 119,
+      "skip_words": 3,
+      "subs": [
+        "{big} @전문가 [red:700~980만원]"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 120,
+      "to_id": 120,
+      "subs": [
+        "@전문가 경매 대박 나도 [yellow:1,400만원]"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 140,
+      "to_id": 140,
+      "drop_end_words": 4,
+      "subs": [
+        "@전문가 부르는 건 [orange:자유]죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 144,
+      "to_id": 144,
+      "subs": [
+        "@릭 차이가 [red:너무] 크네요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 152,
+      "to_id": 153,
+      "subs": [
+        "@릭 제이가 우리 전문가예요",
+        "@릭 [cyan:그 말] 따라야죠"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false,
+      "drop_end_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 156,
+      "to_id": 156,
+      "subs": [
+        "@손님 오늘 거래는 [red:안 되겠네요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 157,
+      "to_id": 157,
+      "skip_words": 3,
+      "subs": [
+        "@릭 의견 차이야 [cyan:흔하죠]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 165,
+      "to_id": 165,
+      "skip_words": 3,
+      "subs": [
+        "@손님 저 사람 [red:뭘 몰라요]"
+      ],
+      "sfx": "fail/412_Wah Wah Wah",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 거래 [big:red:불발]",
+      "broll_t": 246.75,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "알고 보니 손님이 이 한 장 산 값만",
+      "broll_t": 329.95,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "[red:1,400만원]도 넘었대요",
+      "broll_t": 236.25,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 5.2,
+      "to": 7.8,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 110.4,
+      "to": 112.1,
+      "cx": 0.48,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 143.9,
+      "to": 147.2,
+      "cx": 0.56,
+      "cy": 0.42,
+      "h": 0.85
+    },
+    {
+      "from": 30.8,
+      "to": 35.0,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 133.4,
+      "to": 137.0,
+      "cx": 0.62,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 262.3,
+      "to": 266.7,
+      "cx": 0.62,
+      "cy": 0.45,
+      "h": 0.85
+    },
+    {
+      "from": 266.7,
+      "to": 270.8,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 283.7,
+      "to": 288.3,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 361.9,
+      "to": 364.2,
+      "cx": 0.57,
+      "cy": 0.4,
+      "h": 0.85
+    },
+    {
+      "from": 246.7,
+      "to": 251.7,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 329.9,
+      "to": 333.2,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 236.2,
+      "to": 239.6,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    }
+  ]
+}

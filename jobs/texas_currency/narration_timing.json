@@ -1,0 +1,182 @@
+[
+  {
+    "text": "옛날 지폐 한 장에",
+    "start": 0.0,
+    "end": 0.896,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.667
+  },
+  {
+    "text": "9억1천만원?",
+    "start": 0.896,
+    "end": 1.667,
+    "method": "whisperx",
+    "prop_start": 0.557,
+    "seg_start": 0.0,
+    "seg_end": 1.667
+  },
+  {
+    "text": "릭이 산 어떤",
+    "start": 5.033,
+    "end": 5.746,
+    "method": "whisperx",
+    "prop_start": 5.033,
+    "seg_start": 5.033,
+    "seg_end": 7.233
+  },
+  {
+    "text": "물건보다 비싼 값인데",
+    "start": 5.746,
+    "end": 7.233,
+    "method": "whisperx",
+    "prop_start": 5.677,
+    "seg_start": 5.033,
+    "seg_end": 7.233
+  },
+  {
+    "text": "텍사스가 따로",
+    "start": 7.233,
+    "end": 7.991,
+    "method": "whisperx",
+    "prop_start": 7.233,
+    "seg_start": 7.233,
+    "seg_end": 9.267
+  },
+  {
+    "text": "나라였던 시절 돈인데",
+    "start": 7.991,
+    "end": 9.267,
+    "method": "whisperx",
+    "prop_start": 7.799,
+    "seg_start": 7.233,
+    "seg_end": 9.267
+  },
+  {
+    "text": "세상에 단 한 장뿐인",
+    "start": 12.033,
+    "end": 13.088,
+    "method": "whisperx",
+    "prop_start": 12.033,
+    "seg_start": 12.033,
+    "seg_end": 14.167
+  },
+  {
+    "text": "최상급이라는데",
+    "start": 13.088,
+    "end": 14.167,
+    "method": "whisperx",
+    "prop_start": 12.901,
+    "seg_start": 12.033,
+    "seg_end": 14.167
+  },
+  {
+    "text": "결국 릭은 화폐",
+    "start": 17.867,
+    "end": 18.807,
+    "method": "whisperx",
+    "prop_start": 17.867,
+    "seg_start": 17.867,
+    "seg_end": 20.033
+  },
+  {
+    "text": "전문가를 부르는데",
+    "start": 18.807,
+    "end": 20.033,
+    "method": "whisperx",
+    "prop_start": 18.587,
+    "seg_start": 17.867,
+    "seg_end": 20.033
+  },
+  {
+    "text": "나머지 9장은 장당 42만~84만원",
+    "start": 21.967,
+    "end": 24.367,
+    "method": "whisperx",
+    "prop_start": 21.967,
+    "seg_start": 21.967,
+    "seg_end": 24.367
+  },
+  {
+    "text": "문제의 한 장은",
+    "start": 24.367,
+    "end": 25.123,
+    "method": "whisperx",
+    "prop_start": 24.367,
+    "seg_start": 24.367,
+    "seg_end": 26.4
+  },
+  {
+    "text": "달나라 가격이라는데",
+    "start": 25.123,
+    "end": 26.4,
+    "method": "whisperx",
+    "prop_start": 25.052,
+    "seg_start": 24.367,
+    "seg_end": 26.4
+  },
+  {
+    "text": "2억2,750만원 준다는",
+    "start": 26.4,
+    "end": 27.876,
+    "method": "whisperx",
+    "prop_start": 26.4,
+    "seg_start": 26.4,
+    "seg_end": 28.9
+  },
+  {
+    "text": "제안도 거절했다니",
+    "start": 27.876,
+    "end": 28.9,
+    "method": "whisperx",
+    "prop_start": 28.181,
+    "seg_start": 26.4,
+    "seg_end": 28.9
+  },
+  {
+    "text": "전문가가 매긴 진짜 값은",
+    "start": 30.5,
+    "end": 31.967,
+    "method": "whisperx",
+    "prop_start": 30.5,
+    "seg_start": 30.5,
+    "seg_end": 31.967
+  },
+  {
+    "text": "결국 거래 불발",
+    "start": 43.967,
+    "end": 44.9,
+    "method": "whisperx",
+    "prop_start": 43.967,
+    "seg_start": 43.967,
+    "seg_end": 44.9
+  },
+  {
+    "text": "알고 보니 손님이",
+    "start": 44.9,
+    "end": 45.721,
+    "method": "whisperx",
+    "prop_start": 44.9,
+    "seg_start": 44.9,
+    "seg_end": 46.667
+  },
+  {
+    "text": "이 한 장 산 값만",
+    "start": 45.721,
+    "end": 46.667,
+    "method": "whisperx",
+    "prop_start": 45.735,
+    "seg_start": 44.9,
+    "seg_end": 46.667
+  },
+  {
+    "text": "1,400만원도 넘었대요",
+    "start": 46.667,
+    "end": 48.2,
+    "method": "whisperx",
+    "prop_start": 46.667,
+    "seg_start": 46.667,
+    "seg_end": 48.2
+  }
+]

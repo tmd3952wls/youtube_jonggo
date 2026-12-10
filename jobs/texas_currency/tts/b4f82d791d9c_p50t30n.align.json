@@ -1,0 +1,35 @@
+{
+ "text": "문제의 한 장은 달나라 가격이라는데",
+ "words": [
+  {
+   "word": "문제의",
+   "start": 0.04,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.323,
+   "end": 0.343,
+   "aligned": true
+  },
+  {
+   "word": "장은",
+   "start": 0.524,
+   "end": 0.726,
+   "aligned": true
+  },
+  {
+   "word": "달나라",
+   "start": 0.806,
+   "end": 1.149,
+   "aligned": true
+  },
+  {
+   "word": "가격이라는데",
+   "start": 1.209,
+   "end": 1.875,
+   "aligned": true
+  }
+ ]
+}

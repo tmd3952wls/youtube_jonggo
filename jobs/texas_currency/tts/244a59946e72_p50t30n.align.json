@@ -1,0 +1,53 @@
+{
+ "text": "알고 보니 손님이 이 한 장 산 값만",
+ "words": [
+  {
+   "word": "알고",
+   "start": 0.041,
+   "end": 0.243,
+   "aligned": true
+  },
+  {
+   "word": "보니",
+   "start": 0.304,
+   "end": 0.446,
+   "aligned": true
+  },
+  {
+   "word": "손님이",
+   "start": 0.527,
+   "end": 0.851,
+   "aligned": true
+  },
+  {
+   "word": "이",
+   "start": 0.871,
+   "end": 0.892,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.952,
+   "end": 1.033,
+   "aligned": true
+  },
+  {
+   "word": "장",
+   "start": 1.114,
+   "end": 1.216,
+   "aligned": true
+  },
+  {
+   "word": "산",
+   "start": 1.277,
+   "end": 1.358,
+   "aligned": true
+  },
+  {
+   "word": "값만",
+   "start": 1.439,
+   "end": 1.621,
+   "aligned": true
+  }
+ ]
+}

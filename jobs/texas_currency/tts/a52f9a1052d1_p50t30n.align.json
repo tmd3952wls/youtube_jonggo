@@ -1,0 +1,29 @@
+{
+ "text": "2억2,750만원 준다는 제안도 거절했다니",
+ "words": [
+  {
+   "word": "2억2,750만원",
+   "start": 0.0,
+   "end": 1.064,
+   "aligned": true
+  },
+  {
+   "word": "준다는",
+   "start": 1.164,
+   "end": 1.466,
+   "aligned": true
+  },
+  {
+   "word": "제안도",
+   "start": 1.526,
+   "end": 1.827,
+   "aligned": true
+  },
+  {
+   "word": "거절했다니",
+   "start": 1.887,
+   "end": 2.409,
+   "aligned": true
+  }
+ ]
+}

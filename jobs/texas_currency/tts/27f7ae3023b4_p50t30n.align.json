@@ -1,0 +1,35 @@
+{
+ "text": "세상에 단 한 장뿐인 최상급이라는데",
+ "words": [
+  {
+   "word": "세상에",
+   "start": 0.04,
+   "end": 0.301,
+   "aligned": true
+  },
+  {
+   "word": "단",
+   "start": 0.362,
+   "end": 0.462,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.482,
+   "end": 0.582,
+   "aligned": true
+  },
+  {
+   "word": "장뿐인",
+   "start": 0.663,
+   "end": 1.004,
+   "aligned": true
+  },
+  {
+   "word": "최상급이라는데",
+   "start": 1.105,
+   "end": 1.908,
+   "aligned": true
+  }
+ ]
+}

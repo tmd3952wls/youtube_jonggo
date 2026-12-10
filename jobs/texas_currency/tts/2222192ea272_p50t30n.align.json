@@ -1,0 +1,29 @@
+{
+ "text": "값을 듣더니 달나라 가격이라는데",
+ "words": [
+  {
+   "word": "값을",
+   "start": 0.04,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "듣더니",
+   "start": 0.363,
+   "end": 0.685,
+   "aligned": true
+  },
+  {
+   "word": "달나라",
+   "start": 0.766,
+   "end": 1.048,
+   "aligned": true
+  },
+  {
+   "word": "가격이라는데",
+   "start": 1.109,
+   "end": 1.734,
+   "aligned": true
+  }
+ ]
+}
