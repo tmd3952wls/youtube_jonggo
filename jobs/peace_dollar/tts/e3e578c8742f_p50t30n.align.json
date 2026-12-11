@@ -1,0 +1,29 @@
+{
+ "text": "꼼꼼히 살펴본 판정은 진짜",
+ "words": [
+  {
+   "word": "꼼꼼히",
+   "start": 0.02,
+   "end": 0.384,
+   "aligned": true
+  },
+  {
+   "word": "살펴본",
+   "start": 0.465,
+   "end": 0.809,
+   "aligned": true
+  },
+  {
+   "word": "판정은",
+   "start": 0.91,
+   "end": 1.234,
+   "aligned": true
+  },
+  {
+   "word": "진짜",
+   "start": 1.355,
+   "end": 1.578,
+   "aligned": true
+  }
+ ]
+}

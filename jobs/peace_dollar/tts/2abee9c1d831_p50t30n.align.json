@@ -1,0 +1,41 @@
+{
+ "text": "최근 비슷한 게 1억4천만원 넘게 팔렸는데",
+ "words": [
+  {
+   "word": "최근",
+   "start": 0.04,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "비슷한",
+   "start": 0.303,
+   "end": 0.585,
+   "aligned": true
+  },
+  {
+   "word": "게",
+   "start": 0.645,
+   "end": 0.726,
+   "aligned": true
+  },
+  {
+   "word": "1억4천만원",
+   "start": 0.827,
+   "end": 1.533,
+   "aligned": true
+  },
+  {
+   "word": "넘게",
+   "start": 1.593,
+   "end": 1.815,
+   "aligned": true
+  },
+  {
+   "word": "팔렸는데",
+   "start": 1.896,
+   "end": 2.339,
+   "aligned": true
+  }
+ ]
+}

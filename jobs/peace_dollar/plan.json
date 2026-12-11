@@ -1,0 +1,407 @@
+{
+  "title_lines": [
+    {
+      "text": "포커판에서 딴 동전에",
+      "color": "yellow"
+    },
+    {
+      "text": "릭이 더 준다고?!",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "2,800만원 부른 동전에 릭이 4배 준 이유",
+    "description": "포커판에서 딴 1922년 은화를 2,800만원에 팔겠다는 손님! 그런데 릭이 \"훨씬 비싸요\"라며 값을 올려 주는데… 감정 결과와 흥정 결말은? #전당포사나이들 #릭해리슨 #동전수집 #은화 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "피스달러",
+      "1922년은화",
+      "동전수집",
+      "희귀동전",
+      "흥정",
+      "감정가"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "옛날 동전 한 닢에 [big:yellow:1억1,200만원]?",
+      "broll_t": 15.2,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "손님이 [cyan:포커]판에서 땄다는 1922년 은화",
+      "broll_t": 22.2,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/40490.mp4",
+          "t": 4.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 20,
+      "to_id": 22,
+      "skip_words": 3,
+      "subs": [
+        "@릭 전 세계에 [orange:12개]쯤 있어요",
+        "@릭 꽤 귀하죠",
+        "@손님 귀한 정도가 아니죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 24,
+      "to_id": 24,
+      "skip_words": 1,
+      "subs": [
+        "@릭 미국 역사상 [orange:손꼽히는] 희귀 동전"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 26,
+      "to_id": 26,
+      "skip_words": 5,
+      "subs": [
+        "@릭 7천만원, [yellow:1억4천만원]짜리를!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그런데 손님이 부른 값은",
+      "broll_t": 20.3,
+      "broll_id": 0,
+      "sfx": "question/015_띠동띠동(물음표)",
+      "ext": [
+        {
+          "file": "ext/18307.mp4",
+          "t": 1.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 38,
+      "to_id": 39,
+      "skip_words": 3,
+      "subs": [
+        "{big} @릭 [yellow:2,800만원]?",
+        "@릭 그 값이면 돼요?"
+      ],
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 42,
+      "to_id": 42,
+      "skip_words": 5,
+      "subs": [
+        "{big} @릭 [red:훨씬] 비싸요!"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 43,
+      "to_id": 43,
+      "skip_words": 1,
+      "subs": [
+        "@손님 와, [green:대박]인데요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 45,
+      "to_id": 45,
+      "drop_end_words": 1,
+      "subs": [
+        "@릭 근데 [red:걱정]되는 게 있어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "가짜를 만든다면 딱 [red:이 동전]이라",
+      "broll_t": 91.2,
+      "broll_id": 0,
+      "sfx": "question/171_먼가 이상할때 띠용"
+    },
+    {
+      "type": "narration",
+      "text": "결국 동전 [cyan:감정사]를 부르는데",
+      "broll_t": 154.3,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 72,
+      "to_id": 72,
+      "subs": [
+        "@전문가 [orange:하늘의 별 따기]급이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "꼼꼼히 살펴본 판정은 [big:green:진짜]",
+      "broll_t": 236.4,
+      "broll_id": 0,
+      "sfx": "ding/316_캡션 딩동"
+    },
+    {
+      "type": "clip",
+      "from_id": 95,
+      "to_id": 95,
+      "skip_words": 6,
+      "subs": [
+        "@릭 그래서 [yellow:얼마]예요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "최근 비슷한 게 [yellow:1억4천만원] 넘게 팔렸는데",
+      "broll_t": 291.3,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 98,
+      "to_id": 99,
+      "skip_words": 7,
+      "subs": [
+        "{big} @전문가 [green:7천만원] 이상",
+        "@전문가 1억4천만원은 안 돼요"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 111,
+      "to_id": 111,
+      "subs": [
+        "@릭 그냥 [yellow:2,800만원] 주고 끝낼걸"
+      ],
+      "sfx": "question/103_띠요용(바운스)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 112,
+      "to_id": 112,
+      "subs": [
+        "@손님 전 지금이 [green:훨씬] 좋아요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭이 [yellow:9,100만원]을 부르자",
+      "broll_t": 286.3,
+      "broll_id": 0,
+      "sfx": "cash/201_코인5",
+      "ext": [
+        {
+          "file": "ext/18263.mp4",
+          "t": 5.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 114,
+      "to_id": 114,
+      "skip_words": 3,
+      "subs": [
+        "@손님 [yellow:1억2,600만원]이 딱!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 115,
+      "to_id": 115,
+      "subs": [
+        "@릭 [red:2,800만원]에 팔려던 분이!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 117,
+      "to_id": 117,
+      "skip_words": 1,
+      "subs": [
+        "@릭 [yellow:1억500만원]이 맞죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 118,
+      "to_id": 118,
+      "skip_words": 4,
+      "subs": [
+        "@손님 [yellow:1억1,200만원]에 콜?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 120,
+      "to_id": 120,
+      "drop_end_words": 1,
+      "subs": [
+        "{big} @릭 [green:좋아요], 콜!"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 123,
+      "to_id": 123,
+      "subs": [
+        "@손님 포커는 [cyan:계속] 쳐야겠네요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:1억1,200만원]에 거래 성사",
+      "broll_t": 335.3,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "릭이 방송 2주 뒤 경매에 내놓자",
+      "broll_t": 63.8,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "[green:1억3,982만원]에 팔렸대요",
+      "broll_t": 192.8,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 15.1,
+      "to": 18.3,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 22.2,
+      "to": 25.4,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 20.2,
+      "to": 22.2,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 91.1,
+      "to": 95.3,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 236.4,
+      "to": 239.9,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 286.3,
+      "to": 289.1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 291.2,
+      "to": 296.6,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 63.7,
+      "to": 68.1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 192.7,
+      "to": 196.2,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 319.1,
+      "to": 321.0,
+      "cx": 0.58,
+      "cy": 0.45,
+      "h": 0.85
+    },
+    {
+      "from": 99.0,
+      "to": 102.1,
+      "cx": 0.57,
+      "cy": 0.45,
+      "h": 0.8
+    }
+  ]
+}

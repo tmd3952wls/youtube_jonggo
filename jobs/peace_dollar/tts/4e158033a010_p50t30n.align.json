@@ -1,0 +1,23 @@
+{
+ "text": "릭이 9,100만원을 부르자",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.041,
+   "end": 0.243,
+   "aligned": true
+  },
+  {
+   "word": "9,100만원을",
+   "start": 0.264,
+   "end": 1.035,
+   "aligned": true
+  },
+  {
+   "word": "부르자",
+   "start": 1.136,
+   "end": 1.339,
+   "aligned": true
+  }
+ ]
+}

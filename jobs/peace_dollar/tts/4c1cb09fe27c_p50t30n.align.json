@@ -1,0 +1,29 @@
+{
+ "text": "결국 동전 감정사를 부르는데",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.04,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "동전",
+   "start": 0.383,
+   "end": 0.686,
+   "aligned": true
+  },
+  {
+   "word": "감정사를",
+   "start": 0.766,
+   "end": 1.311,
+   "aligned": true
+  },
+  {
+   "word": "부르는데",
+   "start": 1.411,
+   "end": 1.734,
+   "aligned": true
+  }
+ ]
+}

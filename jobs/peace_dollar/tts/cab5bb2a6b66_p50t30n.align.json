@@ -1,0 +1,29 @@
+{
+ "text": "그런데 손님이 부른 값은",
+ "words": [
+  {
+   "word": "그런데",
+   "start": 0.02,
+   "end": 0.284,
+   "aligned": true
+  },
+  {
+   "word": "손님이",
+   "start": 0.365,
+   "end": 0.649,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 0.71,
+   "end": 0.872,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 0.953,
+   "end": 1.176,
+   "aligned": true
+  }
+ ]
+}

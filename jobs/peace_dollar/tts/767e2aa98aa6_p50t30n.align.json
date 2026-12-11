@@ -1,0 +1,41 @@
+{
+ "text": "릭이 방송 2주 뒤 경매에 내놓자",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.04,
+   "end": 0.222,
+   "aligned": true
+  },
+  {
+   "word": "방송",
+   "start": 0.262,
+   "end": 0.525,
+   "aligned": true
+  },
+  {
+   "word": "2주",
+   "start": 0.585,
+   "end": 0.767,
+   "aligned": true
+  },
+  {
+   "word": "뒤",
+   "start": 0.848,
+   "end": 0.908,
+   "aligned": true
+  },
+  {
+   "word": "경매에",
+   "start": 0.989,
+   "end": 1.312,
+   "aligned": true
+  },
+  {
+   "word": "내놓자",
+   "start": 1.373,
+   "end": 1.655,
+   "aligned": true
+  }
+ ]
+}

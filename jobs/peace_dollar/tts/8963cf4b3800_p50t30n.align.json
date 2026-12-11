@@ -1,0 +1,35 @@
+{
+ "text": "가짜를 만든다면 딱 이 동전이라",
+ "words": [
+  {
+   "word": "가짜를",
+   "start": 0.06,
+   "end": 0.422,
+   "aligned": true
+  },
+  {
+   "word": "만든다면",
+   "start": 0.482,
+   "end": 1.024,
+   "aligned": true
+  },
+  {
+   "word": "딱",
+   "start": 1.144,
+   "end": 1.285,
+   "aligned": true
+  },
+  {
+   "word": "이",
+   "start": 1.385,
+   "end": 1.405,
+   "aligned": true
+  },
+  {
+   "word": "동전이라",
+   "start": 1.485,
+   "end": 1.927,
+   "aligned": true
+  }
+ ]
+}

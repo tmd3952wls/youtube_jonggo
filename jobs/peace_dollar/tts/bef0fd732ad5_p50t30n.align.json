@@ -1,0 +1,35 @@
+{
+ "text": "옛날 동전 한 닢에 1억1,200만원?",
+ "words": [
+  {
+   "word": "옛날",
+   "start": 0.02,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "동전",
+   "start": 0.323,
+   "end": 0.606,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.646,
+   "end": 0.727,
+   "aligned": true
+  },
+  {
+   "word": "닢에",
+   "start": 0.747,
+   "end": 1.03,
+   "aligned": true
+  },
+  {
+   "word": "1억1,200만원?",
+   "start": 1.071,
+   "end": 1.959,
+   "aligned": true
+  }
+ ]
+}
