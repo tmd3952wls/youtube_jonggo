@@ -1,0 +1,29 @@
+{
+ "text": "일본도의 성배, 최대 56억원짜리",
+ "words": [
+  {
+   "word": "일본도의",
+   "start": 0.04,
+   "end": 0.441,
+   "aligned": true
+  },
+  {
+   "word": "성배,",
+   "start": 0.522,
+   "end": 0.843,
+   "aligned": true
+  },
+  {
+   "word": "최대",
+   "start": 0.963,
+   "end": 1.164,
+   "aligned": true
+  },
+  {
+   "word": "56억원짜리",
+   "start": 1.184,
+   "end": 1.986,
+   "aligned": true
+  }
+ ]
+}

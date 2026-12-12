@@ -1,0 +1,35 @@
+{
+ "text": "손잡이를 빼고 칼날 서명부터 보는데",
+ "words": [
+  {
+   "word": "손잡이를",
+   "start": 0.061,
+   "end": 0.505,
+   "aligned": true
+  },
+  {
+   "word": "빼고",
+   "start": 0.606,
+   "end": 0.808,
+   "aligned": true
+  },
+  {
+   "word": "칼날",
+   "start": 0.909,
+   "end": 1.171,
+   "aligned": true
+  },
+  {
+   "word": "서명부터",
+   "start": 1.252,
+   "end": 1.757,
+   "aligned": true
+  },
+  {
+   "word": "보는데",
+   "start": 1.838,
+   "end": 2.121,
+   "aligned": true
+  }
+ ]
+}

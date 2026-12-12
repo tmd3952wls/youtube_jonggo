@@ -1,0 +1,29 @@
+{
+ "text": "서명이 진짜였다면 최대 56억원",
+ "words": [
+  {
+   "word": "서명이",
+   "start": 0.04,
+   "end": 0.343,
+   "aligned": true
+  },
+  {
+   "word": "진짜였다면",
+   "start": 0.424,
+   "end": 1.05,
+   "aligned": true
+  },
+  {
+   "word": "최대",
+   "start": 1.191,
+   "end": 1.414,
+   "aligned": true
+  },
+  {
+   "word": "56억원",
+   "start": 1.434,
+   "end": 1.716,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "그래도 칼날은 600년 넘은 진품이래요",
+ "words": [
+  {
+   "word": "그래도",
+   "start": 0.02,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "칼날은",
+   "start": 0.323,
+   "end": 0.666,
+   "aligned": true
+  },
+  {
+   "word": "600년",
+   "start": 0.687,
+   "end": 1.333,
+   "aligned": true
+  },
+  {
+   "word": "넘은",
+   "start": 1.393,
+   "end": 1.555,
+   "aligned": true
+  },
+  {
+   "word": "진품이래요",
+   "start": 1.656,
+   "end": 2.282,
+   "aligned": true
+  }
+ ]
+}

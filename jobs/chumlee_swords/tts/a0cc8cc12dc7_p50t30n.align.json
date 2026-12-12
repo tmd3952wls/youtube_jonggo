@@ -1,0 +1,35 @@
+{
+ "text": "마지막 칼엔 전설적인 명장의 서명이",
+ "words": [
+  {
+   "word": "마지막",
+   "start": 0.02,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "칼엔",
+   "start": 0.403,
+   "end": 0.624,
+   "aligned": true
+  },
+  {
+   "word": "전설적인",
+   "start": 0.725,
+   "end": 1.248,
+   "aligned": true
+  },
+  {
+   "word": "명장의",
+   "start": 1.349,
+   "end": 1.732,
+   "aligned": true
+  },
+  {
+   "word": "서명이",
+   "start": 1.832,
+   "end": 2.155,
+   "aligned": true
+  }
+ ]
+}

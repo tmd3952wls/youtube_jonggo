@@ -1,0 +1,41 @@
+{
+ "text": "첨리가 몰래 산 칼이 최대 56억원?",
+ "words": [
+  {
+   "word": "첨리가",
+   "start": 0.04,
+   "end": 0.382,
+   "aligned": true
+  },
+  {
+   "word": "몰래",
+   "start": 0.462,
+   "end": 0.684,
+   "aligned": true
+  },
+  {
+   "word": "산",
+   "start": 0.764,
+   "end": 0.865,
+   "aligned": true
+  },
+  {
+   "word": "칼이",
+   "start": 0.965,
+   "end": 1.126,
+   "aligned": true
+  },
+  {
+   "word": "최대",
+   "start": 1.247,
+   "end": 1.428,
+   "aligned": true
+  },
+  {
+   "word": "56억원?",
+   "start": 1.448,
+   "end": 1.689,
+   "aligned": true
+  }
+ ]
+}

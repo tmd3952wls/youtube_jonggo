@@ -1,0 +1,41 @@
+{
+ "text": "릭과 상의도 없이 일본도 3자루를 샀는데",
+ "words": [
+  {
+   "word": "릭과",
+   "start": 0.06,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "상의도",
+   "start": 0.382,
+   "end": 0.624,
+   "aligned": true
+  },
+  {
+   "word": "없이",
+   "start": 0.664,
+   "end": 0.885,
+   "aligned": true
+  },
+  {
+   "word": "일본도",
+   "start": 0.925,
+   "end": 1.247,
+   "aligned": true
+  },
+  {
+   "word": "3자루를",
+   "start": 1.267,
+   "end": 1.75,
+   "aligned": true
+  },
+  {
+   "word": "샀는데",
+   "start": 1.831,
+   "end": 2.153,
+   "aligned": true
+  }
+ ]
+}

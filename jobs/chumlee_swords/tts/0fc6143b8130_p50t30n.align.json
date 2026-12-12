@@ -1,0 +1,29 @@
+{
+ "text": "세 자루를 합친 감정가는",
+ "words": [
+  {
+   "word": "세",
+   "start": 0.061,
+   "end": 0.182,
+   "aligned": true
+  },
+  {
+   "word": "자루를",
+   "start": 0.262,
+   "end": 0.524,
+   "aligned": true
+  },
+  {
+   "word": "합친",
+   "start": 0.585,
+   "end": 0.847,
+   "aligned": true
+  },
+  {
+   "word": "감정가는",
+   "start": 0.908,
+   "end": 1.412,
+   "aligned": true
+  }
+ ]
+}

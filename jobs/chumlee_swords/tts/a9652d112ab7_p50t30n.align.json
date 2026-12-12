@@ -1,0 +1,35 @@
+{
+ "text": "결국 칼 전문가 마이크를 부르는데",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.04,
+   "end": 0.301,
+   "aligned": true
+  },
+  {
+   "word": "칼",
+   "start": 0.382,
+   "end": 0.502,
+   "aligned": true
+  },
+  {
+   "word": "전문가",
+   "start": 0.562,
+   "end": 0.964,
+   "aligned": true
+  },
+  {
+   "word": "마이크를",
+   "start": 1.044,
+   "end": 1.406,
+   "aligned": true
+  },
+  {
+   "word": "부르는데",
+   "start": 1.506,
+   "end": 1.868,
+   "aligned": true
+  }
+ ]
+}

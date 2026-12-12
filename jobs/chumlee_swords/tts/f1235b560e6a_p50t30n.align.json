@@ -1,0 +1,35 @@
+{
+ "text": "결국 560만원이 3배로 불어난 셈",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.04,
+   "end": 0.361,
+   "aligned": true
+  },
+  {
+   "word": "560만원이",
+   "start": 0.682,
+   "end": 1.123,
+   "aligned": true
+  },
+  {
+   "word": "3배로",
+   "start": 1.224,
+   "end": 1.525,
+   "aligned": true
+  },
+  {
+   "word": "불어난",
+   "start": 1.585,
+   "end": 1.846,
+   "aligned": true
+  },
+  {
+   "word": "셈",
+   "start": 1.946,
+   "end": 1.966,
+   "aligned": true
+  }
+ ]
+}

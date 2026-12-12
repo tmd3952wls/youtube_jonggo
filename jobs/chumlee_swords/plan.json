@@ -1,0 +1,324 @@
+{
+  "title_lines": [
+    {
+      "text": "첨리가 몰래 산 칼이",
+      "color": "yellow"
+    },
+    {
+      "text": "56억원 성배라고?!",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "첨리가 몰래 산 일본도 3자루, 감정 결과는?",
+    "description": "릭한테 묻지도 않고 일본도 3자루에 560만원을 쓴 첨리! 그중 하나에 최대 56억원짜리 명장 서명이 있었는데… 전문가 감정 결과는? #전당포사나이들 #첨리 #릭해리슨 #일본도 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "첨리",
+      "릭해리슨",
+      "일본도",
+      "사무라이칼",
+      "카타나",
+      "감정가",
+      "명장"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "첨리가 몰래 산 칼이 최대 [big:yellow:56억원]?",
+      "broll_t": 46.4,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "릭과 상의도 없이 [cyan:일본도] 3자루를 샀는데",
+      "broll_t": 80.8,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/13028.mp4",
+          "t": 6.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 8,
+      "to_id": 8,
+      "subs": [
+        "@릭 이걸 그냥 샀다고요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 9,
+      "to_id": 9,
+      "subs": [
+        "@첨리 네, 샀죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 14,
+      "to_id": 14,
+      "subs": [
+        "@첨리 [green:식은 죽] 먹기예요, 믿어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 18,
+      "to_id": 18,
+      "subs": [
+        "@릭 넘어지면 [red:못] 일어날걸요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 22,
+      "to_id": 22,
+      "skip_words": 3,
+      "subs": [
+        "{big} @릭 [yellow:560만원]이나!"
+      ],
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 26,
+      "to_id": 26,
+      "subs": [
+        "@릭 얼마 [red:날렸나] 봐야겠어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 칼 전문가 [cyan:마이크]를 부르는데",
+      "broll_t": 74.3,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 30,
+      "to_id": 31,
+      "skip_words": 4,
+      "subs": [
+        "@릭 이제 당신 필요 없대요",
+        "@릭 첨리가 칼 [orange:박사]라서요"
+      ],
+      "sfx": "question/103_띠요용(바운스)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "손잡이를 빼고 칼날 [cyan:서명]부터 보는데",
+      "broll_t": 97.4,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 49,
+      "to_id": 49,
+      "subs": [
+        "{big} @전문가 [green:나가노부] 작품"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 71,
+      "to_id": 71,
+      "subs": [
+        "@릭 이건 얼마나 됐어요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 72,
+      "to_id": 72,
+      "skip_words": 5,
+      "subs": [
+        "@전문가 1400년대 말~[orange:1500년대] 초"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 74,
+      "to_id": 74,
+      "subs": [
+        "@첨리 오, 몸 좀 [cyan:풀리네]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "마지막 칼엔 [cyan:전설적인 명장]의 서명이",
+      "broll_t": 226.7,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전",
+      "ext": [
+        {
+          "file": "ext/23921.mp4",
+          "t": 11.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 86,
+      "to_id": 86,
+      "subs": [
+        "@전문가 다들 몇 년씩 찾아 헤매는"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "일본도의 [orange:성배], 최대 [yellow:56억원]짜리",
+      "broll_t": 206.0,
+      "broll_id": 0,
+      "sfx": "cash/201_코인5"
+    },
+    {
+      "type": "clip",
+      "from_id": 89,
+      "to_id": 89,
+      "subs": [
+        "@첨리 오, 느낌 [green:좋은데요]?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 90,
+      "to_id": 90,
+      "skip_words": 1,
+      "subs": [
+        "{big} @전문가 [red:가짜] 서명!"
+      ],
+      "sfx": "fail/572_Wrong",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 100,
+      "to_id": 100,
+      "subs": [
+        "@릭 그래서 [yellow:얼마]예요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "세 자루를 합친 감정가는",
+      "broll_t": 149.5,
+      "broll_id": 0,
+      "sfx": "whoosh/086_후욱 -b중간1"
+    },
+    {
+      "type": "clip",
+      "from_id": 102,
+      "to_id": 102,
+      "drop_end_words": 2,
+      "subs": [
+        "{big} @전문가 [green:1,820만원]"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 104,
+      "subs": [
+        "@릭 축하는 안 해요",
+        "@릭 슬롯머신 [red:운]이잖아요"
+      ],
+      "sfx": "question/171_먼가 이상할때 띠용",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [yellow:560만원]이 [green:3배]로 불어난 셈",
+      "broll_t": 203.1,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "서명이 진짜였다면 최대 [green:56억원]",
+      "broll_t": 187.95,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "그래도 칼날은 [orange:600년] 넘은 진품이래요",
+      "broll_t": 161.3,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 36.2,
+      "to": 38.9,
+      "cx": 0.72,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 283.0,
+      "to": 288.0,
+      "cx": 0.33,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 251.8,
+      "to": 259.3,
+      "cx": 0.6,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 161.2,
+      "to": 165.1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    }
+  ]
+}
