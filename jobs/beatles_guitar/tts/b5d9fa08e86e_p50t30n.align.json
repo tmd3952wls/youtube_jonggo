@@ -1,0 +1,35 @@
+{
+ "text": "근데 릭은 가짜 사인부터 의심하는데",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.181,
+   "aligned": true
+  },
+  {
+   "word": "릭은",
+   "start": 0.261,
+   "end": 0.442,
+   "aligned": true
+  },
+  {
+   "word": "가짜",
+   "start": 0.523,
+   "end": 0.804,
+   "aligned": true
+  },
+  {
+   "word": "사인부터",
+   "start": 0.905,
+   "end": 1.327,
+   "aligned": true
+  },
+  {
+   "word": "의심하는데",
+   "start": 1.388,
+   "end": 1.91,
+   "aligned": true
+  }
+ ]
+}

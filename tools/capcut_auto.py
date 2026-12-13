@@ -285,7 +285,10 @@ def _attempt(job: str, voice: str) -> bool:
         main_win = _close_popups()
         # 캡컷 9.8: 검색칸은 창 메시지로 보낸 글자를 받지 않고, 패널이 열린 직후의
         # 첫 클릭은 포커스를 못 잡는다 → 실제 마우스로 두 번 누르고 실제 키보드로 넣는다.
-        _real_click(main_win, 1620, 101, wait=1.0)
+        # (2026-12-14) 'Windows 보안' 같은 시스템 창이 떠 있으면 실제 마우스 입력이 막혀
+        # 검색칸에 포커스가 안 간다 → 창 메시지 클릭으로 먼저 포커스를 잡고 실제 키보드로 입력.
+        _click(_find_windows(), 1620, 101, wait=1.0)
+        _click(_find_windows(), 1620, 101, wait=1.0)
         _real_click(main_win, 1620, 101, wait=1.0)
         _real_type(main_win, "활기찬 바리톤", wait=5.0)
         # 카드 선택이 적용되기까지 오래 걸린다. 짧게 기다리면 기본 목소리로 만들어진다.

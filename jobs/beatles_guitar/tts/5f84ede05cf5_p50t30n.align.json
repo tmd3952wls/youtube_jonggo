@@ -1,0 +1,29 @@
+{
+ "text": "심지어 위조범이 누군지도 안다고",
+ "words": [
+  {
+   "word": "심지어",
+   "start": 0.06,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "위조범이",
+   "start": 0.382,
+   "end": 0.744,
+   "aligned": true
+  },
+  {
+   "word": "누군지도",
+   "start": 0.805,
+   "end": 1.146,
+   "aligned": true
+  },
+  {
+   "word": "안다고",
+   "start": 1.187,
+   "end": 1.468,
+   "aligned": true
+  }
+ ]
+}

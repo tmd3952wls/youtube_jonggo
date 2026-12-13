@@ -1,0 +1,29 @@
+{
+ "text": "진짜면 3억5천만원, 아니면 장식품",
+ "words": [
+  {
+   "word": "진짜면",
+   "start": 0.04,
+   "end": 0.421,
+   "aligned": true
+  },
+  {
+   "word": "3억5천만원,",
+   "start": 0.442,
+   "end": 1.264,
+   "aligned": true
+  },
+  {
+   "word": "아니면",
+   "start": 1.445,
+   "end": 1.746,
+   "aligned": true
+  },
+  {
+   "word": "장식품",
+   "start": 1.846,
+   "end": 2.208,
+   "aligned": true
+  }
+ ]
+}

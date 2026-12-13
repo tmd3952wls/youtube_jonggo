@@ -1,0 +1,41 @@
+{
+ "text": "비틀즈 4명이 다 사인한 기타가 1억4천만원?",
+ "words": [
+  {
+   "word": "비틀즈",
+   "start": 0.02,
+   "end": 0.544,
+   "aligned": true
+  },
+  {
+   "word": "4명이",
+   "start": 0.564,
+   "end": 0.786,
+   "aligned": true
+  },
+  {
+   "word": "다",
+   "start": 0.847,
+   "end": 0.948,
+   "aligned": true
+  },
+  {
+   "word": "사인한",
+   "start": 1.028,
+   "end": 1.27,
+   "aligned": true
+  },
+  {
+   "word": "기타가",
+   "start": 1.351,
+   "end": 1.653,
+   "aligned": true
+  },
+  {
+   "word": "1억4천만원?",
+   "start": 1.693,
+   "end": 2.379,
+   "aligned": true
+  }
+ ]
+}

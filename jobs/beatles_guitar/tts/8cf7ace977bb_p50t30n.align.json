@@ -1,0 +1,41 @@
+{
+ "text": "한 여자가 비틀즈 사인 기타를 가져왔는데",
+ "words": [
+  {
+   "word": "한",
+   "start": 0.02,
+   "end": 0.141,
+   "aligned": true
+  },
+  {
+   "word": "여자가",
+   "start": 0.182,
+   "end": 0.484,
+   "aligned": true
+  },
+  {
+   "word": "비틀즈",
+   "start": 0.545,
+   "end": 0.867,
+   "aligned": true
+  },
+  {
+   "word": "사인",
+   "start": 0.948,
+   "end": 1.069,
+   "aligned": true
+  },
+  {
+   "word": "기타를",
+   "start": 1.129,
+   "end": 1.432,
+   "aligned": true
+  },
+  {
+   "word": "가져왔는데",
+   "start": 1.492,
+   "end": 2.077,
+   "aligned": true
+  }
+ ]
+}

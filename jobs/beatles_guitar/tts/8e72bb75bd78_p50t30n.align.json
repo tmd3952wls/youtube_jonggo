@@ -1,0 +1,29 @@
+{
+ "text": "결국 사인 전문가를 불렀는데",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.04,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "사인",
+   "start": 0.384,
+   "end": 0.525,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.585,
+   "end": 1.03,
+   "aligned": true
+  },
+  {
+   "word": "불렀는데",
+   "start": 1.11,
+   "end": 1.555,
+   "aligned": true
+  }
+ ]
+}

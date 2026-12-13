@@ -1,0 +1,41 @@
+{
+ "text": "손님은 팔지 않고 벽에 걸어 둔대요",
+ "words": [
+  {
+   "word": "손님은",
+   "start": 0.041,
+   "end": 0.304,
+   "aligned": true
+  },
+  {
+   "word": "팔지",
+   "start": 0.405,
+   "end": 0.608,
+   "aligned": true
+  },
+  {
+   "word": "않고",
+   "start": 0.648,
+   "end": 0.81,
+   "aligned": true
+  },
+  {
+   "word": "벽에",
+   "start": 0.912,
+   "end": 1.114,
+   "aligned": true
+  },
+  {
+   "word": "걸어",
+   "start": 1.175,
+   "end": 1.398,
+   "aligned": true
+  },
+  {
+   "word": "둔대요",
+   "start": 1.418,
+   "end": 1.762,
+   "aligned": true
+  }
+ ]
+}

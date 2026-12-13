@@ -1,0 +1,329 @@
+{
+  "title_lines": [
+    {
+      "text": "비틀즈 4명이 사인한",
+      "color": "yellow"
+    },
+    {
+      "text": "1억4천만원 기타 정체",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "비틀즈 4명 사인 기타에 1억4천만원? 감정 결과는",
+    "description": "1964년 비틀즈 멤버 4명이 모두 사인했다는 기타로 1억4천만원을 부른 손님! 진짜라면 3억5천만원짜리라는데… 전문가 감정 결과는? #전당포사나이들 #릭해리슨 #비틀즈 #사인기타 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "비틀즈",
+      "Beatles",
+      "사인기타",
+      "가짜사인",
+      "감정가",
+      "위조"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "비틀즈 4명이 다 사인한 기타가 [big:yellow:1억4천만원]?",
+      "broll_t": 155.6,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "한 여자가 [cyan:비틀즈] 사인 기타를 가져왔는데",
+      "broll_t": 0.2,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/653.mp4",
+          "t": 5.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 9,
+      "to_id": 9,
+      "skip_words": 5,
+      "subs": [
+        "@손님 [orange:1964년]에 받은 사인이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "얼마를 원하냐고 묻자",
+      "broll_t": 50.4,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 28,
+      "to_id": 28,
+      "subs": [
+        "{big} @손님 [yellow:1억4천만원]!"
+      ],
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 29,
+      "to_id": 29,
+      "subs": [
+        "@릭 터무니없는 값은 [green:아니네요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "근데 릭은 [red:가짜 사인]부터 의심하는데",
+      "broll_t": 13.0,
+      "broll_id": 0,
+      "sfx": "question/103_띠요용(바운스)"
+    },
+    {
+      "type": "clip",
+      "from_id": 19,
+      "to_id": 21,
+      "drop_end_words": 6,
+      "subs": [
+        "@릭 스태프가 '사인 받아 줄게' 하고",
+        "@릭 구석에 숨어서",
+        "@릭 [red:직접] 사인해요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [cyan:사인 전문가]를 불렀는데",
+      "broll_t": 88.0,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/44161.mp4",
+          "t": 2.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "진짜라면 [big:yellow:3억5천만원]짜리래요",
+      "broll_t": 92.9,
+      "broll_id": 0,
+      "sfx": "cash/201_코인5"
+    },
+    {
+      "type": "clip",
+      "from_id": 45,
+      "to_id": 45,
+      "subs": [
+        "@전문가 64년이면 다 [cyan:볼펜]이었죠"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 47,
+      "to_id": 47,
+      "subs": [
+        "@손님 그건 아니죠!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 51,
+      "to_id": 52,
+      "drop_end_words": 2,
+      "subs": [
+        "@전문가 그건 색깔 펜이라 [red:안 먹어요]",
+        "@손님 아뇨, [cyan:검정] 매직펜이었어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 63,
+      "to_id": 63,
+      "skip_words": 6,
+      "subs": [
+        "@전문가 진짜라기엔 [red:너무 완벽해요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "다른 감정사가 [cyan:서명]을 살펴보더니",
+      "broll_t": 184.5,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "clip",
+      "from_id": 67,
+      "to_id": 67,
+      "subs": [
+        "@릭 그래서 결론이 뭐예요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 68,
+      "to_id": 68,
+      "subs": [
+        "{big} @감정사 [red:가짜]예요!"
+      ],
+      "sfx": "fail/572_Wrong",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "심지어 [red:위조범]이 누군지도 안다고",
+      "broll_t": 194.8,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전",
+      "ext": [
+        {
+          "file": "ext/23585.mp4",
+          "t": 6.5,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 74,
+      "to_id": 75,
+      "subs": [
+        "@감정사 주로 [orange:앨범]에 가짜 사인하는",
+        "@감정사 사람 속이는 [red:선수]예요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 91,
+      "to_id": 91,
+      "subs": [
+        "@감정사 미안해요, 어쩔 수 없네요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 94,
+      "to_id": 94,
+      "drop_end_words": 1,
+      "subs": [
+        "@릭 저도 [green:사고] 싶었는데…"
+      ],
+      "sfx": "fail/099_허무한 결말",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 100,
+      "to_id": 100,
+      "skip_words": 3,
+      "subs": [
+        "@손님 다들 [red:가짜]라고 해도"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 103,
+      "subs": [
+        "@손님 [cyan:희망]까지 버리면 뭐가 남아요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 거래는 [big:red:불발]",
+      "broll_t": 214.4,
+      "broll_id": 0,
+      "sfx": "ding/316_캡션 딩동"
+    },
+    {
+      "type": "narration",
+      "text": "손님은 팔지 않고 [cyan:벽에 걸어 둔대요]",
+      "broll_t": 6.6,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "진짜면 [green:3억5천만원], 아니면 [red:장식품]",
+      "broll_t": 139.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 155.4,
+      "to": 160.0,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 122.4,
+      "to": 126.45,
+      "cx": 0.33,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 126.45,
+      "to": 130.2,
+      "cx": 0.66,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 160.5,
+      "to": 162.5,
+      "cx": 0.47,
+      "cy": 0.42,
+      "h": 0.85
+    },
+    {
+      "from": 209.5,
+      "to": 211.5,
+      "cx": 0.45,
+      "cy": 0.36,
+      "h": 0.95
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 2.4,
+    "text": "I've got something here for you to see."
+  },
+  {
+    "id": 1,
+    "start": 2.4,
+    "end": 3.4,
+    "text": "Okay."
+  },
+  {
+    "id": 2,
+    "start": 3.4,
+    "end": 4.84,
+    "text": "It's not a machine gun or anything, is it?"
+  },
+  {
+    "id": 3,
+    "start": 4.84,
+    "end": 5.84,
+    "text": "No, no."
+  },
+  {
+    "id": 4,
+    "start": 5.84,
+    "end": 9.68,
+    "text": "Whoa, uh..."
+  },
+  {
+    "id": 5,
+    "start": 9.68,
+    "end": 12.32,
+    "text": "It's a Beatles guitar."
+  },
+  {
+    "id": 6,
+    "start": 12.32,
+    "end": 14.32,
+    "text": "All signed by the four of them."
+  },
+  {
+    "id": 7,
+    "start": 14.32,
+    "end": 16.12,
+    "text": "That's really cool."
+  },
+  {
+    "id": 8,
+    "start": 16.12,
+    "end": 17.88,
+    "text": "Where did you get this?"
+  },
+  {
+    "id": 9,
+    "start": 17.88,
+    "end": 21.16,
+    "text": "I got it in 87, but it was signed in 64."
+  },
+  {
+    "id": 10,
+    "start": 21.16,
+    "end": 23.16,
+    "text": "I mean, if it's legit, it's absolutely amazing."
+  },
+  {
+    "id": 11,
+    "start": 23.16,
+    "end": 26.6,
+    "text": "You got a ridiculous amount of money here."
+  },
+  {
+    "id": 12,
+    "start": 26.6,
+    "end": 28.36,
+    "text": "Have you ever had this looked at by anybody?"
+  },
+  {
+    "id": 13,
+    "start": 28.36,
+    "end": 30.56,
+    "text": "Yes, by many people."
+  },
+  {
+    "id": 14,
+    "start": 30.56,
+    "end": 31.66,
+    "text": "Okay."
+  },
+  {
+    "id": 15,
+    "start": 31.66,
+    "end": 33.16,
+    "text": "This looks absolutely amazing,"
+  },
+  {
+    "id": 16,
+    "start": 33.16,
+    "end": 35.16,
+    "text": "but this happened a lot with the Beatles."
+  },
+  {
+    "id": 17,
+    "start": 35.16,
+    "end": 37.56,
+    "text": "You know, girls would come up, they'd want their autograph,"
+  },
+  {
+    "id": 18,
+    "start": 37.56,
+    "end": 38.76,
+    "text": "the roadies would go,"
+  },
+  {
+    "id": 19,
+    "start": 38.76,
+    "end": 40.46,
+    "text": "I'll go get something signed for you,"
+  },
+  {
+    "id": 20,
+    "start": 40.46,
+    "end": 42.16,
+    "text": "and then they would go, you know, behind a corner"
+  },
+  {
+    "id": 21,
+    "start": 42.16,
+    "end": 44.66,
+    "text": "and sign everything, and then come back out,"
+  },
+  {
+    "id": 22,
+    "start": 44.66,
+    "end": 46.16,
+    "text": "try and get a girl's phone number,"
+  },
+  {
+    "id": 23,
+    "start": 46.16,
+    "end": 47.26,
+    "text": "it wasn't signed by the artist,"
+  },
+  {
+    "id": 24,
+    "start": 47.26,
+    "end": 49.16,
+    "text": "and to have something signed by all four of them"
+  },
+  {
+    "id": 25,
+    "start": 49.16,
+    "end": 51.76,
+    "text": "on a guitar is rarer than hence teeth."
+  },
+  {
+    "id": 26,
+    "start": 51.76,
+    "end": 53.16,
+    "text": "It really is."
+  },
+  {
+    "id": 27,
+    "start": 53.16,
+    "end": 55.36,
+    "text": "How much do you want for this thing?"
+  },
+  {
+    "id": 28,
+    "start": 55.36,
+    "end": 58.94,
+    "text": "I want 100,000."
+  },
+  {
+    "id": 29,
+    "start": 58.94,
+    "end": 61.34,
+    "text": "Your number is close to being in the ballpark."
+  },
+  {
+    "id": 30,
+    "start": 61.34,
+    "end": 62.38,
+    "text": "It really is."
+  },
+  {
+    "id": 31,
+    "start": 62.38,
+    "end": 68.94,
+    "text": "My big concern is, I mean, we have big, bold signatures"
+  },
+  {
+    "id": 32,
+    "start": 68.94,
+    "end": 70.68,
+    "text": "of the Beatles on a guitar."
+  },
+  {
+    "id": 33,
+    "start": 70.68,
+    "end": 72.38,
+    "text": "I've just never seen that before."
+  },
+  {
+    "id": 34,
+    "start": 72.38,
+    "end": 75.82,
+    "text": "So I really want maybe a couple people to look at this."
+  },
+  {
+    "id": 35,
+    "start": 75.82,
+    "end": 79.66,
+    "text": "So I'd be happy to have somebody look at it."
+  },
+  {
+    "id": 36,
+    "start": 79.66,
+    "end": 81.3,
+    "text": "So what are you concerned about?"
+  },
+  {
+    "id": 37,
+    "start": 81.3,
+    "end": 83.46,
+    "text": "I'm just looking at a guitar that's"
+  },
+  {
+    "id": 38,
+    "start": 83.46,
+    "end": 85.0,
+    "text": "got these autographs on it."
+  },
+  {
+    "id": 39,
+    "start": 85.0,
+    "end": 88.14,
+    "text": "I just alarm bells go off on my head."
+  },
+  {
+    "id": 40,
+    "start": 88.14,
+    "end": 89.94,
+    "text": "Well, you're quite right to be suspicious,"
+  },
+  {
+    "id": 41,
+    "start": 89.94,
+    "end": 97.62,
+    "text": "because if you had a Beatles guitar signed in 1964 in America,"
+  },
+  {
+    "id": 42,
+    "start": 97.62,
+    "end": 99.9,
+    "text": "it would be a quarter of a million dollars."
+  },
+  {
+    "id": 43,
+    "start": 99.9,
+    "end": 101.86,
+    "text": "Easy. Easy."
+  },
+  {
+    "id": 44,
+    "start": 101.86,
+    "end": 104.74,
+    "text": "Anybody signed anything in 1964?"
+  },
+  {
+    "id": 45,
+    "start": 104.74,
+    "end": 108.06,
+    "text": "They'd be signing with a ballpoint pen."
+  },
+  {
+    "id": 46,
+    "start": 108.06,
+    "end": 110.1,
+    "text": "Not a Sharpie."
+  },
+  {
+    "id": 47,
+    "start": 110.1,
+    "end": 111.5,
+    "text": "That's not really true."
+  },
+  {
+    "id": 48,
+    "start": 111.5,
+    "end": 115.46,
+    "text": "In 1940, the felt pin was implanted in Japan."
+  },
+  {
+    "id": 49,
+    "start": 115.46,
+    "end": 121.06,
+    "text": "In 1962, felt pins, the flare was brought over here."
+  },
+  {
+    "id": 50,
+    "start": 121.06,
+    "end": 122.26,
+    "text": "I remember those."
+  },
+  {
+    "id": 51,
+    "start": 122.26,
+    "end": 126.46,
+    "text": "They were colored ink, and it didn't stick to anything like this."
+  },
+  {
+    "id": 52,
+    "start": 126.46,
+    "end": 130.06,
+    "text": "No, they were black flare pins, black felt pins in 19."
+  },
+  {
+    "id": 53,
+    "start": 130.06,
+    "end": 131.06,
+    "text": "OK."
+  },
+  {
+    "id": 54,
+    "start": 131.06,
+    "end": 132.46,
+    "text": "We're going to debate that."
+  },
+  {
+    "id": 55,
+    "start": 132.46,
+    "end": 133.46,
+    "text": "We're going to do it."
+  },
+  {
+    "id": 56,
+    "start": 133.46,
+    "end": 135.46,
+    "text": "We're going to debate this on the internet."
+  },
+  {
+    "id": 57,
+    "start": 135.46,
+    "end": 136.46,
+    "text": "On the internet."
+  },
+  {
+    "id": 58,
+    "start": 136.46,
+    "end": 137.46,
+    "text": "So what do you think about it?"
+  },
+  {
+    "id": 59,
+    "start": 137.46,
+    "end": 139.46,
+    "text": "Does that mean that the Beatles will carry them around?"
+  },
+  {
+    "id": 60,
+    "start": 139.46,
+    "end": 143.46,
+    "text": "No, but the person that got it signed maybe had it."
+  },
+  {
+    "id": 61,
+    "start": 143.46,
+    "end": 144.46,
+    "text": "That's what I'm saying."
+  },
+  {
+    "id": 62,
+    "start": 144.46,
+    "end": 149.54,
+    "text": "This guy, he was involved somehow with their tour."
+  },
+  {
+    "id": 63,
+    "start": 149.54,
+    "end": 154.02,
+    "text": "My opinion on this is it's too good to be true."
+  },
+  {
+    "id": 64,
+    "start": 154.02,
+    "end": 156.82,
+    "text": "When I take a look at the whole thing,"
+  },
+  {
+    "id": 65,
+    "start": 156.82,
+    "end": 158.66,
+    "text": "I've seen this before, especially"
+  },
+  {
+    "id": 66,
+    "start": 158.66,
+    "end": 160.58,
+    "text": "I've seen this inscription before."
+  },
+  {
+    "id": 67,
+    "start": 160.58,
+    "end": 166.3,
+    "text": "OK, so what are you saying?"
+  },
+  {
+    "id": 68,
+    "start": 166.3,
+    "end": 169.18,
+    "text": "It's not real."
+  },
+  {
+    "id": 69,
+    "start": 169.18,
+    "end": 169.86,
+    "text": "OK."
+  },
+  {
+    "id": 70,
+    "start": 169.86,
+    "end": 171.62,
+    "text": "And I know the guy who did it."
+  },
+  {
+    "id": 71,
+    "start": 171.62,
+    "end": 173.14,
+    "text": "And he's a pretty famous guy."
+  },
+  {
+    "id": 72,
+    "start": 173.14,
+    "end": 174.74,
+    "text": "He's been doing this for years and years."
+  },
+  {
+    "id": 73,
+    "start": 174.74,
+    "end": 176.3,
+    "text": "He's kind of out of the running now."
+  },
+  {
+    "id": 74,
+    "start": 176.3,
+    "end": 178.86,
+    "text": "but mostly targets albums, album pages."
+  },
+  {
+    "id": 75,
+    "start": 178.86,
+    "end": 180.02,
+    "text": "He likes to try and fool people."
+  },
+  {
+    "id": 76,
+    "start": 180.02,
+    "end": 181.54,
+    "text": "So it's the same forge you're doing lots of stuff?"
+  },
+  {
+    "id": 77,
+    "start": 181.54,
+    "end": 182.38,
+    "text": "Yeah."
+  },
+  {
+    "id": 78,
+    "start": 182.38,
+    "end": 184.66,
+    "text": "This is a real pronounced E on here."
+  },
+  {
+    "id": 79,
+    "start": 184.66,
+    "end": 185.5,
+    "text": "Right."
+  },
+  {
+    "id": 80,
+    "start": 185.5,
+    "end": 186.82,
+    "text": "But this too pronounced."
+  },
+  {
+    "id": 81,
+    "start": 186.82,
+    "end": 188.74,
+    "text": "And someone screwed up here."
+  },
+  {
+    "id": 82,
+    "start": 188.74,
+    "end": 189.58,
+    "text": "So."
+  },
+  {
+    "id": 83,
+    "start": 189.58,
+    "end": 190.4,
+    "text": "OK."
+  },
+  {
+    "id": 84,
+    "start": 190.4,
+    "end": 191.24,
+    "text": "So it's definitely not the signatures?"
+  },
+  {
+    "id": 85,
+    "start": 191.24,
+    "end": 192.42,
+    "text": "No."
+  },
+  {
+    "id": 86,
+    "start": 192.42,
+    "end": 194.98,
+    "text": "No, this here, the Ringo star is something"
+  },
+  {
+    "id": 87,
+    "start": 194.98,
+    "end": 198.78,
+    "text": "that when Ringo did his underneath his signature here,"
+  },
+  {
+    "id": 88,
+    "start": 198.78,
+    "end": 201.54,
+    "text": "this is a beautiful example of what he used to do."
+  },
+  {
+    "id": 89,
+    "start": 201.54,
+    "end": 203.98,
+    "text": "This is not."
+  },
+  {
+    "id": 90,
+    "start": 203.98,
+    "end": 205.38,
+    "text": "I'm breaking my heart."
+  },
+  {
+    "id": 91,
+    "start": 205.38,
+    "end": 207.74,
+    "text": "I'm sorry, it just works out that way."
+  },
+  {
+    "id": 92,
+    "start": 207.74,
+    "end": 208.66,
+    "text": "I'm sorry."
+  },
+  {
+    "id": 93,
+    "start": 208.66,
+    "end": 209.7,
+    "text": "I am too."
+  },
+  {
+    "id": 94,
+    "start": 209.7,
+    "end": 211.9,
+    "text": "I would have loved to have bought it, but um..."
+  },
+  {
+    "id": 95,
+    "start": 211.9,
+    "end": 214.74,
+    "text": "Well, no, I wouldn't want to sell it if it's not real."
+  },
+  {
+    "id": 96,
+    "start": 214.74,
+    "end": 215.58,
+    "text": "Thanks for coming in."
+  },
+  {
+    "id": 97,
+    "start": 215.58,
+    "end": 217.02,
+    "text": "I'll just keep it and hang it on my wall."
+  },
+  {
+    "id": 98,
+    "start": 217.02,
+    "end": 217.86,
+    "text": "Okay."
+  },
+  {
+    "id": 99,
+    "start": 217.86,
+    "end": 218.7,
+    "text": "Thank you."
+  },
+  {
+    "id": 100,
+    "start": 218.7,
+    "end": 222.02,
+    "text": "The fact that they're telling me that it's not real"
+  },
+  {
+    "id": 101,
+    "start": 222.02,
+    "end": 225.5,
+    "text": "doesn't necessarily make me really believe it's not real."
+  },
+  {
+    "id": 102,
+    "start": 225.5,
+    "end": 227.22,
+    "text": "I still have hope."
+  },
+  {
+    "id": 103,
+    "start": 227.22,
+    "end": 229.22,
+    "text": "If you lose hope, what have you got?"
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "text": "비틀즈 4명이 다 사인한",
+    "start": 0.0,
+    "end": 1.301,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.467
+  },
+  {
+    "text": "기타가 1억4천만원?",
+    "start": 1.301,
+    "end": 2.467,
+    "method": "whisperx",
+    "prop_start": 0.871,
+    "seg_start": 0.0,
+    "seg_end": 2.467
+  },
+  {
+    "text": "한 여자가 비틀즈 사인",
+    "start": 2.467,
+    "end": 3.546,
+    "method": "whisperx",
+    "prop_start": 2.467,
+    "seg_start": 2.467,
+    "seg_end": 4.8
+  },
+  {
+    "text": "기타를 가져왔는데",
+    "start": 3.546,
+    "end": 4.8,
+    "method": "whisperx",
+    "prop_start": 4.054,
+    "seg_start": 2.467,
+    "seg_end": 4.8
+  },
+  {
+    "text": "얼마를 원하냐고 묻자",
+    "start": 6.2,
+    "end": 7.5,
+    "method": "whisperx",
+    "prop_start": 6.2,
+    "seg_start": 6.2,
+    "seg_end": 7.5
+  },
+  {
+    "text": "근데 릭은 가짜",
+    "start": 10.6,
+    "end": 11.455,
+    "method": "whisperx",
+    "prop_start": 10.6,
+    "seg_start": 10.6,
+    "seg_end": 12.7
+  },
+  {
+    "text": "사인부터 의심하는데",
+    "start": 11.455,
+    "end": 12.7,
+    "method": "whisperx",
+    "prop_start": 11.744,
+    "seg_start": 10.6,
+    "seg_end": 12.7
+  },
+  {
+    "text": "결국 사인 전문가를 불렀는데",
+    "start": 16.667,
+    "end": 18.367,
+    "method": "whisperx",
+    "prop_start": 16.667,
+    "seg_start": 16.667,
+    "seg_end": 18.367
+  },
+  {
+    "text": "진짜라면",
+    "start": 18.367,
+    "end": 18.821,
+    "method": "whisperx",
+    "prop_start": 18.367,
+    "seg_start": 18.367,
+    "seg_end": 20.167
+  },
+  {
+    "text": "3억5천만원짜리래요",
+    "start": 18.821,
+    "end": 20.183,
+    "method": "whisperx",
+    "prop_start": 18.636,
+    "seg_start": 18.367,
+    "seg_end": 20.167
+  },
+  {
+    "text": "다른 감정사가",
+    "start": 29.5,
+    "end": 30.356,
+    "method": "whisperx",
+    "prop_start": 29.5,
+    "seg_start": 29.5,
+    "seg_end": 31.567
+  },
+  {
+    "text": "서명을 살펴보더니",
+    "start": 30.356,
+    "end": 31.567,
+    "method": "whisperx",
+    "prop_start": 30.131,
+    "seg_start": 29.5,
+    "seg_end": 31.567
+  },
+  {
+    "text": "심지어 위조범이",
+    "start": 32.833,
+    "end": 33.588,
+    "method": "whisperx",
+    "prop_start": 32.833,
+    "seg_start": 32.833,
+    "seg_end": 34.5
+  },
+  {
+    "text": "누군지도 안다고",
+    "start": 33.588,
+    "end": 34.5,
+    "method": "whisperx",
+    "prop_start": 33.896,
+    "seg_start": 32.833,
+    "seg_end": 34.5
+  },
+  {
+    "text": "결국 거래는 불발",
+    "start": 44.333,
+    "end": 45.533,
+    "method": "whisperx",
+    "prop_start": 44.333,
+    "seg_start": 44.333,
+    "seg_end": 45.533
+  },
+  {
+    "text": "손님은 팔지 않고",
+    "start": 45.533,
+    "end": 46.395,
+    "method": "whisperx",
+    "prop_start": 45.533,
+    "seg_start": 45.533,
+    "seg_end": 47.3
+  },
+  {
+    "text": "벽에 걸어 둔대요",
+    "start": 46.395,
+    "end": 47.3,
+    "method": "whisperx",
+    "prop_start": 46.168,
+    "seg_start": 45.533,
+    "seg_end": 47.3
+  },
+  {
+    "text": "진짜면 3억5천만원,",
+    "start": 47.3,
+    "end": 48.695,
+    "method": "whisperx",
+    "prop_start": 47.3,
+    "seg_start": 47.3,
+    "seg_end": 49.933
+  },
+  {
+    "text": "아니면 장식품",
+    "start": 48.695,
+    "end": 49.933,
+    "method": "whisperx",
+    "prop_start": 48.73,
+    "seg_start": 47.3,
+    "seg_end": 49.933
+  }
+]
