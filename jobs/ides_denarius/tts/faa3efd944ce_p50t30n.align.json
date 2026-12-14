@@ -1,0 +1,29 @@
+{
+ "text": "암살을 자랑하려고 만든 동전이래요",
+ "words": [
+  {
+   "word": "암살을",
+   "start": 0.04,
+   "end": 0.423,
+   "aligned": true
+  },
+  {
+   "word": "자랑하려고",
+   "start": 0.484,
+   "end": 0.987,
+   "aligned": true
+  },
+  {
+   "word": "만든",
+   "start": 1.028,
+   "end": 1.269,
+   "aligned": true
+  },
+  {
+   "word": "동전이래요",
+   "start": 1.35,
+   "end": 2.116,
+   "aligned": true
+  }
+ ]
+}

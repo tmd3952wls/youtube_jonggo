@@ -1,0 +1,23 @@
+{
+ "text": "희망가보다 3,500만원이나 낮은데",
+ "words": [
+  {
+   "word": "희망가보다",
+   "start": 0.04,
+   "end": 0.566,
+   "aligned": true
+  },
+  {
+   "word": "3,500만원이나",
+   "start": 0.869,
+   "end": 1.455,
+   "aligned": true
+  },
+  {
+   "word": "낮은데",
+   "start": 1.516,
+   "end": 1.84,
+   "aligned": true
+  }
+ ]
+}

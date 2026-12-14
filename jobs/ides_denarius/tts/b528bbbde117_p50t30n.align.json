@@ -1,0 +1,47 @@
+{
+ "text": "한 남자가 2천년 넘은 로마 동전을 가져왔는데",
+ "words": [
+  {
+   "word": "한",
+   "start": 0.02,
+   "end": 0.121,
+   "aligned": true
+  },
+  {
+   "word": "남자가",
+   "start": 0.181,
+   "end": 0.503,
+   "aligned": true
+  },
+  {
+   "word": "2천년",
+   "start": 0.543,
+   "end": 0.925,
+   "aligned": true
+  },
+  {
+   "word": "넘은",
+   "start": 1.006,
+   "end": 1.167,
+   "aligned": true
+  },
+  {
+   "word": "로마",
+   "start": 1.287,
+   "end": 1.489,
+   "aligned": true
+  },
+  {
+   "word": "동전을",
+   "start": 1.549,
+   "end": 1.891,
+   "aligned": true
+  },
+  {
+   "word": "가져왔는데",
+   "start": 1.971,
+   "end": 2.595,
+   "aligned": true
+  }
+ ]
+}

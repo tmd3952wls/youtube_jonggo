@@ -1,0 +1,21 @@
+{
+  "company": "A man (John) brings Brutus's 'Ides of March' (EID MAR) silver denarius from 42 B.C.; Rick calls coin expert David Vagi (NGC Ancients) to check it",
+  "product": "Pawn Stars clip '\"Ides of March\" Denarius Coin (Season 15)' (YouTube id koy3rI894mc, Pawn Stars official channel), about 4.0M views. Episode S15E02 'Et tu, Rick?' (aired 2017-10-16).",
+  "facts": [
+    {"fact": "Owner: it's from 42 B.C.; two daggers, says Ides of March; Brutus on the other side.", "source": "broadcast transcript 0.0-13.4s"},
+    {"fact": "Owner bought it from a dealer in California, probably in the mid-'80s.", "source": "broadcast transcript 43.6-49.5s"},
+    {"fact": "Rick: Brutus made this coin to basically celebrate that he killed Julius Caesar.", "source": "broadcast transcript 75.4-82.7s"},
+    {"fact": "Asking price: $150,000. Rick wants a friend's opinion on whether it's real: 'It's not that I don't trust you, I just don't trust anybody.'", "source": "broadcast transcript 124.8-143.0s"},
+    {"fact": "Expert: 'This is the real deal.' A collector would be very happy to pay about $125,000; at auction it could bring $140-150,000. Advises Rick to buy it at the right price.", "source": "broadcast transcript 198.6-229.0s"},
+    {"fact": "Negotiation: Rick $100,000 -> owner can come down to $140,000 -> Rick $110,000 (break even) -> owner: got to have more than that, can't go below $140,000. No deal.", "source": "broadcast transcript 238.6-276.1s"},
+    {"fact": "Owner interview: $110,000 was quite a bit lower than he wanted; he loves the coin and selling it would leave quite a hole in his collection.", "source": "broadcast transcript 279.1-291.1s"},
+    {"fact": "No reliable record of what happened to this specific coin after the broadcast was found; epilogue uses broadcast facts only (gap $140,000 - $110,000 = $30,000; collection hole).", "source": "web search 2026-12-15 (marketrealist, wikipedia Ides of March coin, tvmaze)"}
+  ],
+  "currency": "1 USD = 1,400 KRW: $150,000 = 2억1천만원, $125,000 = 1억7,500만원, $100,000 = 1억4천만원, $140,000 = 1억9,600만원, $110,000 = 1억5,400만원, $25,000 = 3,500만원, $30,000 = 4,200만원",
+  "sources": [
+    "https://www.youtube.com/watch?v=koy3rI894mc",
+    "https://www.tvmaze.com/episodes/1330258/pawn-stars-15x02-et-tu-rick",
+    "https://marketrealist.com/what-was-the-value-of-an-ides-of-march-coin-on-pawn-stars",
+    "https://en.wikipedia.org/wiki/Ides_of_March_coin"
+  ]
+}

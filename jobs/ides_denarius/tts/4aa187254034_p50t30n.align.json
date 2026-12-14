@@ -1,0 +1,35 @@
+{
+ "text": "바로 카이사르를 죽인 그 브루투스",
+ "words": [
+  {
+   "word": "바로",
+   "start": 0.02,
+   "end": 0.181,
+   "aligned": true
+  },
+  {
+   "word": "카이사르를",
+   "start": 0.262,
+   "end": 0.746,
+   "aligned": true
+  },
+  {
+   "word": "죽인",
+   "start": 0.847,
+   "end": 1.028,
+   "aligned": true
+  },
+  {
+   "word": "그",
+   "start": 1.109,
+   "end": 1.189,
+   "aligned": true
+  },
+  {
+   "word": "브루투스",
+   "start": 1.27,
+   "end": 1.713,
+   "aligned": true
+  }
+ ]
+}

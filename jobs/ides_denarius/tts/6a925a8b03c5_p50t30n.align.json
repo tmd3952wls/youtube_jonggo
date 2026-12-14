@@ -1,0 +1,35 @@
+{
+ "text": "팔면 컬렉션에 큰 구멍이 난대요",
+ "words": [
+  {
+   "word": "팔면",
+   "start": 0.04,
+   "end": 0.324,
+   "aligned": true
+  },
+  {
+   "word": "컬렉션에",
+   "start": 0.344,
+   "end": 0.87,
+   "aligned": true
+  },
+  {
+   "word": "큰",
+   "start": 0.951,
+   "end": 1.052,
+   "aligned": true
+  },
+  {
+   "word": "구멍이",
+   "start": 1.133,
+   "end": 1.417,
+   "aligned": true
+  },
+  {
+   "word": "난대요",
+   "start": 1.478,
+   "end": 1.882,
+   "aligned": true
+  }
+ ]
+}

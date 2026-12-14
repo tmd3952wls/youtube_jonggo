@@ -1,0 +1,35 @@
+{
+ "text": "카이사르 암살 기념 동전이 2억1천만원?",
+ "words": [
+  {
+   "word": "카이사르",
+   "start": 0.06,
+   "end": 0.442,
+   "aligned": true
+  },
+  {
+   "word": "암살",
+   "start": 0.503,
+   "end": 0.784,
+   "aligned": true
+  },
+  {
+   "word": "기념",
+   "start": 0.845,
+   "end": 1.046,
+   "aligned": true
+  },
+  {
+   "word": "동전이",
+   "start": 1.146,
+   "end": 1.468,
+   "aligned": true
+  },
+  {
+   "word": "2억1천만원?",
+   "start": 1.488,
+   "end": 2.293,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+  "title_lines": [
+    {
+      "text": "카이사르 암살 기념",
+      "color": "yellow"
+    },
+    {
+      "text": "2천년 동전의 충격 가격",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "카이사르 암살 기념 동전에 2억1천만원? 감정 결과는",
+    "description": "브루투스가 카이사르를 죽이고 만든 2천년 전 로마 동전으로 2억1천만원을 부른 손님! 전문가는 진품이라는데… 흥정 결과는? #전당포사나이들 #릭해리슨 #로마동전 #카이사르 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "로마동전",
+      "카이사르",
+      "브루투스",
+      "고대동전",
+      "감정가",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "카이사르 암살 기념 동전이 [big:yellow:2억1천만원]?",
+      "broll_t": 146.6,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "한 남자가 [cyan:2천년] 넘은 로마 동전을 가져왔는데",
+      "broll_t": 1.1,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/18263.mp4",
+          "t": 3.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 4,
+      "to_id": 4,
+      "subs": [
+        "@릭 뒷면에 [cyan:브루투스] 있어요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "바로 [red:카이사르]를 죽인 그 브루투스",
+      "broll_t": 87.4,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전"
+    },
+    {
+      "type": "narration",
+      "text": "암살을 [orange:자랑]하려고 만든 동전이래요",
+      "broll_t": 76.6,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/33358.mp4",
+          "t": 5.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "새겨진 [orange:3월 15일]이 바로 암살한 날",
+      "broll_t": 31.3,
+      "broll_id": 0,
+      "sfx": "swell/265_딩 다음 페이지 넘기기"
+    },
+    {
+      "type": "clip",
+      "from_id": 14,
+      "to_id": 15,
+      "subs": [
+        "@릭 이 날짜가 유명해진 건",
+        "@릭 [orange:셰익스피어] 연극 덕분이죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "어디서 났냐고 묻자",
+      "broll_t": 37.95,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 20,
+      "to_id": 20,
+      "subs": [
+        "@손님 [cyan:캘리포니아] 딜러한테 샀죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 22,
+      "to_id": 22,
+      "subs": [
+        "@손님 정말 [orange:대단한] 역사죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 54,
+      "to_id": 54,
+      "subs": [
+        "@릭 얼마 원하세요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 55,
+      "to_id": 55,
+      "subs": [
+        "{big} @손님 [yellow:2억1천만원]!"
+      ],
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "근데 릭은 [red:가짜]부터 의심하는데",
+      "broll_t": 128.6,
+      "broll_id": 0,
+      "sfx": "question/144_띠용(빠른)"
+    },
+    {
+      "type": "clip",
+      "from_id": 60,
+      "to_id": 62,
+      "subs": [
+        "@릭 진짜인지 봐야겠어요",
+        "@릭 못 믿어서가 아니라",
+        "@릭 [red:아무도] 안 믿거든요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [cyan:고대 동전 전문가]를 불렀는데",
+      "broll_t": 196.4,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/47735.mp4",
+          "t": 4.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 87,
+      "to_id": 87,
+      "subs": [
+        "{big} @전문가 [red:진품]이에요!"
+      ],
+      "sfx": "ding/379_Correct",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 77,
+      "to_id": 77,
+      "skip_words": 2,
+      "subs": [
+        "@릭 그래서 [cyan:얼마]짜리예요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 89,
+      "to_id": 90,
+      "skip_words": 5,
+      "subs": [
+        "@전문가 수집가라면 기꺼이",
+        "@전문가 [yellow:1억7,500만원]은 내죠"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "희망가보다 [red:3,500만원]이나 낮은데",
+      "broll_t": 121.0,
+      "broll_id": 0,
+      "sfx": "question/103_띠요용(바운스)"
+    },
+    {
+      "type": "clip",
+      "from_id": 92,
+      "to_id": 92,
+      "subs": [
+        "@전문가 경매선 [green:2억1천만원]도 받죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 96,
+      "to_id": 97,
+      "skip_words": 4,
+      "subs": [
+        "@전문가 릭이 사도 좋아요",
+        "@전문가 [green:값만] 잘 맞으면요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "이에 릭이 흥정을 시작하는데",
+      "broll_t": 180.8,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "clip",
+      "from_id": 102,
+      "to_id": 102,
+      "skip_words": 14,
+      "subs": [
+        "{big} @릭 [yellow:1억4천만원]!"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 103,
+      "subs": [
+        "@손님 [yellow:1억9,600만원]까진 내릴게요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 105,
+      "to_id": 105,
+      "drop_end_words": 8,
+      "subs": [
+        "@릭 [yellow:1억5,400만원] 쏠게요"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 106,
+      "to_id": 106,
+      "drop_end_words": 1,
+      "subs": [
+        "@손님 그걸론 [red:어림도 없죠]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 거래는 [big:red:불발]",
+      "broll_t": 42.0,
+      "broll_id": 0,
+      "sfx": "fail/572_Wrong"
+    },
+    {
+      "type": "narration",
+      "text": "[red:4,200만원] 차이로 끝내 안 판 손님",
+      "broll_t": 219.85,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "팔면 컬렉션에 [cyan:큰 구멍]이 난대요",
+      "broll_t": 7.4,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 124.5,
+      "to": 125.95,
+      "cx": 0.62,
+      "cy": 0.45,
+      "h": 0.85
+    },
+    {
+      "from": 180.7,
+      "to": 183.3,
+      "cx": 0.55,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 1.0,
+      "to": 5.2,
+      "cx": 0.6,
+      "cy": 0.55,
+      "h": 1.0
+    },
+    {
+      "from": 31.2,
+      "to": 35.3,
+      "cx": 0.38,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 128.5,
+      "to": 133.0,
+      "cx": 0.74,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 135.3,
+      "to": 140.1,
+      "cx": 0.7,
+      "cy": 0.4,
+      "h": 0.85
+    },
+    {
+      "from": 140.1,
+      "to": 145.0,
+      "cx": 0.72,
+      "cy": 0.4,
+      "h": 0.85
+    },
+    {
+      "from": 204.3,
+      "to": 205.7,
+      "cx": 0.3,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 6.3,
+      "to": 9.7,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 119.9,
+      "to": 124.5,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    }
+  ]
+}

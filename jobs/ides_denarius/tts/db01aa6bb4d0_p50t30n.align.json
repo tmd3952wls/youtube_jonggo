@@ -1,0 +1,41 @@
+{
+ "text": "4,200만원 차이로 끝내 안 판 손님",
+ "words": [
+  {
+   "word": "4,200만원",
+   "start": 0.362,
+   "end": 0.866,
+   "aligned": true
+  },
+  {
+   "word": "차이로",
+   "start": 0.966,
+   "end": 1.188,
+   "aligned": true
+  },
+  {
+   "word": "끝내",
+   "start": 1.248,
+   "end": 1.49,
+   "aligned": true
+  },
+  {
+   "word": "안",
+   "start": 1.51,
+   "end": 1.53,
+   "aligned": true
+  },
+  {
+   "word": "판",
+   "start": 1.59,
+   "end": 1.671,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 1.731,
+   "end": 1.913,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "text": "어디서 났냐고 묻자",
+ "words": [
+  {
+   "word": "어디서",
+   "start": 0.02,
+   "end": 0.327,
+   "aligned": true
+  },
+  {
+   "word": "났냐고",
+   "start": 0.388,
+   "end": 0.715,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 0.797,
+   "end": 0.981,
+   "aligned": true
+  }
+ ]
+}

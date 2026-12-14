@@ -1,0 +1,41 @@
+{
+ "text": "새겨진 3월 15일이 바로 암살한 날",
+ "words": [
+  {
+   "word": "새겨진",
+   "start": 0.061,
+   "end": 0.424,
+   "aligned": true
+  },
+  {
+   "word": "3월",
+   "start": 0.445,
+   "end": 0.909,
+   "aligned": true
+  },
+  {
+   "word": "15일이",
+   "start": 0.93,
+   "end": 1.212,
+   "aligned": true
+  },
+  {
+   "word": "바로",
+   "start": 1.293,
+   "end": 1.475,
+   "aligned": true
+  },
+  {
+   "word": "암살한",
+   "start": 1.536,
+   "end": 1.899,
+   "aligned": true
+  },
+  {
+   "word": "날",
+   "start": 1.98,
+   "end": 2.0,
+   "aligned": true
+  }
+ ]
+}

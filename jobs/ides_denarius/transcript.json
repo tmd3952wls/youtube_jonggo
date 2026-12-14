@@ -1,0 +1,722 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 2.5,
+    "text": "I have an ancient Roman coin I'd like to sell."
+  },
+  {
+    "id": 1,
+    "start": 2.54,
+    "end": 4.84,
+    "text": "It's from 42 B.C."
+  },
+  {
+    "id": 2,
+    "start": 4.88,
+    "end": 6.64,
+    "text": "Is that what I think it is?"
+  },
+  {
+    "id": 3,
+    "start": 6.68,
+    "end": 9.78,
+    "text": "It's two daggers, and it says Eyes of March."
+  },
+  {
+    "id": 4,
+    "start": 9.82,
+    "end": 11.28,
+    "text": "Is Brutus on the other side?"
+  },
+  {
+    "id": 5,
+    "start": 11.32,
+    "end": 13.42,
+    "text": "Yes."
+  },
+  {
+    "id": 6,
+    "start": 13.46,
+    "end": 16.86,
+    "text": "Damn."
+  },
+  {
+    "id": 7,
+    "start": 16.9,
+    "end": 19.16,
+    "text": "I'm at the pawn shop because I would like to see"
+  },
+  {
+    "id": 8,
+    "start": 19.2,
+    "end": 21.3,
+    "text": "if I can sell my Eyes of March coin."
+  },
+  {
+    "id": 9,
+    "start": 21.34,
+    "end": 24.94,
+    "text": "I think the coin is the holy grail of Roman coins."
+  },
+  {
+    "id": 10,
+    "start": 24.96,
+    "end": 28.2,
+    "text": "If I can sell it, I've got my eye on some rare coins"
+  },
+  {
+    "id": 11,
+    "start": 28.24,
+    "end": 31.54,
+    "text": "that are coming up for auction in about a month."
+  },
+  {
+    "id": 12,
+    "start": 31.54,
+    "end": 33.58,
+    "text": "That's pretty cool."
+  },
+  {
+    "id": 13,
+    "start": 33.58,
+    "end": 34.98,
+    "text": "That says, Ides of March."
+  },
+  {
+    "id": 14,
+    "start": 34.98,
+    "end": 36.22,
+    "text": "And that whole line became famous"
+  },
+  {
+    "id": 15,
+    "start": 36.22,
+    "end": 37.88,
+    "text": "because of the Shakespearean play"
+  },
+  {
+    "id": 16,
+    "start": 37.88,
+    "end": 40.22,
+    "text": "where Julius Caesar goes and sees a soothsayer,"
+  },
+  {
+    "id": 17,
+    "start": 40.22,
+    "end": 42.52,
+    "text": "and he goes, beware the Ides of March."
+  },
+  {
+    "id": 18,
+    "start": 42.52,
+    "end": 43.56,
+    "text": "Right."
+  },
+  {
+    "id": 19,
+    "start": 43.56,
+    "end": 44.82,
+    "text": "So where did you get this?"
+  },
+  {
+    "id": 20,
+    "start": 44.82,
+    "end": 47.06,
+    "text": "I bought this from a dealer in California,"
+  },
+  {
+    "id": 21,
+    "start": 47.06,
+    "end": 49.46,
+    "text": "probably in the mid-'80s."
+  },
+  {
+    "id": 22,
+    "start": 49.46,
+    "end": 51.6,
+    "text": "It's just such amazing history."
+  },
+  {
+    "id": 23,
+    "start": 51.6,
+    "end": 54.54,
+    "text": "Brutus, and then some other guys in the Roman Senate,"
+  },
+  {
+    "id": 24,
+    "start": 54.54,
+    "end": 56.44,
+    "text": "got together and say, hey,"
+  },
+  {
+    "id": 25,
+    "start": 56.44,
+    "end": 58.64,
+    "text": "when Julius Caesar shows up today,"
+  },
+  {
+    "id": 26,
+    "start": 58.64,
+    "end": 60.5,
+    "text": "we're all gonna walk up and say, hey, dude, what's up?"
+  },
+  {
+    "id": 27,
+    "start": 60.5,
+    "end": 62.78,
+    "text": "and then we're all going to stab him."
+  },
+  {
+    "id": 28,
+    "start": 62.78,
+    "end": 64.68,
+    "text": "And was it like 12 guys or 13 guys"
+  },
+  {
+    "id": 29,
+    "start": 64.68,
+    "end": 66.34,
+    "text": "that stabbed Julius Caesar?"
+  },
+  {
+    "id": 30,
+    "start": 66.34,
+    "end": 67.62,
+    "text": "At least."
+  },
+  {
+    "id": 31,
+    "start": 67.62,
+    "end": 69.38,
+    "text": "And he died right there on the Senate floor."
+  },
+  {
+    "id": 32,
+    "start": 69.38,
+    "end": 71.38,
+    "text": "I mean, it would be the equivalent today"
+  },
+  {
+    "id": 33,
+    "start": 71.38,
+    "end": 75.38,
+    "text": "of killing a president in the Capitol building."
+  },
+  {
+    "id": 34,
+    "start": 75.38,
+    "end": 79.26,
+    "text": "Brutus made this coin to just basically celebrate the fact"
+  },
+  {
+    "id": 35,
+    "start": 79.26,
+    "end": 82.66,
+    "text": "that, you know, I'm the great guy that killed Julius Caesar."
+  },
+  {
+    "id": 36,
+    "start": 82.66,
+    "end": 84.26,
+    "text": "But what I think is interesting, too,"
+  },
+  {
+    "id": 37,
+    "start": 84.26,
+    "end": 85.9,
+    "text": "if you look at the other side,"
+  },
+  {
+    "id": 38,
+    "start": 85.9,
+    "end": 87.94,
+    "text": "he put his portrait on it."
+  },
+  {
+    "id": 39,
+    "start": 87.94,
+    "end": 89.14,
+    "text": "And this was one of the things"
+  },
+  {
+    "id": 40,
+    "start": 89.14,
+    "end": 92.22,
+    "text": "of the things that Julius Caesar got criticized for"
+  },
+  {
+    "id": 41,
+    "start": 92.22,
+    "end": 95.66,
+    "text": "was putting his portrait on a coin while he was living."
+  },
+  {
+    "id": 42,
+    "start": 95.66,
+    "end": 97.94,
+    "text": "It's to this day in politics, you know,"
+  },
+  {
+    "id": 43,
+    "start": 97.94,
+    "end": 100.54,
+    "text": "you'll have a guy running for office,"
+  },
+  {
+    "id": 44,
+    "start": 100.54,
+    "end": 102.98,
+    "text": "criticizing everything the other guy's doing"
+  },
+  {
+    "id": 45,
+    "start": 102.98,
+    "end": 105.38,
+    "text": "and the second he gets in office, he starts doing that."
+  },
+  {
+    "id": 46,
+    "start": 107.38,
+    "end": 109.46,
+    "text": "Brutus didn't stay around much longer after this"
+  },
+  {
+    "id": 47,
+    "start": 109.46,
+    "end": 111.02,
+    "text": "to tell us exactly what happened."
+  },
+  {
+    "id": 48,
+    "start": 111.02,
+    "end": 113.3,
+    "text": "He thought the Roman people were all gonna rally around him"
+  },
+  {
+    "id": 49,
+    "start": 113.3,
+    "end": 114.86,
+    "text": "and everything was gonna be great"
+  },
+  {
+    "id": 50,
+    "start": 114.86,
+    "end": 117.3,
+    "text": "and it didn't work out too well."
+  },
+  {
+    "id": 51,
+    "start": 117.3,
+    "end": 120.1,
+    "text": "It really, really is an amazing coin."
+  },
+  {
+    "id": 52,
+    "start": 120.1,
+    "end": 122.58,
+    "text": "I know there's not a lot of these in the world."
+  },
+  {
+    "id": 53,
+    "start": 122.58,
+    "end": 124.78,
+    "text": "And this one is, is an incredible shape."
+  },
+  {
+    "id": 54,
+    "start": 124.78,
+    "end": 126.58,
+    "text": "How much do you want for it?"
+  },
+  {
+    "id": 55,
+    "start": 126.58,
+    "end": 128.9,
+    "text": "I'd like to get $150,000."
+  },
+  {
+    "id": 56,
+    "start": 128.9,
+    "end": 129.74,
+    "text": "Okay."
+  },
+  {
+    "id": 57,
+    "start": 132.38,
+    "end": 134.78,
+    "text": "I know there were the ridiculous amount of money,"
+  },
+  {
+    "id": 58,
+    "start": 134.78,
+    "end": 137.22,
+    "text": "but let me call a friend of mine and take a look at it."
+  },
+  {
+    "id": 59,
+    "start": 137.22,
+    "end": 139.02,
+    "text": "It's a lot of money and I want his opinion"
+  },
+  {
+    "id": 60,
+    "start": 139.02,
+    "end": 140.14,
+    "text": "on whether it's real or not."
+  },
+  {
+    "id": 61,
+    "start": 140.14,
+    "end": 141.14,
+    "text": "It's not that I don't trust you."
+  },
+  {
+    "id": 62,
+    "start": 141.14,
+    "end": 142.98,
+    "text": "It's just I don't trust anybody."
+  },
+  {
+    "id": 63,
+    "start": 142.98,
+    "end": 146.02,
+    "text": "And we'll see if we can make a deal."
+  },
+  {
+    "id": 64,
+    "start": 146.02,
+    "end": 147.78,
+    "text": "Sounds great."
+  },
+  {
+    "id": 65,
+    "start": 147.78,
+    "end": 150.22,
+    "text": "When you told me you had a coin with two daggers"
+  },
+  {
+    "id": 66,
+    "start": 150.22,
+    "end": 152.62,
+    "text": "and a cap on it, I ran down here."
+  },
+  {
+    "id": 67,
+    "start": 152.62,
+    "end": 155.46,
+    "text": "It's like literally Game of Thrones"
+  },
+  {
+    "id": 68,
+    "start": 155.46,
+    "end": 156.5,
+    "text": "when this was going on."
+  },
+  {
+    "id": 69,
+    "start": 156.5,
+    "end": 159.42,
+    "text": "I mean, everybody was vying for power."
+  },
+  {
+    "id": 70,
+    "start": 159.42,
+    "end": 160.34,
+    "text": "Yes."
+  },
+  {
+    "id": 71,
+    "start": 160.34,
+    "end": 162.46,
+    "text": "With the collapse of the republic"
+  },
+  {
+    "id": 72,
+    "start": 162.46,
+    "end": 165.06,
+    "text": "and the paving of the way for the empire,"
+  },
+  {
+    "id": 73,
+    "start": 165.06,
+    "end": 166.9,
+    "text": "which literally changed history,"
+  },
+  {
+    "id": 74,
+    "start": 166.9,
+    "end": 168.34,
+    "text": "it all boils down to this coin."
+  },
+  {
+    "id": 75,
+    "start": 168.34,
+    "end": 170.86,
+    "text": "This is Brutus celebrating the fact"
+  },
+  {
+    "id": 76,
+    "start": 170.86,
+    "end": 175.98,
+    "text": "that he murdered Julius Caesar on the Ides of March."
+  },
+  {
+    "id": 77,
+    "start": 175.98,
+    "end": 177.98,
+    "text": "Okay, so the big question, what do you think it's worth?"
+  },
+  {
+    "id": 78,
+    "start": 177.98,
+    "end": 182.98,
+    "text": "This one has the advantage of having a very large planchette"
+  },
+  {
+    "id": 79,
+    "start": 182.98,
+    "end": 184.98,
+    "text": "where you can see the whole design."
+  },
+  {
+    "id": 80,
+    "start": 184.98,
+    "end": 188.98,
+    "text": "And the abbreviation of Brutus above his head is totally clear."
+  },
+  {
+    "id": 81,
+    "start": 188.98,
+    "end": 189.98,
+    "text": "Can I take a closer look at it?"
+  },
+  {
+    "id": 82,
+    "start": 189.98,
+    "end": 190.98,
+    "text": "Absolutely."
+  },
+  {
+    "id": 83,
+    "start": 190.98,
+    "end": 191.98,
+    "text": "Absolutely."
+  },
+  {
+    "id": 84,
+    "start": 191.98,
+    "end": 196.57,
+    "text": "Thank you."
+  },
+  {
+    "id": 85,
+    "start": 196.57,
+    "end": 198.57,
+    "text": "Such a famous coin."
+  },
+  {
+    "id": 86,
+    "start": 198.57,
+    "end": 202.57,
+    "text": "And it looks like there are no issues."
+  },
+  {
+    "id": 87,
+    "start": 202.57,
+    "end": 205.57,
+    "text": "This is the real deal."
+  },
+  {
+    "id": 88,
+    "start": 205.57,
+    "end": 206.57,
+    "text": "Okay."
+  },
+  {
+    "id": 89,
+    "start": 206.57,
+    "end": 210.57,
+    "text": "Personally, I think a collector would be very happy to pay"
+  },
+  {
+    "id": 90,
+    "start": 210.57,
+    "end": 214.57,
+    "text": "about $125,000 for the coin."
+  },
+  {
+    "id": 91,
+    "start": 214.57,
+    "end": 216.57,
+    "text": "But if a bunch of people showed up the auction,"
+  },
+  {
+    "id": 92,
+    "start": 216.57,
+    "end": 220.57,
+    "text": "it could bring $140, $150,000."
+  },
+  {
+    "id": 93,
+    "start": 220.57,
+    "end": 222.57,
+    "text": "Okay. Thanks, Ben."
+  },
+  {
+    "id": 94,
+    "start": 222.57,
+    "end": 224.57,
+    "text": "Best of luck. Congratulations."
+  },
+  {
+    "id": 95,
+    "start": 224.57,
+    "end": 225.57,
+    "text": "Thank you. Thank you."
+  },
+  {
+    "id": 96,
+    "start": 225.57,
+    "end": 227.57,
+    "text": "Personally, I would advise Rick to buy this coin"
+  },
+  {
+    "id": 97,
+    "start": 227.57,
+    "end": 229.57,
+    "text": "if he can get it for the right price."
+  },
+  {
+    "id": 98,
+    "start": 229.57,
+    "end": 231.57,
+    "text": "It's a really good example"
+  },
+  {
+    "id": 99,
+    "start": 231.57,
+    "end": 233.57,
+    "text": "with all the details visible,"
+  },
+  {
+    "id": 100,
+    "start": 233.57,
+    "end": 235.57,
+    "text": "so I think it's the kind of coin"
+  },
+  {
+    "id": 101,
+    "start": 235.57,
+    "end": 238.57,
+    "text": "that most collectors will be very happy to have."
+  },
+  {
+    "id": 102,
+    "start": 238.57,
+    "end": 247.82,
+    "text": "I agree with Dave it's an incredible coin it's like uber uber cool, and I would give you 100,000 for it"
+  },
+  {
+    "id": 103,
+    "start": 247.82,
+    "end": 253.14,
+    "text": "I could come down maybe to 140"
+  },
+  {
+    "id": 104,
+    "start": 254.34,
+    "end": 259.54,
+    "text": "This way I look at it. I have to set it off. I've been encapsulated and this whole process takes like a year"
+  },
+  {
+    "id": 105,
+    "start": 259.86,
+    "end": 263.78,
+    "text": "If I give you 110,000 I know I will at least break even"
+  },
+  {
+    "id": 106,
+    "start": 264.9,
+    "end": 266.9,
+    "text": "I've got to have more than that I"
+  },
+  {
+    "id": 107,
+    "start": 266.9,
+    "end": 268.9,
+    "text": "I don't think I can go below 140."
+  },
+  {
+    "id": 108,
+    "start": 268.9,
+    "end": 271.9,
+    "text": "If you change your mind or have really bad luck"
+  },
+  {
+    "id": 109,
+    "start": 271.9,
+    "end": 276.1,
+    "text": "while you're in town, come back and see me."
+  },
+  {
+    "id": 110,
+    "start": 276.1,
+    "end": 278.1,
+    "text": "I appreciate it. Thank you."
+  },
+  {
+    "id": 111,
+    "start": 278.1,
+    "end": 279.1,
+    "text": "Cool."
+  },
+  {
+    "id": 112,
+    "start": 279.1,
+    "end": 282.1,
+    "text": "The offer of 110,000 is quite a bit lower"
+  },
+  {
+    "id": 113,
+    "start": 282.1,
+    "end": 284.1,
+    "text": "than what I wanted to accept,"
+  },
+  {
+    "id": 114,
+    "start": 284.1,
+    "end": 286.1,
+    "text": "because I absolutely love the coin,"
+  },
+  {
+    "id": 115,
+    "start": 286.1,
+    "end": 289.1,
+    "text": "and it would be quite a hole in my collection"
+  },
+  {
+    "id": 116,
+    "start": 289.1,
+    "end": 291.1,
+    "text": "that would need to be replaced."
+  },
+  {
+    "id": 117,
+    "start": 299.1,
+    "end": 301.1,
+    "text": "It's got a name engraved on it."
+  },
+  {
+    "id": 118,
+    "start": 301.1,
+    "end": 303.1,
+    "text": "How did you end up with this?"
+  },
+  {
+    "id": 119,
+    "start": 303.1,
+    "end": 305.1,
+    "text": "It sounds so fun."
+  }
+]
