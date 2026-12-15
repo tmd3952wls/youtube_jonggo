@@ -1,0 +1,35 @@
+{
+ "text": "반지에 피가 묻었단 소문까지 있대요",
+ "words": [
+  {
+   "word": "반지에",
+   "start": 0.02,
+   "end": 0.322,
+   "aligned": true
+  },
+  {
+   "word": "피가",
+   "start": 0.422,
+   "end": 0.583,
+   "aligned": true
+  },
+  {
+   "word": "묻었단",
+   "start": 0.663,
+   "end": 1.045,
+   "aligned": true
+  },
+  {
+   "word": "소문까지",
+   "start": 1.105,
+   "end": 1.628,
+   "aligned": true
+  },
+  {
+   "word": "있대요",
+   "start": 1.668,
+   "end": 2.11,
+   "aligned": true
+  }
+ ]
+}

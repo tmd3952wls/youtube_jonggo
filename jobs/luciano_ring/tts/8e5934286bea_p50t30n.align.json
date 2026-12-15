@@ -1,0 +1,35 @@
+{
+ "text": "어머니가 마피아 일을 봐주다 받았대요",
+ "words": [
+  {
+   "word": "어머니가",
+   "start": 0.04,
+   "end": 0.363,
+   "aligned": true
+  },
+  {
+   "word": "마피아",
+   "start": 0.444,
+   "end": 0.767,
+   "aligned": true
+  },
+  {
+   "word": "일을",
+   "start": 0.807,
+   "end": 0.949,
+   "aligned": true
+  },
+  {
+   "word": "봐주다",
+   "start": 1.029,
+   "end": 1.312,
+   "aligned": true
+  },
+  {
+   "word": "받았대요",
+   "start": 1.372,
+   "end": 1.857,
+   "aligned": true
+  }
+ ]
+}

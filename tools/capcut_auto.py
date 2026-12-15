@@ -290,7 +290,9 @@ def _attempt(job: str, voice: str) -> bool:
         _click(_find_windows(), 1620, 101, wait=1.0)
         _click(_find_windows(), 1620, 101, wait=1.0)
         _real_click(main_win, 1620, 101, wait=1.0)
-        _real_type(main_win, "활기찬 바리톤", wait=5.0)
+        # (2026-12-16) 캡컷 검색 순위가 바뀌어 '활기찬 바리톤'으로 찾으면 첫 칸이 '진지한 아나운서'가 된다
+        # → '바리톤'으로만 찾아야 첫 칸이 활기찬 바리톤이다 (harvest 가 목소리 이름을 다시 확인함).
+        _real_type(main_win, "바리톤", wait=5.0)
         # 카드 선택이 적용되기까지 오래 걸린다. 짧게 기다리면 기본 목소리로 만들어진다.
         _click(_find_windows(), 1383, 206, wait=10.0)
         _click(_find_windows(), 1862, 670, wait=3.0)

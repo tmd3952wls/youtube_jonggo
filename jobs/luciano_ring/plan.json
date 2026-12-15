@@ -1,0 +1,320 @@
+{
+  "title_lines": [
+    {
+      "text": "마피아 두목이 꼈다는",
+      "color": "yellow"
+    },
+    {
+      "text": "악마 반지의 충격 감정",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "마피아 두목 반지라며 1억4천만원? 감정 결과는",
+    "description": "전설의 마피아 두목 럭키 루치아노가 꼈다는 악마 반지로 1억4천만원 넘게 부른 손님! 마피아 박물관 관장의 판정은? #전당포사나이들 #릭해리슨 #마피아 #럭키루치아노 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "마피아",
+      "럭키루치아노",
+      "마피아반지",
+      "악마반지",
+      "감정가",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "마피아 두목 반지라며 [big:yellow:1억4천만원]?",
+      "broll_t": 88.3,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "한 남자가 [cyan:럭키 루치아노] 반지를 가져왔는데",
+      "broll_t": 1.45,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/51649.mp4",
+          "t": 3.5,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 35,
+      "to_id": 35,
+      "subs": [
+        "@코리 범죄계의 [orange:CEO]였죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "어머니가 [cyan:마피아] 일을 봐주다 받았대요",
+      "broll_t": 47.4,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음"
+    },
+    {
+      "type": "narration",
+      "text": "[orange:40년]이나 숨겨 둔 이유는",
+      "broll_t": 12.4,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 10,
+      "to_id": 10,
+      "skip_words": 3,
+      "subs": [
+        "@손님 [red:피바람]이 불었을 테니까요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[red:악마] 얼굴에 루비 눈까지 박혔는데",
+      "broll_t": 95.3,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전",
+      "ext": [
+        {
+          "file": "ext/51651.mp4",
+          "t": 4.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "반지에 [red:피]가 묻었단 소문까지 있대요",
+      "broll_t": 64.45,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 46,
+      "to_id": 46,
+      "subs": [
+        "@손님 다들 [red:가져오지 말래요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "증거가 있냐고 묻자",
+      "broll_t": 54.6,
+      "broll_id": 0,
+      "sfx": "question/144_띠용(빠른)"
+    },
+    {
+      "type": "clip",
+      "from_id": 51,
+      "to_id": 51,
+      "subs": [
+        "@손님 [cyan:FBI] 친구한테도 물어봤죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 63,
+      "to_id": 63,
+      "subs": [
+        "@릭 진짜면 [green:임자] 만나 대박이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "얼마를 원하냐고 묻자",
+      "broll_t": 41.8,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "clip",
+      "from_id": 65,
+      "to_id": 65,
+      "subs": [
+        "{big} @손님 [yellow:1억4천만원] 이상!"
+      ],
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 66,
+      "to_id": 67,
+      "subs": [
+        "@릭 고철값이면 몰라도",
+        "@릭 [red:진짜 주인]부터 확인해야죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [cyan:마피아 박물관] 관장을 불렀는데",
+      "broll_t": 178.2,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/5223.mp4",
+          "t": 3.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 87,
+      "to_id": 87,
+      "subs": [
+        "@전문가 조직범죄를 [orange:현대화]한 인물이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "근데 진짜라 해도 값은",
+      "broll_t": 228.8,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 107,
+      "to_id": 107,
+      "subs": [
+        "{big} @전문가 [yellow:수천만원]짜리죠"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 119,
+      "to_id": 119,
+      "subs": [
+        "@코리 루치아노 사진 [cyan:수천 장] 보셨죠?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "이 반지 낀 사진은 있냐 묻자",
+      "broll_t": 279.9,
+      "broll_id": 0,
+      "sfx": "question/103_띠요용(바운스)"
+    },
+    {
+      "type": "clip",
+      "from_id": 125,
+      "to_id": 126,
+      "subs": [
+        "@전문가 안타깝지만 단정 못 해요",
+        "{big} @전문가 [red:주인 확인 불가]"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 128,
+      "to_id": 128,
+      "subs": [
+        "@전문가 [cyan:이야기]는 정말 멋지네요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 139,
+      "to_id": 139,
+      "skip_words": 3,
+      "subs": [
+        "@릭 지금은 [red:해드릴 게 없네요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 144,
+      "to_id": 144,
+      "skip_words": 7,
+      "subs": [
+        "@손님 언젠가 [green:큰돈] 받을 거예요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 거래는 [big:red:불발]",
+      "broll_t": 254.6,
+      "broll_id": 0,
+      "sfx": "fail/572_Wrong"
+    },
+    {
+      "type": "narration",
+      "text": "꼭 [cyan:증명]하겠다던 손님",
+      "broll_t": 282.9,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "근데 아직도 [red:진품 확인]은 안 됐대요",
+      "broll_t": 273.1,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 140.0,
+      "to": 145.1,
+      "cx": 0.4,
+      "cy": 0.35,
+      "h": 0.76
+    },
+    {
+      "from": 185.1,
+      "to": 189.9,
+      "cx": 0.32,
+      "cy": 0.42,
+      "h": 0.75
+    },
+    {
+      "from": 317.0,
+      "to": 318.3,
+      "cx": 0.36,
+      "cy": 0.42,
+      "h": 0.75
+    }
+  ]
+}

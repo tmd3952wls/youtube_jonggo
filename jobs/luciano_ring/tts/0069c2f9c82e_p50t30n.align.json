@@ -1,0 +1,29 @@
+{
+ "text": "마피아 두목 반지라며 1억4천만원?",
+ "words": [
+  {
+   "word": "마피아",
+   "start": 0.04,
+   "end": 0.404,
+   "aligned": true
+  },
+  {
+   "word": "두목",
+   "start": 0.464,
+   "end": 0.666,
+   "aligned": true
+  },
+  {
+   "word": "반지라며",
+   "start": 0.747,
+   "end": 1.211,
+   "aligned": true
+  },
+  {
+   "word": "1억4천만원?",
+   "start": 1.291,
+   "end": 1.856,
+   "aligned": true
+  }
+ ]
+}

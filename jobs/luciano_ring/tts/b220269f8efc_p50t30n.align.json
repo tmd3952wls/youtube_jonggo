@@ -1,0 +1,41 @@
+{
+ "text": "이 반지 낀 사진은 있냐 묻자",
+ "words": [
+  {
+   "word": "이",
+   "start": 0.04,
+   "end": 0.141,
+   "aligned": true
+  },
+  {
+   "word": "반지",
+   "start": 0.202,
+   "end": 0.585,
+   "aligned": true
+  },
+  {
+   "word": "낀",
+   "start": 0.605,
+   "end": 0.625,
+   "aligned": true
+  },
+  {
+   "word": "사진은",
+   "start": 0.686,
+   "end": 0.988,
+   "aligned": true
+  },
+  {
+   "word": "있냐",
+   "start": 1.049,
+   "end": 1.291,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 1.351,
+   "end": 1.533,
+   "aligned": true
+  }
+ ]
+}

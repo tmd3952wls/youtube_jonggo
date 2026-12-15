@@ -1,0 +1,35 @@
+{
+ "text": "결국 마피아 박물관 관장을 불렀는데",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "마피아",
+   "start": 0.403,
+   "end": 0.705,
+   "aligned": true
+  },
+  {
+   "word": "박물관",
+   "start": 0.765,
+   "end": 1.168,
+   "aligned": true
+  },
+  {
+   "word": "관장을",
+   "start": 1.248,
+   "end": 1.59,
+   "aligned": true
+  },
+  {
+   "word": "불렀는데",
+   "start": 1.671,
+   "end": 2.114,
+   "aligned": true
+  }
+ ]
+}

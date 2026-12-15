@@ -1,0 +1,29 @@
+{
+ "text": "근데 진짜라 해도 값은",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.041,
+   "end": 0.304,
+   "aligned": true
+  },
+  {
+   "word": "진짜라",
+   "start": 0.385,
+   "end": 0.729,
+   "aligned": true
+  },
+  {
+   "word": "해도",
+   "start": 0.79,
+   "end": 0.932,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 0.993,
+   "end": 1.236,
+   "aligned": true
+  }
+ ]
+}

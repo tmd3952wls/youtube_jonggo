@@ -1,0 +1,41 @@
+{
+ "text": "근데 아직도 진품 확인은 안 됐대요",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.182,
+   "aligned": true
+  },
+  {
+   "word": "아직도",
+   "start": 0.243,
+   "end": 0.566,
+   "aligned": true
+  },
+  {
+   "word": "진품",
+   "start": 0.647,
+   "end": 0.91,
+   "aligned": true
+  },
+  {
+   "word": "확인은",
+   "start": 0.971,
+   "end": 1.233,
+   "aligned": true
+  },
+  {
+   "word": "안",
+   "start": 1.274,
+   "end": 1.355,
+   "aligned": true
+  },
+  {
+   "word": "됐대요",
+   "start": 1.415,
+   "end": 1.82,
+   "aligned": true
+  }
+ ]
+}

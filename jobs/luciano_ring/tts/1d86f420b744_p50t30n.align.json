@@ -1,0 +1,35 @@
+{
+ "text": "악마 얼굴에 루비 눈까지 박혔는데",
+ "words": [
+  {
+   "word": "악마",
+   "start": 0.02,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "얼굴에",
+   "start": 0.323,
+   "end": 0.625,
+   "aligned": true
+  },
+  {
+   "word": "루비",
+   "start": 0.686,
+   "end": 0.847,
+   "aligned": true
+  },
+  {
+   "word": "눈까지",
+   "start": 0.908,
+   "end": 1.271,
+   "aligned": true
+  },
+  {
+   "word": "박혔는데",
+   "start": 1.331,
+   "end": 1.816,
+   "aligned": true
+  }
+ ]
+}

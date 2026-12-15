@@ -1,0 +1,41 @@
+{
+ "text": "한 남자가 럭키 루치아노 반지를 가져왔는데",
+ "words": [
+  {
+   "word": "한",
+   "start": 0.02,
+   "end": 0.12,
+   "aligned": true
+  },
+  {
+   "word": "남자가",
+   "start": 0.201,
+   "end": 0.502,
+   "aligned": true
+  },
+  {
+   "word": "럭키",
+   "start": 0.602,
+   "end": 0.802,
+   "aligned": true
+  },
+  {
+   "word": "루치아노",
+   "start": 0.863,
+   "end": 1.224,
+   "aligned": true
+  },
+  {
+   "word": "반지를",
+   "start": 1.284,
+   "end": 1.605,
+   "aligned": true
+  },
+  {
+   "word": "가져왔는데",
+   "start": 1.665,
+   "end": 2.167,
+   "aligned": true
+  }
+ ]
+}

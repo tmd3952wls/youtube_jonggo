@@ -1,0 +1,23 @@
+{
+ "text": "꼭 증명하겠다던 손님",
+ "words": [
+  {
+   "word": "꼭",
+   "start": 0.101,
+   "end": 0.122,
+   "aligned": true
+  },
+  {
+   "word": "증명하겠다던",
+   "start": 0.223,
+   "end": 0.913,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 0.994,
+   "end": 1.156,
+   "aligned": true
+  }
+ ]
+}

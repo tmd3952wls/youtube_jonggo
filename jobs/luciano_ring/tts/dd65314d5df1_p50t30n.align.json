@@ -1,0 +1,23 @@
+{
+ "text": "증거가 있냐고 묻자",
+ "words": [
+  {
+   "word": "증거가",
+   "start": 0.06,
+   "end": 0.402,
+   "aligned": true
+  },
+  {
+   "word": "있냐고",
+   "start": 0.462,
+   "end": 0.764,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 0.844,
+   "end": 1.005,
+   "aligned": true
+  }
+ ]
+}

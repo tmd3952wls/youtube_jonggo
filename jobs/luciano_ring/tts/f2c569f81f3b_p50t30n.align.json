@@ -1,0 +1,29 @@
+{
+ "text": "40년이나 숨겨 둔 이유는",
+ "words": [
+  {
+   "word": "40년이나",
+   "start": 0.223,
+   "end": 0.546,
+   "aligned": true
+  },
+  {
+   "word": "숨겨",
+   "start": 0.627,
+   "end": 0.85,
+   "aligned": true
+  },
+  {
+   "word": "둔",
+   "start": 0.91,
+   "end": 0.971,
+   "aligned": true
+  },
+  {
+   "word": "이유는",
+   "start": 1.012,
+   "end": 1.214,
+   "aligned": true
+  }
+ ]
+}
