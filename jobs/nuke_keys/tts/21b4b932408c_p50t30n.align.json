@@ -1,0 +1,35 @@
+{
+ "text": "러시아 핵미사일 발사 열쇠를 꺼냈는데",
+ "words": [
+  {
+   "word": "러시아",
+   "start": 0.04,
+   "end": 0.301,
+   "aligned": true
+  },
+  {
+   "word": "핵미사일",
+   "start": 0.361,
+   "end": 0.762,
+   "aligned": true
+  },
+  {
+   "word": "발사",
+   "start": 0.843,
+   "end": 1.063,
+   "aligned": true
+  },
+  {
+   "word": "열쇠를",
+   "start": 1.124,
+   "end": 1.465,
+   "aligned": true
+  },
+  {
+   "word": "꺼냈는데",
+   "start": 1.565,
+   "end": 2.007,
+   "aligned": true
+  }
+ ]
+}

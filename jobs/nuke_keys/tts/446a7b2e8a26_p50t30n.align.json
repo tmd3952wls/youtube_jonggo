@@ -1,0 +1,29 @@
+{
+ "text": "그래도 손님은 1,400만원을 원했는데",
+ "words": [
+  {
+   "word": "그래도",
+   "start": 0.02,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "손님은",
+   "start": 0.343,
+   "end": 0.686,
+   "aligned": true
+  },
+  {
+   "word": "1,400만원을",
+   "start": 0.767,
+   "end": 1.473,
+   "aligned": true
+  },
+  {
+   "word": "원했는데",
+   "start": 1.554,
+   "end": 1.998,
+   "aligned": true
+  }
+ ]
+}

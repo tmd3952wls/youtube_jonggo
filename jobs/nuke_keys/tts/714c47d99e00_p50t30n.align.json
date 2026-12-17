@@ -1,0 +1,29 @@
+{
+ "text": "우주기지 도시 문장에도 새겨졌대요",
+ "words": [
+  {
+   "word": "우주기지",
+   "start": 0.04,
+   "end": 0.486,
+   "aligned": true
+  },
+  {
+   "word": "도시",
+   "start": 0.547,
+   "end": 0.769,
+   "aligned": true
+  },
+  {
+   "word": "문장에도",
+   "start": 0.83,
+   "end": 1.215,
+   "aligned": true
+  },
+  {
+   "word": "새겨졌대요",
+   "start": 1.296,
+   "end": 1.923,
+   "aligned": true
+  }
+ ]
+}

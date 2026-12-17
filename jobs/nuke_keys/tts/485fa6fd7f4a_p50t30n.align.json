@@ -1,0 +1,29 @@
+{
+ "text": "핵미사일 발사 열쇠라며 1,400만원?",
+ "words": [
+  {
+   "word": "핵미사일",
+   "start": 0.02,
+   "end": 0.484,
+   "aligned": true
+  },
+  {
+   "word": "발사",
+   "start": 0.565,
+   "end": 0.787,
+   "aligned": true
+  },
+  {
+   "word": "열쇠라며",
+   "start": 0.827,
+   "end": 1.251,
+   "aligned": true
+  },
+  {
+   "word": "1,400만원?",
+   "start": 1.331,
+   "end": 1.876,
+   "aligned": true
+  }
+ ]
+}

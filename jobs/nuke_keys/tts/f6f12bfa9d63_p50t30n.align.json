@@ -1,0 +1,29 @@
+{
+ "text": "결국 박물관 관장을 불렀는데",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.284,
+   "aligned": true
+  },
+  {
+   "word": "박물관",
+   "start": 0.385,
+   "end": 0.75,
+   "aligned": true
+  },
+  {
+   "word": "관장을",
+   "start": 0.811,
+   "end": 1.156,
+   "aligned": true
+  },
+  {
+   "word": "불렀는데",
+   "start": 1.216,
+   "end": 1.642,
+   "aligned": true
+  }
+ ]
+}

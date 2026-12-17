@@ -1,0 +1,35 @@
+{
+ "text": "한 남자가 가장 위험한 물건이라며",
+ "words": [
+  {
+   "word": "한",
+   "start": 0.02,
+   "end": 0.101,
+   "aligned": true
+  },
+  {
+   "word": "남자가",
+   "start": 0.182,
+   "end": 0.505,
+   "aligned": true
+  },
+  {
+   "word": "가장",
+   "start": 0.546,
+   "end": 0.788,
+   "aligned": true
+  },
+  {
+   "word": "위험한",
+   "start": 0.889,
+   "end": 1.212,
+   "aligned": true
+  },
+  {
+   "word": "물건이라며",
+   "start": 1.293,
+   "end": 1.758,
+   "aligned": true
+  }
+ ]
+}

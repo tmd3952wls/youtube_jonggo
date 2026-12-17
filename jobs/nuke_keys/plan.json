@@ -1,0 +1,321 @@
+{
+  "title_lines": [
+    {
+      "text": "핵미사일 발사 열쇠를",
+      "color": "yellow"
+    },
+    {
+      "text": "전당포에 판다고?!",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "핵미사일 발사 열쇠라며 1,400만원? 감정 결과는",
+    "description": "세상에서 가장 위험한 물건이라며 러시아 핵미사일 발사 열쇠를 가져온 손님! 박물관 관장이 밝힌 열쇠의 진짜 정체는? #전당포사나이들 #릭해리슨 #핵미사일 #소련 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "릭해리슨",
+      "핵미사일",
+      "발사열쇠",
+      "소련",
+      "우주선",
+      "감정가",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "핵미사일 발사 열쇠라며 [big:yellow:1,400만원]?",
+      "broll_t": 293.0,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "한 남자가 [red:가장 위험한] 물건이라며",
+      "broll_t": 5.5,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/12877.mp4",
+          "t": 0.6,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:러시아 핵미사일] 발사 열쇠를 꺼냈는데",
+      "broll_t": 18.75,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 10,
+      "to_id": 10,
+      "subs": [
+        "@릭 [orange:진짜요]?"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[orange:두 사람]이 같이 돌려야 발사된대요",
+      "broll_t": 29.65,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전",
+      "ext": [
+        {
+          "file": "ext/14971.mp4",
+          "t": 5.5,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 36,
+      "to_id": 36,
+      "subs": [
+        "@릭 한 번 돌리면 [red:세상 끝]이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [cyan:박물관 관장]을 불렀는데",
+      "broll_t": 171.75,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 62,
+      "to_id": 62,
+      "subs": [
+        "@릭 근데 [red:만들기 쉬워] 보여요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 67,
+      "to_id": 67,
+      "subs": [
+        "@전문가 [cyan:티타늄]이면 공장급 차고죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:티타늄]은 깎기도 엄청 힘들대요",
+      "broll_t": 197.3,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 74,
+      "to_id": 74,
+      "skip_words": 13,
+      "subs": [
+        "@전문가 [red:핵미사일]용인 줄 알죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 75,
+      "to_id": 75,
+      "subs": [
+        "{big} @전문가 [cyan:우주선 발사용]"
+      ],
+      "sfx": "surprise/375_Shocked4",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:우주기지] 도시 문장에도 새겨졌대요",
+      "broll_t": 235.3,
+      "broll_id": 0,
+      "sfx": "whoosh/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/47363.mp4",
+          "t": 6.8,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 90,
+      "to_id": 92,
+      "skip_words": 4,
+      "subs": [
+        "@릭 핵 열쇠가 아니라니",
+        "@릭 [red:김샜네요]",
+        "@릭 근데 [cyan:소련 우주선] 열쇠라니!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 94,
+      "to_id": 94,
+      "subs": [
+        "@릭 그래도 [orange:희귀한] 거죠?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 95,
+      "to_id": 95,
+      "skip_words": 1,
+      "subs": [
+        "@전문가 [green:엄청나게] 희귀하죠"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 109,
+      "to_id": 110,
+      "subs": [
+        "@릭 그래서 어떻게 하실래요?",
+        "@릭 맡기실래요, [cyan:파실래요]?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그래도 손님은 [yellow:1,400만원]을 원했는데",
+      "broll_t": 175.85,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "narration",
+      "text": "릭이 부른 값은 고작",
+      "broll_t": 137.05,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 120,
+      "to_id": 120,
+      "subs": [
+        "{big} @손님 [red:210만원]이요?"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 121,
+      "to_id": 121,
+      "drop_end_words": 8,
+      "subs": [
+        "@릭 네, [yellow:210만원]이요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 122,
+      "to_id": 122,
+      "skip_words": 1,
+      "subs": [
+        "@손님 그럼 [red:안 팔래요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 거래는 [big:red:불발]",
+      "broll_t": 339.85,
+      "broll_id": 0,
+      "sfx": "fail/572_Wrong"
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:냉전 기념관]에 기부하려던 열쇠",
+      "broll_t": 51.25,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:핵실험 박물관]에 전시된대요",
+      "broll_t": 271.85,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 292.7,
+      "to": 295.2,
+      "cx": 0.47,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 192.55,
+      "to": 196.95,
+      "cx": 0.58,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 218.57,
+      "to": 220.9,
+      "cx": 0.51,
+      "cy": 0.4,
+      "h": 0.75
+    },
+    {
+      "from": 222.5,
+      "to": 225.3,
+      "cx": 0.6,
+      "cy": 0.42,
+      "h": 0.8
+    },
+    {
+      "from": 196.95,
+      "to": 200.7,
+      "cx": 0.7,
+      "cy": 0.45,
+      "h": 1.0
+    },
+    {
+      "from": 51.17,
+      "to": 54.1,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1.0
+    }
+  ]
+}

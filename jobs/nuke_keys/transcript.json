@@ -1,0 +1,788 @@
+[
+  {
+    "id": 0,
+    "start": 0.0,
+    "end": 1.0,
+    "text": "How you doing?"
+  },
+  {
+    "id": 1,
+    "start": 1.0,
+    "end": 2.0,
+    "text": "Good."
+  },
+  {
+    "id": 2,
+    "start": 2.0,
+    "end": 3.0,
+    "text": "How are you doing?"
+  },
+  {
+    "id": 3,
+    "start": 3.0,
+    "end": 4.64,
+    "text": "I have something to show you."
+  },
+  {
+    "id": 4,
+    "start": 4.64,
+    "end": 5.64,
+    "text": "What do we got?"
+  },
+  {
+    "id": 5,
+    "start": 5.64,
+    "end": 12.57,
+    "text": "Well, I think I have the deadliest item that's ever walked through your door."
+  },
+  {
+    "id": 6,
+    "start": 12.57,
+    "end": 14.21,
+    "text": "That's just a key."
+  },
+  {
+    "id": 7,
+    "start": 14.21,
+    "end": 16.25,
+    "text": "But what is it a key to?"
+  },
+  {
+    "id": 8,
+    "start": 16.25,
+    "end": 17.49,
+    "text": "What is it?"
+  },
+  {
+    "id": 9,
+    "start": 17.49,
+    "end": 20.65,
+    "text": "It's a Russian ICBM launch key."
+  },
+  {
+    "id": 10,
+    "start": 20.65,
+    "end": 21.65,
+    "text": "Seriously?"
+  },
+  {
+    "id": 11,
+    "start": 21.65,
+    "end": 22.65,
+    "text": "It is."
+  },
+  {
+    "id": 12,
+    "start": 22.65,
+    "end": 24.85,
+    "text": "What's an ICBM?"
+  },
+  {
+    "id": 13,
+    "start": 24.85,
+    "end": 28.41,
+    "text": "It stands for Intercontinental Ballistic Missile."
+  },
+  {
+    "id": 14,
+    "start": 28.41,
+    "end": 43.29,
+    "text": "would launch a thermal nuclear weapon, which is the most powerful weapon on the earth."
+  },
+  {
+    "id": 15,
+    "start": 43.29,
+    "end": 47.61,
+    "text": "When people first see the keys, I usually describe them as the keys to the end of the"
+  },
+  {
+    "id": 16,
+    "start": 47.61,
+    "end": 49.17,
+    "text": "world as we know it."
+  },
+  {
+    "id": 17,
+    "start": 49.17,
+    "end": 53.29,
+    "text": "I came to the pawn shop today to see if I can sell the keys to secure a donation"
+  },
+  {
+    "id": 18,
+    "start": 53.29,
+    "end": 56.37,
+    "text": "for the Cold War National Memorial."
+  },
+  {
+    "id": 19,
+    "start": 56.37,
+    "end": 59.25,
+    "text": "Where in the world did you get this?"
+  },
+  {
+    "id": 20,
+    "start": 59.25,
+    "end": 60.25,
+    "text": "Russia."
+  },
+  {
+    "id": 21,
+    "start": 60.25,
+    "end": 69.25,
+    "text": "The gentleman that I bought them from is a very good friend of a very famous Russian major general in the Soviet Union."
+  },
+  {
+    "id": 22,
+    "start": 69.25,
+    "end": 71.25,
+    "text": "He's over at the cosmonaut school."
+  },
+  {
+    "id": 23,
+    "start": 71.25,
+    "end": 73.25,
+    "text": "So can you tell me anything about them?"
+  },
+  {
+    "id": 24,
+    "start": 73.25,
+    "end": 79.25,
+    "text": "They're either sets of keys to land base, submarine or mobile launch components."
+  },
+  {
+    "id": 25,
+    "start": 79.25,
+    "end": 85.25,
+    "text": "If they would have two people assigned to launch them, they would put the portal to enter the key further than arms length."
+  },
+  {
+    "id": 26,
+    "start": 85.25,
+    "end": 88.25,
+    "text": "So one person couldn't fire them, it would take two people."
+  },
+  {
+    "id": 27,
+    "start": 88.25,
+    "end": 91.25,
+    "text": "Everyone that's actually held these keys,"
+  },
+  {
+    "id": 28,
+    "start": 91.25,
+    "end": 93.25,
+    "text": "there's a real creepiness about it"
+  },
+  {
+    "id": 29,
+    "start": 93.25,
+    "end": 96.25,
+    "text": "because you realize what they would have unleashed,"
+  },
+  {
+    "id": 30,
+    "start": 96.25,
+    "end": 99.25,
+    "text": "the cataclysmically event that would have happened"
+  },
+  {
+    "id": 31,
+    "start": 99.25,
+    "end": 101.25,
+    "text": "and unfolded, it's mind-boggling."
+  },
+  {
+    "id": 32,
+    "start": 101.25,
+    "end": 103.25,
+    "text": "It's more than what your mind can wrap around."
+  },
+  {
+    "id": 33,
+    "start": 103.25,
+    "end": 105.25,
+    "text": "I'd say if these are real,"
+  },
+  {
+    "id": 34,
+    "start": 105.25,
+    "end": 107.25,
+    "text": "there's no question of their importance."
+  },
+  {
+    "id": 35,
+    "start": 107.25,
+    "end": 109.25,
+    "text": "I'm getting chills just thinking about it."
+  },
+  {
+    "id": 36,
+    "start": 109.25,
+    "end": 111.25,
+    "text": "One turn of these keys could have destroyed the world,"
+  },
+  {
+    "id": 37,
+    "start": 111.25,
+    "end": 114.25,
+    "text": "and now they're sitting in my pawn shop."
+  },
+  {
+    "id": 38,
+    "start": 114.25,
+    "end": 116.25,
+    "text": "And Chum's got one."
+  },
+  {
+    "id": 39,
+    "start": 116.25,
+    "end": 122.18,
+    "text": "you know my problem is they look pretty simple to make it's aluminum I mean the"
+  },
+  {
+    "id": 40,
+    "start": 122.18,
+    "end": 124.94,
+    "text": "thing that scares me about this I could make this myself I have a mill and a"
+  },
+  {
+    "id": 41,
+    "start": 124.94,
+    "end": 129.94,
+    "text": "lathe in my garage so do you have any paperwork on these yes well I have some"
+  },
+  {
+    "id": 42,
+    "start": 129.94,
+    "end": 136.1,
+    "text": "things that they kind of go toward the validity of them I'm actually getting"
+  },
+  {
+    "id": 43,
+    "start": 136.1,
+    "end": 139.46,
+    "text": "them they're being sent to me what you want to do with them you want to sell"
+  },
+  {
+    "id": 44,
+    "start": 139.46,
+    "end": 144.58,
+    "text": "them you know oh like to sell them okay how much do you want for them I was"
+  },
+  {
+    "id": 45,
+    "start": 144.58,
+    "end": 148.78,
+    "text": "thinking somewhere along the lines of 10,000."
+  },
+  {
+    "id": 46,
+    "start": 148.78,
+    "end": 155.78,
+    "text": "OK, yeah, let me have someone look at him, man."
+  },
+  {
+    "id": 47,
+    "start": 155.78,
+    "end": 158.34,
+    "text": "I got a buddy who might know something about him."
+  },
+  {
+    "id": 48,
+    "start": 158.34,
+    "end": 159.34,
+    "text": "Let's get someone in here."
+  },
+  {
+    "id": 49,
+    "start": 159.34,
+    "end": 160.04,
+    "text": "Let's look at this."
+  },
+  {
+    "id": 50,
+    "start": 160.04,
+    "end": 161.58,
+    "text": "Let's try and get this figured out."
+  },
+  {
+    "id": 51,
+    "start": 161.58,
+    "end": 162.08,
+    "text": "Sure."
+  },
+  {
+    "id": 52,
+    "start": 162.08,
+    "end": 162.58,
+    "text": "OK."
+  },
+  {
+    "id": 53,
+    "start": 162.58,
+    "end": 162.94,
+    "text": "Sounds good."
+  },
+  {
+    "id": 54,
+    "start": 162.94,
+    "end": 164.74,
+    "text": "Thank you."
+  },
+  {
+    "id": 55,
+    "start": 164.74,
+    "end": 167.54,
+    "text": "I'm the administrator of the Clark County Museum System."
+  },
+  {
+    "id": 56,
+    "start": 167.54,
+    "end": 168.86,
+    "text": "Well, Rick tends to call me in when"
+  },
+  {
+    "id": 57,
+    "start": 168.86,
+    "end": 171.5,
+    "text": "he comes up with some unusual items."
+  },
+  {
+    "id": 58,
+    "start": 171.5,
+    "end": 173.58,
+    "text": "Any idea?"
+  },
+  {
+    "id": 59,
+    "start": 173.58,
+    "end": 178.58,
+    "text": "Yes. These are nice. They're launch keys."
+  },
+  {
+    "id": 60,
+    "start": 178.58,
+    "end": 180.58,
+    "text": "Russian."
+  },
+  {
+    "id": 61,
+    "start": 180.58,
+    "end": 182.58,
+    "text": "So what is it that you want to know about them?"
+  },
+  {
+    "id": 62,
+    "start": 182.58,
+    "end": 184.58,
+    "text": "My problem is they look pretty simple to make."
+  },
+  {
+    "id": 63,
+    "start": 184.58,
+    "end": 186.58,
+    "text": "I can make this in my garage."
+  },
+  {
+    "id": 64,
+    "start": 186.58,
+    "end": 188.58,
+    "text": "Have you ever worked with titanium?"
+  },
+  {
+    "id": 65,
+    "start": 188.58,
+    "end": 190.58,
+    "text": "I've worked with plenty of aluminum. I can make that with aluminum."
+  },
+  {
+    "id": 66,
+    "start": 190.58,
+    "end": 192.58,
+    "text": "Well, out of aluminum, you could."
+  },
+  {
+    "id": 67,
+    "start": 192.58,
+    "end": 196.58,
+    "text": "But if you made this out of titanium, you've got a bigger garage than I know."
+  },
+  {
+    "id": 68,
+    "start": 196.58,
+    "end": 198.58,
+    "text": "And you've got some really heavy machinery."
+  },
+  {
+    "id": 69,
+    "start": 198.58,
+    "end": 200.58,
+    "text": "Titanium is really hard to work with."
+  },
+  {
+    "id": 70,
+    "start": 200.58,
+    "end": 205.58,
+    "text": "They had to use titanium because of the amount of heat that was generated in their system."
+  },
+  {
+    "id": 71,
+    "start": 205.58,
+    "end": 212.58,
+    "text": "And interestingly, we bought some of the titanium from Russia through intermediaries for our top secret programs."
+  },
+  {
+    "id": 72,
+    "start": 212.58,
+    "end": 213.58,
+    "text": "Okay."
+  },
+  {
+    "id": 73,
+    "start": 213.58,
+    "end": 215.58,
+    "text": "So they had the sources of the titanium."
+  },
+  {
+    "id": 74,
+    "start": 215.58,
+    "end": 222.58,
+    "text": "A lot of folks tend to think that they were used for like ICBMs and nuclear missiles and that sort of thing, but no."
+  },
+  {
+    "id": 75,
+    "start": 222.58,
+    "end": 225.58,
+    "text": "They were used for launching spacecraft."
+  },
+  {
+    "id": 76,
+    "start": 225.58,
+    "end": 227.58,
+    "text": "You know."
+  },
+  {
+    "id": 77,
+    "start": 227.58,
+    "end": 228.58,
+    "text": "So."
+  },
+  {
+    "id": 78,
+    "start": 228.58,
+    "end": 229.58,
+    "text": "Okay."
+  },
+  {
+    "id": 79,
+    "start": 229.58,
+    "end": 230.78,
+    "text": "Interesting. Okay."
+  },
+  {
+    "id": 80,
+    "start": 230.78,
+    "end": 234.62,
+    "text": "In fact, the town, Baikonur, where the Cosmodrome was,"
+  },
+  {
+    "id": 81,
+    "start": 234.62,
+    "end": 236.78,
+    "text": "where all the space flights came out of,"
+  },
+  {
+    "id": 82,
+    "start": 236.78,
+    "end": 238.94,
+    "text": "on their city seal for quite a while,"
+  },
+  {
+    "id": 83,
+    "start": 238.94,
+    "end": 240.34,
+    "text": "they had one of these keys."
+  },
+  {
+    "id": 84,
+    "start": 240.34,
+    "end": 243.58,
+    "text": "They were so well known that it was part of the city seal."
+  },
+  {
+    "id": 85,
+    "start": 243.58,
+    "end": 245.14,
+    "text": "That makes complete sense,"
+  },
+  {
+    "id": 86,
+    "start": 245.14,
+    "end": 249.14,
+    "text": "because the major general that secured these forests"
+  },
+  {
+    "id": 87,
+    "start": 249.14,
+    "end": 251.42,
+    "text": "was actually over the cosmonauts."
+  },
+  {
+    "id": 88,
+    "start": 251.42,
+    "end": 253.78,
+    "text": "He is famous. He's a national hero."
+  },
+  {
+    "id": 89,
+    "start": 253.78,
+    "end": 256.74,
+    "text": "He was launched himself, and he taught there."
+  },
+  {
+    "id": 90,
+    "start": 256.74,
+    "end": 259.54,
+    "text": "On the one hand, they're not ICBM keys."
+  },
+  {
+    "id": 91,
+    "start": 259.54,
+    "end": 260.54,
+    "text": "And that stinks."
+  },
+  {
+    "id": 92,
+    "start": 260.54,
+    "end": 264.66,
+    "text": "On the other hand, there's Soviet shuttle launch keys."
+  },
+  {
+    "id": 93,
+    "start": 264.66,
+    "end": 266.22,
+    "text": "And that's amazing."
+  },
+  {
+    "id": 94,
+    "start": 266.22,
+    "end": 268.82,
+    "text": "Okay, so there's still probably a pretty rare item."
+  },
+  {
+    "id": 95,
+    "start": 268.82,
+    "end": 272.06,
+    "text": "Oh, exceedingly, yeah, yeah, they are rare"
+  },
+  {
+    "id": 96,
+    "start": 272.06,
+    "end": 275.54,
+    "text": "because there were a lot more ICBM keys out there"
+  },
+  {
+    "id": 97,
+    "start": 275.54,
+    "end": 277.94,
+    "text": "than there would be space flight keys."
+  },
+  {
+    "id": 98,
+    "start": 277.94,
+    "end": 282.62,
+    "text": "In my mind, much more interesting piece of Soviet history."
+  },
+  {
+    "id": 99,
+    "start": 282.62,
+    "end": 283.66,
+    "text": "Well, thanks for coming by, Mark."
+  },
+  {
+    "id": 100,
+    "start": 283.66,
+    "end": 284.5,
+    "text": "Not a problem."
+  },
+  {
+    "id": 101,
+    "start": 284.5,
+    "end": 285.82,
+    "text": "And I have to tell you, Rick,"
+  },
+  {
+    "id": 102,
+    "start": 285.82,
+    "end": 287.26,
+    "text": "you come up with the weirdest stuff"
+  },
+  {
+    "id": 103,
+    "start": 287.26,
+    "end": 289.5,
+    "text": "to ask me to come down and take a look at."
+  },
+  {
+    "id": 104,
+    "start": 289.5,
+    "end": 290.86,
+    "text": "Don't mind it, but you do."
+  },
+  {
+    "id": 105,
+    "start": 290.86,
+    "end": 292.66,
+    "text": "Now that I know what these things really are,"
+  },
+  {
+    "id": 106,
+    "start": 292.66,
+    "end": 295.14,
+    "text": "I got to admit, I wanted them even more."
+  },
+  {
+    "id": 107,
+    "start": 295.14,
+    "end": 298.06,
+    "text": "Being space launch keys, there's a strong possibility"
+  },
+  {
+    "id": 108,
+    "start": 298.06,
+    "end": 299.9,
+    "text": "they were actually used."
+  },
+  {
+    "id": 109,
+    "start": 299.9,
+    "end": 300.7,
+    "text": "What do you want to do with these?"
+  },
+  {
+    "id": 110,
+    "start": 300.7,
+    "end": 302.18,
+    "text": "Pawn them, sell them?"
+  },
+  {
+    "id": 111,
+    "start": 302.18,
+    "end": 311.21,
+    "text": "Actually, I'd be willing to sell them for $10,000."
+  },
+  {
+    "id": 112,
+    "start": 311.21,
+    "end": 312.53,
+    "text": "It's one of those things where it's really"
+  },
+  {
+    "id": 113,
+    "start": 312.53,
+    "end": 314.69,
+    "text": "going to be difficult to market."
+  },
+  {
+    "id": 114,
+    "start": 314.69,
+    "end": 316.45,
+    "text": "They're very, very interesting,"
+  },
+  {
+    "id": 115,
+    "start": 316.45,
+    "end": 318.17,
+    "text": "but it's just a different crowd of people"
+  },
+  {
+    "id": 116,
+    "start": 318.17,
+    "end": 319.65,
+    "text": "I'm going to have to sell it to."
+  },
+  {
+    "id": 117,
+    "start": 319.65,
+    "end": 323.83,
+    "text": "Understood."
+  },
+  {
+    "id": 118,
+    "start": 323.83,
+    "end": 325.75,
+    "text": "That's why I'm thinking, you know,"
+  },
+  {
+    "id": 119,
+    "start": 325.75,
+    "end": 327.59,
+    "text": "I would give you like $1,500 for."
+  },
+  {
+    "id": 120,
+    "start": 327.59,
+    "end": 329.15,
+    "text": "$1,500, huh?"
+  },
+  {
+    "id": 121,
+    "start": 329.15,
+    "end": 332.95,
+    "text": "It's $1,500, and I am taking a complete crapshoot here."
+  },
+  {
+    "id": 122,
+    "start": 334.43,
+    "end": 338.5,
+    "text": "Okay, I'll keep it."
+  },
+  {
+    "id": 123,
+    "start": 338.5,
+    "end": 339.86,
+    "text": "Okay, well thanks."
+  },
+  {
+    "id": 124,
+    "start": 339.86,
+    "end": 341.38,
+    "text": "Thank you."
+  },
+  {
+    "id": 125,
+    "start": 341.38,
+    "end": 344.02,
+    "text": "Actually, I'm really happy they're not ICBM keys."
+  },
+  {
+    "id": 126,
+    "start": 344.02,
+    "end": 345.3,
+    "text": "They're a lot less creepy,"
+  },
+  {
+    "id": 127,
+    "start": 345.3,
+    "end": 347.5,
+    "text": "and they're still very, very significant."
+  },
+  {
+    "id": 128,
+    "start": 347.5,
+    "end": 350.18,
+    "text": "Now when it's displayed at the Atomic Testing Museum,"
+  },
+  {
+    "id": 129,
+    "start": 350.18,
+    "end": 351.9,
+    "text": "we'll know what they were actually used for,"
+  },
+  {
+    "id": 130,
+    "start": 351.9,
+    "end": 353.14,
+    "text": "and that's great."
+  }
+]

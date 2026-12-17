@@ -1,0 +1,191 @@
+[
+  {
+    "text": "핵미사일 발사 열쇠라며",
+    "start": 0.0,
+    "end": 1.281,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.967
+  },
+  {
+    "text": "1,400만원?",
+    "start": 1.281,
+    "end": 1.967,
+    "method": "whisperx",
+    "prop_start": 0.719,
+    "seg_start": 0.0,
+    "seg_end": 1.967
+  },
+  {
+    "text": "한 남자가 가장",
+    "start": 1.967,
+    "end": 2.806,
+    "method": "whisperx",
+    "prop_start": 1.967,
+    "seg_start": 1.967,
+    "seg_end": 3.9
+  },
+  {
+    "text": "위험한 물건이라며",
+    "start": 2.806,
+    "end": 3.9,
+    "method": "whisperx",
+    "prop_start": 3.052,
+    "seg_start": 1.967,
+    "seg_end": 3.9
+  },
+  {
+    "text": "러시아 핵미사일",
+    "start": 3.9,
+    "end": 4.693,
+    "method": "whisperx",
+    "prop_start": 3.9,
+    "seg_start": 3.9,
+    "seg_end": 6.067
+  },
+  {
+    "text": "발사 열쇠를 꺼냈는데",
+    "start": 4.693,
+    "end": 6.067,
+    "method": "whisperx",
+    "prop_start": 5.162,
+    "seg_start": 3.9,
+    "seg_end": 6.067
+  },
+  {
+    "text": "두 사람이 같이 돌려야 발사된대요",
+    "start": 6.7,
+    "end": 8.533,
+    "method": "whisperx",
+    "prop_start": 6.7,
+    "seg_start": 6.7,
+    "seg_end": 8.533
+  },
+  {
+    "text": "결국 박물관",
+    "start": 10.2,
+    "end": 10.961,
+    "method": "whisperx",
+    "prop_start": 10.2,
+    "seg_start": 10.2,
+    "seg_end": 12.033
+  },
+  {
+    "text": "관장을 불렀는데",
+    "start": 10.961,
+    "end": 12.033,
+    "method": "whisperx",
+    "prop_start": 11.231,
+    "seg_start": 10.2,
+    "seg_end": 12.033
+  },
+  {
+    "text": "티타늄은 깎기도",
+    "start": 16.933,
+    "end": 17.974,
+    "method": "whisperx",
+    "prop_start": 16.933,
+    "seg_start": 16.933,
+    "seg_end": 18.933
+  },
+  {
+    "text": "엄청 힘들대요",
+    "start": 17.974,
+    "end": 18.933,
+    "method": "whisperx",
+    "prop_start": 18.296,
+    "seg_start": 16.933,
+    "seg_end": 18.933
+  },
+  {
+    "text": "우주기지 도시",
+    "start": 23.033,
+    "end": 23.813,
+    "method": "whisperx",
+    "prop_start": 23.033,
+    "seg_start": 23.033,
+    "seg_end": 24.967
+  },
+  {
+    "text": "문장에도 새겨졌대요",
+    "start": 23.813,
+    "end": 24.967,
+    "method": "whisperx",
+    "prop_start": 24.155,
+    "seg_start": 23.033,
+    "seg_end": 24.967
+  },
+  {
+    "text": "그래도 손님은",
+    "start": 36.633,
+    "end": 37.35,
+    "method": "whisperx",
+    "prop_start": 36.633,
+    "seg_start": 36.633,
+    "seg_end": 38.867
+  },
+  {
+    "text": "1,400만원을 원했는데",
+    "start": 37.35,
+    "end": 38.867,
+    "method": "whisperx",
+    "prop_start": 37.174,
+    "seg_start": 36.633,
+    "seg_end": 38.867
+  },
+  {
+    "text": "릭이 부른 값은 고작",
+    "start": 38.867,
+    "end": 40.033,
+    "method": "whisperx",
+    "prop_start": 38.867,
+    "seg_start": 38.867,
+    "seg_end": 40.033
+  },
+  {
+    "text": "결국 거래는 불발",
+    "start": 42.233,
+    "end": 43.467,
+    "method": "whisperx",
+    "prop_start": 42.233,
+    "seg_start": 42.233,
+    "seg_end": 43.467
+  },
+  {
+    "text": "냉전 기념관에",
+    "start": 43.467,
+    "end": 44.403,
+    "method": "whisperx",
+    "prop_start": 43.467,
+    "seg_start": 43.467,
+    "seg_end": 45.533
+  },
+  {
+    "text": "기부하려던 열쇠",
+    "start": 44.403,
+    "end": 45.533,
+    "method": "whisperx",
+    "prop_start": 44.786,
+    "seg_start": 43.467,
+    "seg_end": 45.533
+  },
+  {
+    "text": "핵실험 박물관에",
+    "start": 45.533,
+    "end": 46.497,
+    "method": "whisperx",
+    "prop_start": 45.533,
+    "seg_start": 45.533,
+    "seg_end": 47.5
+  },
+  {
+    "text": "전시된대요",
+    "start": 46.497,
+    "end": 47.5,
+    "method": "whisperx",
+    "prop_start": 46.857,
+    "seg_start": 45.533,
+    "seg_end": 47.5
+  }
+]

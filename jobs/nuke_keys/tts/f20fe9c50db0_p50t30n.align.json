@@ -1,0 +1,29 @@
+{
+ "text": "릭이 부른 값은 고작",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.041,
+   "end": 0.183,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 0.265,
+   "end": 0.428,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 0.509,
+   "end": 0.774,
+   "aligned": true
+  },
+  {
+   "word": "고작",
+   "start": 0.855,
+   "end": 1.161,
+   "aligned": true
+  }
+ ]
+}

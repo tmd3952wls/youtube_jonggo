@@ -1,0 +1,29 @@
+{
+ "text": "냉전 기념관에 기부하려던 열쇠",
+ "words": [
+  {
+   "word": "냉전",
+   "start": 0.04,
+   "end": 0.322,
+   "aligned": true
+  },
+  {
+   "word": "기념관에",
+   "start": 0.423,
+   "end": 0.886,
+   "aligned": true
+  },
+  {
+   "word": "기부하려던",
+   "start": 0.986,
+   "end": 1.53,
+   "aligned": true
+  },
+  {
+   "word": "열쇠",
+   "start": 1.61,
+   "end": 1.892,
+   "aligned": true
+  }
+ ]
+}

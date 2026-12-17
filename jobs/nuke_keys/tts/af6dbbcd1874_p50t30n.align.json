@@ -1,0 +1,29 @@
+{
+ "text": "티타늄은 깎기도 엄청 힘들대요",
+ "words": [
+  {
+   "word": "티타늄은",
+   "start": 0.04,
+   "end": 0.586,
+   "aligned": true
+  },
+  {
+   "word": "깎기도",
+   "start": 0.687,
+   "end": 0.99,
+   "aligned": true
+  },
+  {
+   "word": "엄청",
+   "start": 1.091,
+   "end": 1.373,
+   "aligned": true
+  },
+  {
+   "word": "힘들대요",
+   "start": 1.393,
+   "end": 1.999,
+   "aligned": true
+  }
+ ]
+}

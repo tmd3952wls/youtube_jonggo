@@ -1,0 +1,23 @@
+{
+ "text": "핵실험 박물관에 전시된대요",
+ "words": [
+  {
+   "word": "핵실험",
+   "start": 0.02,
+   "end": 0.385,
+   "aligned": true
+  },
+  {
+   "word": "박물관에",
+   "start": 0.466,
+   "end": 0.953,
+   "aligned": true
+  },
+  {
+   "word": "전시된대요",
+   "start": 1.014,
+   "end": 1.764,
+   "aligned": true
+  }
+ ]
+}

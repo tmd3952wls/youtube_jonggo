@@ -1,0 +1,35 @@
+{
+ "text": "두 사람이 같이 돌려야 발사된대요",
+ "words": [
+  {
+   "word": "두",
+   "start": 0.04,
+   "end": 0.1,
+   "aligned": true
+  },
+  {
+   "word": "사람이",
+   "start": 0.161,
+   "end": 0.402,
+   "aligned": true
+  },
+  {
+   "word": "같이",
+   "start": 0.462,
+   "end": 0.683,
+   "aligned": true
+  },
+  {
+   "word": "돌려야",
+   "start": 0.743,
+   "end": 1.064,
+   "aligned": true
+  },
+  {
+   "word": "발사된대요",
+   "start": 1.144,
+   "end": 1.827,
+   "aligned": true
+  }
+ ]
+}

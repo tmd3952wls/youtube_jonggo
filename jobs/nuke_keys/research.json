@@ -1,0 +1,23 @@
+{
+  "company": "A man (Joe) brings a pair of aluminum-looking keys he says are Russian ICBM launch keys, bought from a friend of a famous Soviet major general at the cosmonaut school; Rick calls Mark, administrator of the Clark County Museum System",
+  "product": "Pawn Stars clip '\"DEADLIEST Item to Ever Walk Through the Door\" | Pawn Stars' (YouTube id 0vHh_0YxXJA, Pawn Stars official channel), about 681K views. Scene from Season 2, Episode 13 'Big Guns' (aired March 2010).",
+  "facts": [
+    {"fact": "Seller: 'I think I have the deadliest item that's ever walked through your door.' 'It's a Russian ICBM launch key.' Rick: 'Seriously?'", "source": "broadcast transcript 5.6-21.3s"},
+    {"fact": "Seller came to sell the keys to secure a donation for the Cold War National Memorial.", "source": "broadcast transcript 49.2-55.3s"},
+    {"fact": "Seller: launch portals were placed further apart than arm's length, so one person couldn't fire them; it would take two people.", "source": "broadcast transcript 79.5-88.1s"},
+    {"fact": "Rick (interview): 'One turn of these keys could have destroyed the world.'", "source": "broadcast transcript 109.6-111.2s"},
+    {"fact": "Asking price: 'somewhere along the lines of 10,000' (on-screen tag $10,000 = 1,400만원 at 1,400 KRW/USD).", "source": "broadcast transcript 144.0-146.5s + on-screen tag"},
+    {"fact": "Rick: 'They look pretty simple to make.' Expert Mark: if made out of titanium, 'you've got a bigger garage than I know'; titanium is really hard to work with.", "source": "broadcast transcript 183.1-200.5s"},
+    {"fact": "Expert: many think they were for ICBMs and nuclear missiles, 'but no. They were used for launching spacecraft.' Baikonur (Cosmodrome town) had one of these keys on its city seal.", "source": "broadcast transcript 216.2-243.3s"},
+    {"fact": "Rick (interview): not ICBM keys, 'that stinks'; but Soviet shuttle launch keys, 'that's amazing'. Expert: exceedingly rare, far more ICBM keys than space flight keys.", "source": "broadcast transcript 256.9-277.4s"},
+    {"fact": "Seller still asks $10,000; Rick offers $1,500 (210만원), 'taking a complete crapshoot'. Seller: 'Okay, I'll keep it.' No deal.", "source": "broadcast transcript 302.3-338.2s + on-screen tags"},
+    {"fact": "Seller (exit interview): happy they're not ICBM keys; 'Now when it's displayed at the Atomic Testing Museum, we'll know what they were actually used for.'", "source": "broadcast transcript 341.5-352.9s"}
+  ],
+  "sources": [
+    "https://www.youtube.com/watch?v=0vHh_0YxXJA",
+    "https://www.tvmaze.com/episodes/48532/pawn-stars-2x13-big-guns",
+    "https://thetvdb.com/series/pawn-stars/episodes/1853731"
+  ],
+  "exchange_rate": "1 USD = 1,400 KRW",
+  "epilogue_note": "Epilogue uses only broadcast facts: seller meant the sale for a Cold War National Memorial donation, and says the keys will be displayed at the Atomic Testing Museum."
+}
