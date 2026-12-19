@@ -1,0 +1,200 @@
+[
+  {
+    "text": "뽁뽁이에 싸여 있던",
+    "start": 0.0,
+    "end": 0.957,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.167
+  },
+  {
+    "text": "책이 2,800만원?",
+    "start": 0.957,
+    "end": 2.176,
+    "method": "whisperx",
+    "prop_start": 0.64,
+    "seg_start": 0.0,
+    "seg_end": 2.167
+  },
+  {
+    "text": "한 남자가 아이작 뉴턴",
+    "start": 2.167,
+    "end": 3.384,
+    "method": "whisperx",
+    "prop_start": 2.167,
+    "seg_start": 2.167,
+    "seg_end": 4.533
+  },
+  {
+    "text": "책이라며 가져왔는데",
+    "start": 3.384,
+    "end": 4.533,
+    "method": "whisperx",
+    "prop_start": 3.722,
+    "seg_start": 2.167,
+    "seg_end": 4.533
+  },
+  {
+    "text": "머리에 사과 맞은",
+    "start": 8.567,
+    "end": 9.448,
+    "method": "whisperx",
+    "prop_start": 8.567,
+    "seg_start": 8.567,
+    "seg_end": 10.3
+  },
+  {
+    "text": "얘기를 꺼내자",
+    "start": 9.448,
+    "end": 10.307,
+    "method": "whisperx",
+    "prop_start": 9.753,
+    "seg_start": 8.567,
+    "seg_end": 10.3
+  },
+  {
+    "text": "안쪽엔 뉴턴 장서표가 붙어 있고",
+    "start": 12.667,
+    "end": 14.467,
+    "method": "whisperx",
+    "prop_start": 12.667,
+    "seg_start": 12.667,
+    "seg_end": 14.467
+  },
+  {
+    "text": "접힌 귀퉁이도",
+    "start": 14.467,
+    "end": 15.303,
+    "method": "whisperx",
+    "prop_start": 14.467,
+    "seg_start": 14.467,
+    "seg_end": 16.4
+  },
+  {
+    "text": "뉴턴의 버릇이래요",
+    "start": 15.303,
+    "end": 16.4,
+    "method": "whisperx",
+    "prop_start": 15.008,
+    "seg_start": 14.467,
+    "seg_end": 16.4
+  },
+  {
+    "text": "결국 고서 전문가를 불렀는데",
+    "start": 17.467,
+    "end": 19.333,
+    "method": "whisperx",
+    "prop_start": 17.467,
+    "seg_start": 17.467,
+    "seg_end": 19.333
+  },
+  {
+    "text": "근데 표지는 나중에",
+    "start": 19.333,
+    "end": 20.367,
+    "method": "whisperx",
+    "prop_start": 19.333,
+    "seg_start": 19.333,
+    "seg_end": 21.133
+  },
+  {
+    "text": "고친 것이래요",
+    "start": 20.367,
+    "end": 21.139,
+    "method": "whisperx",
+    "prop_start": 20.511,
+    "seg_start": 19.333,
+    "seg_end": 21.133
+  },
+  {
+    "text": "진짜 뉴턴 책이냐고 묻자",
+    "start": 21.133,
+    "end": 22.567,
+    "method": "whisperx",
+    "prop_start": 21.133,
+    "seg_start": 21.133,
+    "seg_end": 22.567
+  },
+  {
+    "text": "감정가는 무려",
+    "start": 26.133,
+    "end": 26.852,
+    "method": "whisperx",
+    "prop_start": 26.133,
+    "seg_start": 26.133,
+    "seg_end": 27.767
+  },
+  {
+    "text": "2,800만원",
+    "start": 26.852,
+    "end": 27.767,
+    "method": "whisperx",
+    "prop_start": 26.563,
+    "seg_start": 26.133,
+    "seg_end": 27.767
+  },
+  {
+    "text": "영감님이 부른",
+    "start": 31.3,
+    "end": 32.134,
+    "method": "whisperx",
+    "prop_start": 31.3,
+    "seg_start": 31.3,
+    "seg_end": 33.5
+  },
+  {
+    "text": "값은 고작 700만원",
+    "start": 32.134,
+    "end": 33.5,
+    "method": "whisperx",
+    "prop_start": 31.944,
+    "seg_start": 31.3,
+    "seg_end": 33.5
+  },
+  {
+    "text": "손님이 980만원을 부르자",
+    "start": 35.8,
+    "end": 37.433,
+    "method": "whisperx",
+    "prop_start": 35.8,
+    "seg_start": 35.8,
+    "seg_end": 37.433
+  },
+  {
+    "text": "결국 980만원에 거래",
+    "start": 44.7,
+    "end": 46.2,
+    "method": "whisperx",
+    "prop_start": 44.7,
+    "seg_start": 44.7,
+    "seg_end": 46.2
+  },
+  {
+    "text": "감정가보다 1,820만원이나",
+    "start": 46.2,
+    "end": 47.897,
+    "method": "whisperx",
+    "prop_start": 46.2,
+    "seg_start": 46.2,
+    "seg_end": 48.7
+  },
+  {
+    "text": "싸게 판 손님",
+    "start": 47.897,
+    "end": 48.7,
+    "method": "whisperx",
+    "prop_start": 46.665,
+    "seg_start": 46.2,
+    "seg_end": 48.7
+  },
+  {
+    "text": "그래도 좋은 값이라며 만족했대요",
+    "start": 48.7,
+    "end": 50.8,
+    "method": "whisperx",
+    "prop_start": 48.7,
+    "seg_start": 48.7,
+    "seg_end": 50.8
+  }
+]

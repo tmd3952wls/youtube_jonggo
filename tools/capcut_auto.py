@@ -237,12 +237,25 @@ def _real_type(hwnd, text, wait=5.0):
 
 def _close_popups():
     """캡컷이 띄우는 작은 창(안내·광고·툴팁)을 닫고 가장 큰 창(본 창)을 돌려준다."""
+    _dismiss_error_dialogs()
     wins = _find_windows()
     main_win = max(wins, key=lambda x: x[5] * x[6])[0]
     for w in wins:
         if w[0] != main_win:
             user32.PostMessageW(w[0], WM_CLOSE, 0, 0)
     time.sleep(0.8)
+    # (2026-12-19) 캡컷이 보조 모니터에 뜨면 좌표 클릭이 전부 빗나가 음성이 0개가 된다
+    # → 주 모니터(왼쪽 위 0,0)로 옮긴 뒤 최대화한다.
+    rect = ctypes.wintypes.RECT()
+    user32.GetWindowRect(main_win, ctypes.byref(rect))
+    sw, sh = user32.GetSystemMetrics(0), user32.GetSystemMetrics(1)
+    cx, cy = (rect.left + rect.right) // 2, (rect.top + rect.bottom) // 2
+    if not (0 <= cx < sw and 0 <= cy < sh):
+        print("  캡컷 창이 보조 모니터에 있어 주 모니터로 옮김", flush=True)
+        user32.ShowWindow(main_win, 9)
+        time.sleep(0.5)
+        user32.SetWindowPos(ctypes.c_void_p(main_win), None, 40, 40, 1600, 900, 0x0004 | 0x0010)
+        time.sleep(0.5)
     user32.ShowWindow(main_win, 3)
     time.sleep(0.8)
     return main_win

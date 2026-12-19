@@ -1,0 +1,328 @@
+{
+  "title_lines": [
+    {
+      "text": "뽁뽁이에 싸여 있던",
+      "color": "yellow"
+    },
+    {
+      "text": "뉴턴 책의 충격 감정가",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "아버지 유품 상자에서 나온 뉴턴 책, 감정가는?",
+    "description": "아버지 유품 상자 속 뽁뽁이에 싸여 있던 480년 된 책! 정말 아이작 뉴턴이 갖고 있던 책일까? 저녁밥까지 걸린 영감님과의 흥정 결과는? #전당포사나이들 #아이작뉴턴 #고서 #감정 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "아이작뉴턴",
+      "뉴턴",
+      "고서",
+      "희귀책",
+      "영감님",
+      "첨리",
+      "감정가",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "뽁뽁이에 싸여 있던 책이 [big:yellow:2,800만원]?",
+      "broll_t": 40.6,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "한 남자가 [cyan:아이작 뉴턴] 책이라며 가져왔는데",
+      "broll_t": 4.35,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/12923.mp4",
+          "t": 8.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 7,
+      "to_id": 8,
+      "subs": [
+        "@영감님 [cyan:뉴턴]이 누군지 알아?",
+        "@첨리 올라가면 내려온다던 분?"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "머리에 [red:사과] 맞은 얘기를 꺼내자",
+      "broll_t": 44.25,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/47542.mp4",
+          "t": 3.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 22,
+      "to_id": 23,
+      "subs": [
+        "@손님 [red:그런 일] 없었어요",
+        "@손님 [orange:떨어지는 걸] 봤을 뿐이죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 4
+    },
+    {
+      "type": "narration",
+      "text": "안쪽엔 [cyan:뉴턴 장서표]가 붙어 있고",
+      "broll_t": 86.1,
+      "broll_id": 0,
+      "sfx": "swell/265_딩 다음 페이지 넘기기"
+    },
+    {
+      "type": "narration",
+      "text": "접힌 귀퉁이도 [orange:뉴턴의 버릇]이래요",
+      "broll_t": 101.7,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전",
+      "ext": [
+        {
+          "file": "ext/45772.mp4",
+          "t": 2.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 44,
+      "to_id": 44,
+      "subs": [
+        "@영감님 진짜면 [green:부르는 게 값]!"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 9
+    },
+    {
+      "type": "narration",
+      "text": "결국 [cyan:고서 전문가]를 불렀는데",
+      "broll_t": 151.1,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "narration",
+      "text": "근데 표지는 [red:나중에 고친 것]이래요",
+      "broll_t": 194.85,
+      "broll_id": 0,
+      "sfx": "question/103_띠요용(바운스)"
+    },
+    {
+      "type": "narration",
+      "text": "진짜 뉴턴 책이냐고 묻자",
+      "broll_t": 217.95,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 85,
+      "to_id": 85,
+      "subs": [
+        "{big} @전문가 [green:뉴턴 책] 맞아요"
+      ],
+      "sfx": "success/379_Correct",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 92,
+      "to_id": 92,
+      "subs": [
+        "@영감님 그래서 [cyan:얼마]짜리요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "감정가는 무려 [big:yellow:2,800만원]",
+      "broll_t": 239.65,
+      "broll_id": 0,
+      "sfx": "cash/467_코인4"
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 103,
+      "subs": [
+        "@영감님 그래서 얼마 받고 싶어?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 104,
+      "to_id": 104,
+      "subs": [
+        "{big} @손님 [yellow:2,100만원]?"
+      ],
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 105,
+      "to_id": 105,
+      "subs": [
+        "@영감님 [red:어림도 없지]!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "영감님이 부른 값은 고작 [red:700만원]",
+      "broll_t": 269.2,
+      "broll_id": 0,
+      "sfx": "cash/201_코인5"
+    },
+    {
+      "type": "clip",
+      "from_id": 108,
+      "to_id": 108,
+      "subs": [
+        "@손님 [yellow:1,400만원]은 안 돼요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 109,
+      "to_id": 109,
+      "subs": [
+        "@영감님 [yellow:700만원]이 딱이야"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "손님이 [yellow:980만원]을 부르자",
+      "broll_t": 285.45,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "clip",
+      "from_id": 111,
+      "to_id": 111,
+      "subs": [
+        "@영감님 [yellow:840만원]에 하지"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 112,
+      "to_id": 112,
+      "subs": [
+        "@손님 [red:980만원] 밑으론 안 돼요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 113,
+      "to_id": 114,
+      "subs": [
+        "@영감님 그 돈 다 주면",
+        "@영감님 [red:저녁값]도 안 남아"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 115,
+      "to_id": 115,
+      "subs": [
+        "@손님 주시면 [green:저녁 살게요]!"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 116,
+      "to_id": 116,
+      "subs": [
+        "@영감님 [green:그거 좋지]!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [big:green:980만원]에 거래",
+      "broll_t": 313.05,
+      "broll_id": 0,
+      "sfx": "success/341_짜잔_금관악기"
+    },
+    {
+      "type": "narration",
+      "text": "감정가보다 [red:1,820만원]이나 싸게 판 손님",
+      "broll_t": 122.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "그래도 [green:좋은 값]이라며 만족했대요",
+      "broll_t": 1.85,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 264.43,
+      "to": 266.37,
+      "cx": 0.34,
+      "cy": 0.35,
+      "h": 0.75
+    },
+    {
+      "from": 40.47,
+      "to": 44.17,
+      "cx": 0.58,
+      "cy": 0.5,
+      "h": 1.0
+    }
+  ]
+}

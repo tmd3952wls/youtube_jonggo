@@ -1,0 +1,29 @@
+{
+ "text": "진짜 뉴턴 책이냐고 묻자",
+ "words": [
+  {
+   "word": "진짜",
+   "start": 0.041,
+   "end": 0.284,
+   "aligned": true
+  },
+  {
+   "word": "뉴턴",
+   "start": 0.325,
+   "end": 0.568,
+   "aligned": true
+  },
+  {
+   "word": "책이냐고",
+   "start": 0.649,
+   "end": 1.035,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 1.096,
+   "end": 1.278,
+   "aligned": true
+  }
+ ]
+}

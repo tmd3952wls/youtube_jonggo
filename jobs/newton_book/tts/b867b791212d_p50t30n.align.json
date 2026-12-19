@@ -1,0 +1,35 @@
+{
+ "text": "영감님이 부른 값은 고작 700만원",
+ "words": [
+  {
+   "word": "영감님이",
+   "start": 0.04,
+   "end": 0.582,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 0.663,
+   "end": 0.824,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 0.884,
+   "end": 1.145,
+   "aligned": true
+  },
+  {
+   "word": "고작",
+   "start": 1.245,
+   "end": 1.486,
+   "aligned": true
+  },
+  {
+   "word": "700만원",
+   "start": 1.607,
+   "end": 2.029,
+   "aligned": true
+  }
+ ]
+}

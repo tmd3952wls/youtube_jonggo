@@ -1,0 +1,23 @@
+{
+ "text": "결국 980만원에 거래",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.264,
+   "aligned": true
+  },
+  {
+   "word": "980만원에",
+   "start": 0.346,
+   "end": 1.179,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.24,
+   "end": 1.362,
+   "aligned": true
+  }
+ ]
+}

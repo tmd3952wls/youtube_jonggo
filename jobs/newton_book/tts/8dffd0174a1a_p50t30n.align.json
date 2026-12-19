@@ -1,0 +1,23 @@
+{
+ "text": "감정가는 무려 2,800만원",
+ "words": [
+  {
+   "word": "감정가는",
+   "start": 0.04,
+   "end": 0.506,
+   "aligned": true
+  },
+  {
+   "word": "무려",
+   "start": 0.587,
+   "end": 0.728,
+   "aligned": true
+  },
+  {
+   "word": "2,800만원",
+   "start": 0.769,
+   "end": 1.518,
+   "aligned": true
+  }
+ ]
+}

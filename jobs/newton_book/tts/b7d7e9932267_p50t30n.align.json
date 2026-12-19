@@ -1,0 +1,35 @@
+{
+ "text": "머리에 사과 맞은 얘기를 꺼내자",
+ "words": [
+  {
+   "word": "머리에",
+   "start": 0.061,
+   "end": 0.324,
+   "aligned": true
+  },
+  {
+   "word": "사과",
+   "start": 0.425,
+   "end": 0.607,
+   "aligned": true
+  },
+  {
+   "word": "맞은",
+   "start": 0.668,
+   "end": 0.87,
+   "aligned": true
+  },
+  {
+   "word": "얘기를",
+   "start": 0.931,
+   "end": 1.214,
+   "aligned": true
+  },
+  {
+   "word": "꺼내자",
+   "start": 1.295,
+   "end": 1.74,
+   "aligned": true
+  }
+ ]
+}

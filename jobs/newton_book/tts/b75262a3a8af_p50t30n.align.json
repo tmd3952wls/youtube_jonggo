@@ -1,0 +1,29 @@
+{
+ "text": "그래도 좋은 값이라며 만족했대요",
+ "words": [
+  {
+   "word": "그래도",
+   "start": 0.02,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "좋은",
+   "start": 0.343,
+   "end": 0.544,
+   "aligned": true
+  },
+  {
+   "word": "값이라며",
+   "start": 0.605,
+   "end": 1.088,
+   "aligned": true
+  },
+  {
+   "word": "만족했대요",
+   "start": 1.128,
+   "end": 1.894,
+   "aligned": true
+  }
+ ]
+}

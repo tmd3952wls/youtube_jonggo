@@ -1,0 +1,100 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,카페24 아네모네,128,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,525,1
+Style: Narr,카페24 아네모네,88,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,1,2,40,40,525,1
+Style: Dial,카페24 아네모네,84,&H001AE8FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,1,2,40,40,525,1
+Style: Tag,카페24 아네모네,70,&H00FFE035,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,7,0,7,40,40,525,1
+Style: Credit,카페24 아네모네,30,&H009A9A9A,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,525,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:50.80,Title,,0,0,0,,{\pos(540,197)\fs128\c&H001AE8FF\3c&H001AE8FF\bord0\shad3\4c&H000000&\4a&H40&}뽁뽁이에 싸여 있던
+Dialogue: 1,0:00:00.00,0:00:50.80,Title,,0,0,0,,{\pos(540,336)\fs125\c&H00FFFFFF\3c&H00FFFFFF\bord0\shad3\4c&H000000&\4a&H40&}뉴턴 책의 충격 감정가
+Dialogue: 20,0:00:00.00,0:00:50.80,Credit,,0,0,0,,{\an8\pos(540,1507)\fs40\1c&HFFFFFF&\alpha&HB3&\bord0\shad0\blur0.5}1분냠냠
+Dialogue: 3,0:00:00.00,0:00:00.96,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}뽁뽁이에 싸여 있던
+Dialogue: 5,0:00:00.00,0:00:00.96,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}뽁뽁이에 싸여 있던
+Dialogue: 3,0:00:00.96,0:00:02.17,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}책이 {\1c&H000000&\fs98}2,800만원{\1c&H000000&\fs76}?
+Dialogue: 5,0:00:00.96,0:00:02.17,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}책이 {\1c&H23FF2C&\fs98}2,800만원{\1c&HFFFFFF&\fs76}?
+Dialogue: 3,0:00:02.17,0:00:03.38,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}한 남자가 {\1c&H000000&\fs76}아이작 뉴턴
+Dialogue: 5,0:00:02.17,0:00:03.38,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}한 남자가 {\1c&HFFF23D&\fs76}아이작 뉴턴
+Dialogue: 3,0:00:03.38,0:00:04.53,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}책이라며 가져왔는데
+Dialogue: 5,0:00:03.38,0:00:04.53,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}책이라며 가져왔는데
+Dialogue: 3,0:00:04.53,0:00:06.54,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}뉴턴{\1c&H000000&\fs76}이 누군지 알아?
+Dialogue: 5,0:00:04.53,0:00:06.54,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFF23D&\fs76}뉴턴{\1c&HFFFFFF&\fs76}이 누군지 알아?
+Dialogue: 3,0:00:06.54,0:00:08.57,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}올라가면 내려온다던 분?
+Dialogue: 5,0:00:06.54,0:00:08.57,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}올라가면 내려온다던 분?
+Dialogue: 3,0:00:08.57,0:00:09.45,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}머리에 {\1c&H000000&\fs76}사과{\1c&H000000&\fs76} 맞은
+Dialogue: 5,0:00:08.57,0:00:09.45,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}머리에 {\1c&H4E3BFF&\fs76}사과{\1c&HFFFFFF&\fs76} 맞은
+Dialogue: 3,0:00:09.45,0:00:10.30,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}얘기를 꺼내자
+Dialogue: 5,0:00:09.45,0:00:10.30,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}얘기를 꺼내자
+Dialogue: 3,0:00:10.30,0:00:11.16,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}그런 일{\1c&H000000&\fs76} 없었어요
+Dialogue: 5,0:00:10.30,0:00:11.16,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H4E3BFF&\fs76}그런 일{\1c&HFFFFFF&\fs76} 없었어요
+Dialogue: 3,0:00:11.16,0:00:12.67,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}떨어지는 걸{\1c&H000000&\fs76} 봤을 뿐이죠
+Dialogue: 5,0:00:11.16,0:00:12.67,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H2BA6FF&\fs76}떨어지는 걸{\1c&HFFFFFF&\fs76} 봤을 뿐이죠
+Dialogue: 3,0:00:12.67,0:00:14.47,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}안쪽엔 {\1c&H000000&\fs76}뉴턴\N{\1c&H000000&\fs76}장서표{\1c&H000000&\fs76}가 붙어 있고
+Dialogue: 5,0:00:12.67,0:00:14.47,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}안쪽엔 {\1c&HFFF23D&\fs76}뉴턴\N{\1c&HFFF23D&\fs76}장서표{\1c&HFFFFFF&\fs76}가 붙어 있고
+Dialogue: 3,0:00:14.47,0:00:15.30,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}접힌 귀퉁이도
+Dialogue: 5,0:00:14.47,0:00:15.30,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}접힌 귀퉁이도
+Dialogue: 3,0:00:15.30,0:00:16.40,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}뉴턴의 버릇{\1c&H000000&\fs76}이래요
+Dialogue: 5,0:00:15.30,0:00:16.40,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H2BA6FF&\fs76}뉴턴의 버릇{\1c&HFFFFFF&\fs76}이래요
+Dialogue: 3,0:00:16.40,0:00:17.47,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}진짜면 {\1c&H000000&\fs76}부르는 게 값{\1c&H000000&\fs76}!
+Dialogue: 5,0:00:16.40,0:00:17.47,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}진짜면 {\1c&H1AE1FF&\fs76}부르는 게 값{\1c&HFFFFFF&\fs76}!
+Dialogue: 3,0:00:17.47,0:00:19.33,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}결국 {\1c&H000000&\fs76}고서\N{\1c&H000000&\fs76}전문가{\1c&H000000&\fs76}를 불렀는데
+Dialogue: 5,0:00:17.47,0:00:19.33,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}결국 {\1c&HFFF23D&\fs76}고서\N{\1c&HFFF23D&\fs76}전문가{\1c&HFFFFFF&\fs76}를 불렀는데
+Dialogue: 3,0:00:19.33,0:00:20.37,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}근데 표지는 {\1c&H000000&\fs76}나중에
+Dialogue: 5,0:00:19.33,0:00:20.37,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}근데 표지는 {\1c&H4E3BFF&\fs76}나중에
+Dialogue: 3,0:00:20.37,0:00:21.13,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}고친 것{\1c&H000000&\fs76}이래요
+Dialogue: 5,0:00:20.37,0:00:21.13,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H4E3BFF&\fs76}고친 것{\1c&HFFFFFF&\fs76}이래요
+Dialogue: 3,0:00:21.13,0:00:22.57,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}진짜 뉴턴 책이냐고 묻자
+Dialogue: 5,0:00:21.13,0:00:22.57,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}진짜 뉴턴 책이냐고 묻자
+Dialogue: 3,0:00:22.57,0:00:24.10,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs98}뉴턴 책{\1c&H000000&\fs98} 맞아요
+Dialogue: 5,0:00:22.57,0:00:24.10,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H1AE1FF&\fs98}뉴턴 책{\1c&HFFFFFF&\fs98} 맞아요
+Dialogue: 3,0:00:24.10,0:00:26.13,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}그래서 {\1c&H000000&\fs76}얼마{\1c&H000000&\fs76}짜리요?
+Dialogue: 5,0:00:24.10,0:00:26.13,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}그래서 {\1c&HFFF23D&\fs76}얼마{\1c&HFFFFFF&\fs76}짜리요?
+Dialogue: 3,0:00:26.13,0:00:26.85,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}감정가는 무려
+Dialogue: 5,0:00:26.13,0:00:26.85,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}감정가는 무려
+Dialogue: 3,0:00:26.85,0:00:27.77,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs98}2,800만원
+Dialogue: 5,0:00:26.85,0:00:27.77,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs98}2,800만원
+Dialogue: 3,0:00:27.77,0:00:29.50,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}그래서 얼마 받고 싶어?
+Dialogue: 5,0:00:27.77,0:00:29.50,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}그래서 얼마 받고 싶어?
+Dialogue: 3,0:00:29.50,0:00:30.53,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs98}2,100만원{\1c&H000000&\fs98}?
+Dialogue: 5,0:00:29.50,0:00:30.53,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs98}2,100만원{\1c&HFFFFFF&\fs98}?
+Dialogue: 3,0:00:30.53,0:00:31.30,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}어림도 없지{\1c&H000000&\fs76}!
+Dialogue: 5,0:00:30.53,0:00:31.30,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H4E3BFF&\fs76}어림도 없지{\1c&HFFFFFF&\fs76}!
+Dialogue: 3,0:00:31.30,0:00:32.13,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}영감님이 부른
+Dialogue: 5,0:00:31.30,0:00:32.13,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}영감님이 부른
+Dialogue: 3,0:00:32.13,0:00:33.50,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}값은 고작 {\1c&H000000&\fs76}700만원
+Dialogue: 5,0:00:32.13,0:00:33.50,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}값은 고작 {\1c&H23FF2C&\fs76}700만원
+Dialogue: 3,0:00:33.50,0:00:34.30,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}1,400만원{\1c&H000000&\fs76}은 안 돼요?
+Dialogue: 5,0:00:33.50,0:00:34.30,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}1,400만원{\1c&HFFFFFF&\fs76}은 안 돼요?
+Dialogue: 3,0:00:34.30,0:00:35.80,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}700만원{\1c&H000000&\fs76}이 딱이야
+Dialogue: 5,0:00:34.30,0:00:35.80,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}700만원{\1c&HFFFFFF&\fs76}이 딱이야
+Dialogue: 3,0:00:35.80,0:00:37.43,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}손님이\N{\1c&H000000&\fs76}980만원{\1c&H000000&\fs76}을 부르자
+Dialogue: 5,0:00:35.80,0:00:37.43,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}손님이\N{\1c&H23FF2C&\fs76}980만원{\1c&HFFFFFF&\fs76}을 부르자
+Dialogue: 3,0:00:37.43,0:00:38.33,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}840만원{\1c&H000000&\fs76}에 하지
+Dialogue: 5,0:00:37.43,0:00:38.33,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}840만원{\1c&HFFFFFF&\fs76}에 하지
+Dialogue: 3,0:00:38.33,0:00:39.70,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}980만원{\1c&H000000&\fs76} 밑으론 안 돼요
+Dialogue: 5,0:00:38.33,0:00:39.70,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H23FF2C&\fs76}980만원{\1c&HFFFFFF&\fs76} 밑으론 안 돼요
+Dialogue: 3,0:00:39.70,0:00:40.41,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}그 돈 다 주면
+Dialogue: 5,0:00:39.70,0:00:40.41,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}그 돈 다 주면
+Dialogue: 3,0:00:40.41,0:00:42.17,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}저녁값{\1c&H000000&\fs76}도 안 남아
+Dialogue: 5,0:00:40.41,0:00:42.17,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H4E3BFF&\fs76}저녁값{\1c&HFFFFFF&\fs76}도 안 남아
+Dialogue: 3,0:00:42.17,0:00:43.70,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}주시면 {\1c&H000000&\fs76}저녁 살게요{\1c&H000000&\fs76}!
+Dialogue: 5,0:00:42.17,0:00:43.70,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}주시면 {\1c&H1AE1FF&\fs76}저녁 살게요{\1c&HFFFFFF&\fs76}!
+Dialogue: 3,0:00:43.70,0:00:44.70,Dial,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}그거 좋지{\1c&H000000&\fs76}!
+Dialogue: 5,0:00:43.70,0:00:44.70,Dial,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&H1AE1FF&\fs76}그거 좋지{\1c&HFFFFFF&\fs76}!
+Dialogue: 3,0:00:44.70,0:00:46.20,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}결국 {\1c&H000000&\fs98}980만원{\1c&H000000&\fs76}에 거래
+Dialogue: 5,0:00:44.70,0:00:46.20,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\fscx86\fscy86\t(0,115,\fscx106\fscy106)\t(115,200,\fscx100\fscy100)\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}결국 {\1c&H23FF2C&\fs98}980만원{\1c&HFFFFFF&\fs76}에 거래
+Dialogue: 3,0:00:46.20,0:00:47.90,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}감정가보다\N{\1c&H000000&\fs76}1,820만원{\1c&H000000&\fs76}이나
+Dialogue: 5,0:00:46.20,0:00:47.90,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}감정가보다\N{\1c&H23FF2C&\fs76}1,820만원{\1c&HFFFFFF&\fs76}이나
+Dialogue: 3,0:00:47.90,0:00:48.70,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}싸게 판 손님
+Dialogue: 5,0:00:47.90,0:00:48.70,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}싸게 판 손님
+Dialogue: 3,0:00:48.70,0:00:50.80,Narr,,0,0,0,,{\an2\pos(544,1439)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H50&\blur6.0\t(0,70,\alpha&H1A&\blur5)}{\1c&H000000&\fs76}그래도 {\1c&H000000&\fs76}좋은\N{\1c&H000000&\fs76}값{\1c&H000000&\fs76}이라며 만족했대요
+Dialogue: 5,0:00:48.70,0:00:50.80,Narr,,0,0,0,,{\an2\pos(540,1435)\fnBM JUA\b0\bord3.0\3c&H000000&\shad0\alpha&H28&\blur6.0\t(0,70,\alpha&H00&\blur0.4)}{\1c&HFFFFFF&\fs76}그래도 {\1c&H1AE1FF&\fs76}좋은\N{\1c&H1AE1FF&\fs76}값{\1c&HFFFFFF&\fs76}이라며 만족했대요

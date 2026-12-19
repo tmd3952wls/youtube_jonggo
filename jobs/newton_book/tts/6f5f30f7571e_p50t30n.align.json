@@ -1,0 +1,29 @@
+{
+ "text": "접힌 귀퉁이도 뉴턴의 버릇이래요",
+ "words": [
+  {
+   "word": "접힌",
+   "start": 0.04,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "귀퉁이도",
+   "start": 0.342,
+   "end": 0.785,
+   "aligned": true
+  },
+  {
+   "word": "뉴턴의",
+   "start": 0.886,
+   "end": 1.208,
+   "aligned": true
+  },
+  {
+   "word": "버릇이래요",
+   "start": 1.288,
+   "end": 1.932,
+   "aligned": true
+  }
+ ]
+}

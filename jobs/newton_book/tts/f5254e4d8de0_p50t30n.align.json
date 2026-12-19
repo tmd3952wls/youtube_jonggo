@@ -1,0 +1,35 @@
+{
+ "text": "뽁뽁이에 싸여 있던 책이 2,800만원?",
+ "words": [
+  {
+   "word": "뽁뽁이에",
+   "start": 0.02,
+   "end": 0.383,
+   "aligned": true
+  },
+  {
+   "word": "싸여",
+   "start": 0.504,
+   "end": 0.645,
+   "aligned": true
+  },
+  {
+   "word": "있던",
+   "start": 0.705,
+   "end": 0.907,
+   "aligned": true
+  },
+  {
+   "word": "책이",
+   "start": 1.007,
+   "end": 1.43,
+   "aligned": true
+  },
+  {
+   "word": "2,800만원?",
+   "start": 1.45,
+   "end": 2.176,
+   "aligned": true
+  }
+ ]
+}

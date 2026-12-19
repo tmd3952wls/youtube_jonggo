@@ -1,0 +1,35 @@
+{
+ "text": "감정가보다 1,820만원이나 싸게 판 손님",
+ "words": [
+  {
+   "word": "감정가보다",
+   "start": 0.04,
+   "end": 0.562,
+   "aligned": true
+  },
+  {
+   "word": "1,820만원이나",
+   "start": 0.643,
+   "end": 1.647,
+   "aligned": true
+  },
+  {
+   "word": "싸게",
+   "start": 1.747,
+   "end": 1.908,
+   "aligned": true
+  },
+  {
+   "word": "판",
+   "start": 1.988,
+   "end": 2.049,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 2.169,
+   "end": 2.35,
+   "aligned": true
+  }
+ ]
+}

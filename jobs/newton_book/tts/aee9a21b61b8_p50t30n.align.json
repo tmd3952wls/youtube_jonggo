@@ -1,0 +1,41 @@
+{
+ "text": "한 남자가 아이작 뉴턴 책이라며 가져왔는데",
+ "words": [
+  {
+   "word": "한",
+   "start": 0.02,
+   "end": 0.121,
+   "aligned": true
+  },
+  {
+   "word": "남자가",
+   "start": 0.181,
+   "end": 0.503,
+   "aligned": true
+  },
+  {
+   "word": "아이작",
+   "start": 0.583,
+   "end": 0.885,
+   "aligned": true
+  },
+  {
+   "word": "뉴턴",
+   "start": 0.946,
+   "end": 1.187,
+   "aligned": true
+  },
+  {
+   "word": "책이라며",
+   "start": 1.267,
+   "end": 1.63,
+   "aligned": true
+  },
+  {
+   "word": "가져왔는데",
+   "start": 1.69,
+   "end": 2.233,
+   "aligned": true
+  }
+ ]
+}

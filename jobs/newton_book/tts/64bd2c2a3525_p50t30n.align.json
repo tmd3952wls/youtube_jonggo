@@ -1,0 +1,23 @@
+{
+ "text": "손님이 980만원을 부르자",
+ "words": [
+  {
+   "word": "손님이",
+   "start": 0.04,
+   "end": 0.324,
+   "aligned": true
+  },
+  {
+   "word": "980만원을",
+   "start": 0.385,
+   "end": 1.194,
+   "aligned": true
+  },
+  {
+   "word": "부르자",
+   "start": 1.275,
+   "end": 1.518,
+   "aligned": true
+  }
+ ]
+}

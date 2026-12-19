@@ -1,0 +1,35 @@
+{
+ "text": "근데 표지는 나중에 고친 것이래요",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.241,
+   "aligned": true
+  },
+  {
+   "word": "표지는",
+   "start": 0.341,
+   "end": 0.642,
+   "aligned": true
+  },
+  {
+   "word": "나중에",
+   "start": 0.722,
+   "end": 1.024,
+   "aligned": true
+  },
+  {
+   "word": "고친",
+   "start": 1.084,
+   "end": 1.305,
+   "aligned": true
+  },
+  {
+   "word": "것이래요",
+   "start": 1.365,
+   "end": 1.806,
+   "aligned": true
+  }
+ ]
+}
