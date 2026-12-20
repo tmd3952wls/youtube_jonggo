@@ -1,0 +1,29 @@
+{
+ "text": "감정사는 무려 200% 확신",
+ "words": [
+  {
+   "word": "감정사는",
+   "start": 0.04,
+   "end": 0.605,
+   "aligned": true
+  },
+  {
+   "word": "무려",
+   "start": 0.706,
+   "end": 0.867,
+   "aligned": true
+  },
+  {
+   "word": "200%",
+   "start": 0.887,
+   "end": 1.19,
+   "aligned": true
+  },
+  {
+   "word": "확신",
+   "start": 1.27,
+   "end": 1.411,
+   "aligned": true
+  }
+ ]
+}

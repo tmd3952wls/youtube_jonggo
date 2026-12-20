@@ -1,0 +1,29 @@
+{
+ "text": "진짜 모네면 70억원짜리 그림?",
+ "words": [
+  {
+   "word": "진짜",
+   "start": 0.061,
+   "end": 0.364,
+   "aligned": true
+  },
+  {
+   "word": "모네면",
+   "start": 0.425,
+   "end": 0.728,
+   "aligned": true
+  },
+  {
+   "word": "70억원짜리",
+   "start": 1.072,
+   "end": 1.537,
+   "aligned": true
+  },
+  {
+   "word": "그림?",
+   "start": 1.598,
+   "end": 1.841,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "150년 된 그림에 금이 하나도 없대요",
+ "words": [
+  {
+   "word": "150년",
+   "start": 0.282,
+   "end": 0.504,
+   "aligned": true
+  },
+  {
+   "word": "된",
+   "start": 0.585,
+   "end": 0.666,
+   "aligned": true
+  },
+  {
+   "word": "그림에",
+   "start": 0.767,
+   "end": 1.029,
+   "aligned": true
+  },
+  {
+   "word": "금이",
+   "start": 1.109,
+   "end": 1.271,
+   "aligned": true
+  },
+  {
+   "word": "하나도",
+   "start": 1.351,
+   "end": 1.614,
+   "aligned": true
+  },
+  {
+   "word": "없대요",
+   "start": 1.654,
+   "end": 2.017,
+   "aligned": true
+  }
+ ]
+}

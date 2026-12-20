@@ -1,0 +1,200 @@
+[
+  {
+    "text": "진짜 모네면",
+    "start": 0.0,
+    "end": 1.022,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.833
+  },
+  {
+    "text": "70억원짜리 그림?",
+    "start": 1.022,
+    "end": 1.841,
+    "method": "whisperx",
+    "prop_start": 0.381,
+    "seg_start": 0.0,
+    "seg_end": 1.833
+  },
+  {
+    "text": "돈 빌려 간 의사가",
+    "start": 7.767,
+    "end": 8.746,
+    "method": "whisperx",
+    "prop_start": 7.767,
+    "seg_start": 7.767,
+    "seg_end": 9.667
+  },
+  {
+    "text": "맡긴 담보인데",
+    "start": 8.746,
+    "end": 9.667,
+    "method": "whisperx",
+    "prop_start": 9.11,
+    "seg_start": 7.767,
+    "seg_end": 9.667
+  },
+  {
+    "text": "의사가 세상을",
+    "start": 9.667,
+    "end": 10.386,
+    "method": "whisperx",
+    "prop_start": 9.667,
+    "seg_start": 9.667,
+    "seg_end": 11.433
+  },
+  {
+    "text": "떠나 팔러 왔대요",
+    "start": 10.386,
+    "end": 11.433,
+    "method": "whisperx",
+    "prop_start": 10.628,
+    "seg_start": 9.667,
+    "seg_end": 11.433
+  },
+  {
+    "text": "서류엔 모네",
+    "start": 13.1,
+    "end": 13.835,
+    "method": "whisperx",
+    "prop_start": 13.1,
+    "seg_start": 13.1,
+    "seg_end": 15.133
+  },
+  {
+    "text": "초기작이라 적혀 있었죠",
+    "start": 13.835,
+    "end": 15.133,
+    "method": "whisperx",
+    "prop_start": 14.076,
+    "seg_start": 13.1,
+    "seg_end": 15.133
+  },
+  {
+    "text": "릭이 미술 감정사를 불렀는데",
+    "start": 16.867,
+    "end": 18.6,
+    "method": "whisperx",
+    "prop_start": 16.867,
+    "seg_start": 16.867,
+    "seg_end": 18.6
+  },
+  {
+    "text": "근데 붓 자국이 너무 얇고",
+    "start": 26.067,
+    "end": 27.533,
+    "method": "whisperx",
+    "prop_start": 26.067,
+    "seg_start": 26.067,
+    "seg_end": 27.533
+  },
+  {
+    "text": "모네 특유의 화려한 색도 없대요",
+    "start": 27.533,
+    "end": 29.409,
+    "method": "whisperx",
+    "prop_start": 27.533,
+    "seg_start": 27.533,
+    "seg_end": 29.4
+  },
+  {
+    "text": "결국 두 번째 감정사까지 왔는데",
+    "start": 29.4,
+    "end": 31.367,
+    "method": "whisperx",
+    "prop_start": 29.4,
+    "seg_start": 29.4,
+    "seg_end": 31.367
+  },
+  {
+    "text": "150년 된 그림에",
+    "start": 31.367,
+    "end": 32.426,
+    "method": "whisperx",
+    "prop_start": 31.367,
+    "seg_start": 31.367,
+    "seg_end": 33.4
+  },
+  {
+    "text": "금이 하나도 없대요",
+    "start": 32.426,
+    "end": 33.4,
+    "method": "whisperx",
+    "prop_start": 32.142,
+    "seg_start": 31.367,
+    "seg_end": 33.4
+  },
+  {
+    "text": "감정사는 무려",
+    "start": 37.767,
+    "end": 38.604,
+    "method": "whisperx",
+    "prop_start": 37.767,
+    "seg_start": 37.767,
+    "seg_end": 39.767
+  },
+  {
+    "text": "200% 확신",
+    "start": 38.604,
+    "end": 39.767,
+    "method": "whisperx",
+    "prop_start": 38.349,
+    "seg_start": 37.767,
+    "seg_end": 39.767
+  },
+  {
+    "text": "결국 가짜",
+    "start": 43.167,
+    "end": 43.804,
+    "method": "whisperx",
+    "prop_start": 43.167,
+    "seg_start": 43.167,
+    "seg_end": 44.933
+  },
+  {
+    "text": "판정, 거래 불발",
+    "start": 43.804,
+    "end": 44.933,
+    "method": "whisperx",
+    "prop_start": 44.278,
+    "seg_start": 43.167,
+    "seg_end": 44.933
+  },
+  {
+    "text": "이 그림, 1997년엔",
+    "start": 44.933,
+    "end": 46.369,
+    "method": "whisperx",
+    "prop_start": 44.933,
+    "seg_start": 44.933,
+    "seg_end": 47.4
+  },
+  {
+    "text": "미술관에 걸렸고",
+    "start": 46.369,
+    "end": 47.4,
+    "method": "whisperx",
+    "prop_start": 46.031,
+    "seg_start": 44.933,
+    "seg_end": 47.4
+  },
+  {
+    "text": "보험가도",
+    "start": 47.4,
+    "end": 48.278,
+    "method": "whisperx",
+    "prop_start": 47.4,
+    "seg_start": 47.4,
+    "seg_end": 49.767
+  },
+  {
+    "text": "29억4천만원이었대요",
+    "start": 48.278,
+    "end": 49.767,
+    "method": "whisperx",
+    "prop_start": 47.807,
+    "seg_start": 47.4,
+    "seg_end": 49.767
+  }
+]

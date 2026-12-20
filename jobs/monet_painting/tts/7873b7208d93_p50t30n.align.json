@@ -1,0 +1,29 @@
+{
+ "text": "릭이 미술 감정사를 불렀는데",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.061,
+   "end": 0.222,
+   "aligned": true
+  },
+  {
+   "word": "미술",
+   "start": 0.263,
+   "end": 0.485,
+   "aligned": true
+  },
+  {
+   "word": "감정사를",
+   "start": 0.546,
+   "end": 1.051,
+   "aligned": true
+  },
+  {
+   "word": "불렀는데",
+   "start": 1.131,
+   "end": 1.556,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "결국 두 번째 감정사까지 왔는데",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.243,
+   "aligned": true
+  },
+  {
+   "word": "두",
+   "start": 0.323,
+   "end": 0.384,
+   "aligned": true
+  },
+  {
+   "word": "번째",
+   "start": 0.445,
+   "end": 0.647,
+   "aligned": true
+  },
+  {
+   "word": "감정사까지",
+   "start": 0.707,
+   "end": 1.374,
+   "aligned": true
+  },
+  {
+   "word": "왔는데",
+   "start": 1.435,
+   "end": 1.758,
+   "aligned": true
+  }
+ ]
+}

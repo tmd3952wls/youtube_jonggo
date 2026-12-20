@@ -1,0 +1,41 @@
+{
+ "text": "돈 빌려 간 의사가 맡긴 담보인데",
+ "words": [
+  {
+   "word": "돈",
+   "start": 0.02,
+   "end": 0.141,
+   "aligned": true
+  },
+  {
+   "word": "빌려",
+   "start": 0.242,
+   "end": 0.403,
+   "aligned": true
+  },
+  {
+   "word": "간",
+   "start": 0.525,
+   "end": 0.625,
+   "aligned": true
+  },
+  {
+   "word": "의사가",
+   "start": 0.686,
+   "end": 0.989,
+   "aligned": true
+  },
+  {
+   "word": "맡긴",
+   "start": 1.029,
+   "end": 1.291,
+   "aligned": true
+  },
+  {
+   "word": "담보인데",
+   "start": 1.352,
+   "end": 1.715,
+   "aligned": true
+  }
+ ]
+}

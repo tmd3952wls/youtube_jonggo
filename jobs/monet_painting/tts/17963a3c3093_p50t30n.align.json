@@ -1,0 +1,35 @@
+{
+ "text": "근데 붓 자국이 너무 얇고",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "붓",
+   "start": 0.323,
+   "end": 0.343,
+   "aligned": true
+  },
+  {
+   "word": "자국이",
+   "start": 0.485,
+   "end": 0.767,
+   "aligned": true
+  },
+  {
+   "word": "너무",
+   "start": 0.828,
+   "end": 1.009,
+   "aligned": true
+  },
+  {
+   "word": "얇고",
+   "start": 1.07,
+   "end": 1.292,
+   "aligned": true
+  }
+ ]
+}

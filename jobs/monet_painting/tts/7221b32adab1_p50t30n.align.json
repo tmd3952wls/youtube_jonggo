@@ -1,0 +1,35 @@
+{
+ "text": "모네 특유의 화려한 색도 없대요",
+ "words": [
+  {
+   "word": "모네",
+   "start": 0.04,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "특유의",
+   "start": 0.343,
+   "end": 0.666,
+   "aligned": true
+  },
+  {
+   "word": "화려한",
+   "start": 0.746,
+   "end": 1.049,
+   "aligned": true
+  },
+  {
+   "word": "색도",
+   "start": 1.15,
+   "end": 1.392,
+   "aligned": true
+  },
+  {
+   "word": "없대요",
+   "start": 1.432,
+   "end": 1.876,
+   "aligned": true
+  }
+ ]
+}

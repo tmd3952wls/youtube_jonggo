@@ -1,0 +1,318 @@
+{
+  "title_lines": [
+    {
+      "text": "진짜면 70억원짜리",
+      "color": "yellow"
+    },
+    {
+      "text": "모네 그림의 충격 감정",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "대출 담보로 받은 모네 그림, 진짜면 70억원?",
+    "description": "돈 빌려 간 의사가 남기고 간 그림이 클로드 모네 진품이라면? 진짜면 70억원짜리라는 그림, 감정사 두 명의 판정은? #전당포사나이들 #모네 #명화 #감정 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "모네",
+      "클로드모네",
+      "명화",
+      "그림감정",
+      "인상파",
+      "릭해리슨",
+      "감정가",
+      "가짜"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "진짜 모네면 [big:yellow:70억원]짜리 그림?",
+      "broll_t": 44.8,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 5,
+      "to_id": 5,
+      "subs": [
+        "@손님 [cyan:클로드 모네] 그림이에요"
+      ],
+      "sfx": "whoosh/190_훅",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 6,
+      "to_id": 7,
+      "subs": [
+        "@릭 이름이 [cyan:클로드 모네]예요?",
+        "@릭 아니면 [orange:진짜 그 모네]?"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 8,
+      "to_id": 8,
+      "subs": [
+        "@손님 [green:진짜 그 화가]요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "돈 빌려 간 [cyan:의사]가 맡긴 담보인데",
+      "broll_t": 20.0,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "narration",
+      "text": "의사가 [red:세상을 떠나] 팔러 왔대요",
+      "broll_t": 26.0,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 21,
+      "to_id": 21,
+      "subs": [
+        "{big} @손님 [yellow:28억~42억원]"
+      ],
+      "sfx": "ding/239_정답음_띠롱_띵동",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "서류엔 [cyan:모네 초기작]이라 적혀 있었죠",
+      "broll_t": 111.0,
+      "broll_id": 0,
+      "sfx": "swell/087_스르륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 65,
+      "to_id": 65,
+      "subs": [
+        "@릭 [yellow:역대 최고가] 물건일지도"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "릭이 [cyan:미술 감정사]를 불렀는데",
+      "broll_t": 183.0,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/49296.mp4",
+          "t": 2.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 95,
+      "to_id": 95,
+      "subs": [
+        "@감정사 [orange:전당포]에서 모네를 볼 줄이야"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 96,
+      "to_id": 97,
+      "subs": [
+        "@릭 우리 가게가 [red:격이 낮다]고요?",
+        ""
+      ],
+      "sfx": "question/103_띠요용(바운스)",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 98,
+      "to_id": 98,
+      "subs": [
+        "@감정사 [green:악의는 없어요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 149,
+      "to_id": 150,
+      "subs": [
+        "@감정사 진품이라면",
+        "{big} @감정사 [green:70억원]짜리"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false,
+      "skip_words": 5,
+      "drop_end_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "근데 [red:붓 자국이 너무 얇고]",
+      "broll_t": 257.0,
+      "broll_id": 0,
+      "sfx": "question/171_먼가 이상할때 띠용",
+      "ext": [
+        {
+          "file": "ext/40310.mp4",
+          "t": 3.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "모네 특유의 [orange:화려한 색]도 없대요",
+      "broll_t": 288.0,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "결국 [orange:두 번째 감정사]까지 왔는데",
+      "broll_t": 341.0,
+      "broll_id": 0,
+      "sfx": "whoosh/009_쉭",
+      "ext": [
+        {
+          "file": "ext/49292.mp4",
+          "t": 4.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "150년 된 그림에 [red:금이 하나도 없대요]",
+      "broll_t": 388.0,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전"
+    },
+    {
+      "type": "clip",
+      "from_id": 199,
+      "to_id": 199,
+      "subs": [
+        "{big} @감정사 [red:모네 작품 아님]"
+      ],
+      "sfx": "fail/572_Wrong",
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 200,
+      "to_id": 200,
+      "subs": [
+        "@손님 [orange:얼마나] 확신해요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "감정사는 무려 [big:red:200%] 확신",
+      "broll_t": 448.0,
+      "broll_id": 0,
+      "sfx": "surprise/375_Shocked4"
+    },
+    {
+      "type": "clip",
+      "from_id": 209,
+      "to_id": 209,
+      "subs": [
+        "@릭 너무 좋은 얘긴 [red:대개 가짜]죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 214,
+      "to_id": 214,
+      "subs": [
+        "@릭 가짜에 [red:수십억] 쓴 나보단 낫죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "결국 [big:red:가짜] 판정, 거래 불발",
+      "broll_t": 465.0,
+      "broll_id": 0,
+      "sfx": "fail/019_삐삑 (오답 -짧은)"
+    },
+    {
+      "type": "narration",
+      "text": "이 그림, 1997년엔 [cyan:미술관]에 걸렸고",
+      "broll_t": 120.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "보험가도 [red:29억4천만원]이었대요",
+      "broll_t": 117.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 44.6,
+      "to": 48.0,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 116.8,
+      "to": 119.5,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 302.6,
+      "to": 304.5,
+      "cx": 0.5,
+      "cy": 0.42,
+      "h": 0.75
+    },
+    {
+      "from": 440.1,
+      "to": 443.8,
+      "cx": 0.27,
+      "cy": 0.42,
+      "h": 0.78
+    }
+  ]
+}

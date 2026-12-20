@@ -1,0 +1,35 @@
+{
+ "text": "서류엔 모네 초기작이라 적혀 있었죠",
+ "words": [
+  {
+   "word": "서류엔",
+   "start": 0.081,
+   "end": 0.403,
+   "aligned": true
+  },
+  {
+   "word": "모네",
+   "start": 0.523,
+   "end": 0.705,
+   "aligned": true
+  },
+  {
+   "word": "초기작이라",
+   "start": 0.785,
+   "end": 1.288,
+   "aligned": true
+  },
+  {
+   "word": "적혀",
+   "start": 1.349,
+   "end": 1.57,
+   "aligned": true
+  },
+  {
+   "word": "있었죠",
+   "start": 1.61,
+   "end": 2.033,
+   "aligned": true
+  }
+ ]
+}

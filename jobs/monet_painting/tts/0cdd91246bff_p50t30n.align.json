@@ -1,0 +1,35 @@
+{
+ "text": "의사가 세상을 떠나 팔러 왔대요",
+ "words": [
+  {
+   "word": "의사가",
+   "start": 0.02,
+   "end": 0.304,
+   "aligned": true
+  },
+  {
+   "word": "세상을",
+   "start": 0.344,
+   "end": 0.688,
+   "aligned": true
+  },
+  {
+   "word": "떠나",
+   "start": 0.769,
+   "end": 0.952,
+   "aligned": true
+  },
+  {
+   "word": "팔러",
+   "start": 1.033,
+   "end": 1.255,
+   "aligned": true
+  },
+  {
+   "word": "왔대요",
+   "start": 1.296,
+   "end": 1.762,
+   "aligned": true
+  }
+ ]
+}
