@@ -1,0 +1,23 @@
+{
+ "text": "무기 전문가를 불렀더니",
+ "words": [
+  {
+   "word": "무기",
+   "start": 0.101,
+   "end": 0.324,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.364,
+   "end": 0.85,
+   "aligned": true
+  },
+  {
+   "word": "불렀더니",
+   "start": 0.931,
+   "end": 1.316,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "그래서 사격장에서 시험 발사!",
+ "words": [
+  {
+   "word": "그래서",
+   "start": 0.02,
+   "end": 0.303,
+   "aligned": true
+  },
+  {
+   "word": "사격장에서",
+   "start": 0.363,
+   "end": 0.948,
+   "aligned": true
+  },
+  {
+   "word": "시험",
+   "start": 1.049,
+   "end": 1.23,
+   "aligned": true
+  },
+  {
+   "word": "발사!",
+   "start": 1.311,
+   "end": 1.755,
+   "aligned": true
+  }
+ ]
+}

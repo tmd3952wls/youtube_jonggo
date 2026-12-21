@@ -1,0 +1,29 @@
+{
+ "text": "근데 나중엔 전문가 회사가",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "나중엔",
+   "start": 0.323,
+   "end": 0.666,
+   "aligned": true
+  },
+  {
+   "word": "전문가",
+   "start": 0.747,
+   "end": 1.13,
+   "aligned": true
+  },
+  {
+   "word": "회사가",
+   "start": 1.17,
+   "end": 1.554,
+   "aligned": true
+  }
+ ]
+}

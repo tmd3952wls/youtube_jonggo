@@ -1,0 +1,35 @@
+{
+ "text": "17세기 교도관이 쓰던 열쇠 총",
+ "words": [
+  {
+   "word": "17세기",
+   "start": 0.04,
+   "end": 0.482,
+   "aligned": true
+  },
+  {
+   "word": "교도관이",
+   "start": 0.562,
+   "end": 0.923,
+   "aligned": true
+  },
+  {
+   "word": "쓰던",
+   "start": 1.023,
+   "end": 1.204,
+   "aligned": true
+  },
+  {
+   "word": "열쇠",
+   "start": 1.284,
+   "end": 1.585,
+   "aligned": true
+  },
+  {
+   "word": "총",
+   "start": 1.666,
+   "end": 1.686,
+   "aligned": true
+  }
+ ]
+}

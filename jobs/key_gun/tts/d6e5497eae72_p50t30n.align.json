@@ -1,0 +1,35 @@
+{
+ "text": "원래 자물쇠까지 남은 건 처음이래요",
+ "words": [
+  {
+   "word": "원래",
+   "start": 0.06,
+   "end": 0.341,
+   "aligned": true
+  },
+  {
+   "word": "자물쇠까지",
+   "start": 0.401,
+   "end": 1.023,
+   "aligned": true
+  },
+  {
+   "word": "남은",
+   "start": 1.063,
+   "end": 1.223,
+   "aligned": true
+  },
+  {
+   "word": "건",
+   "start": 1.324,
+   "end": 1.424,
+   "aligned": true
+  },
+  {
+   "word": "처음이래요",
+   "start": 1.504,
+   "end": 2.106,
+   "aligned": true
+  }
+ ]
+}

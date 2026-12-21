@@ -1,0 +1,438 @@
+{
+  "title_lines": [
+    {
+      "text": "300년 된 열쇠가",
+      "color": "yellow"
+    },
+    {
+      "text": "진짜 총이라고?!",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "300년 된 열쇠가 진짜 총? 시험 사격 결과는",
+    "description": "17세기 교도관이 쓰던 '열쇠 총'을 들고 온 손님. 전문가 감정가 1,400만원, 사격장에서 실제로 쏴 보는데... #전당포사나이들 #열쇠총 #골동품 #흥정 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "열쇠총",
+      "key gun",
+      "골동품",
+      "17세기",
+      "첨리",
+      "릭해리슨",
+      "감정가",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "이 열쇠가 [big:red:진짜 총]이라고?",
+      "broll_t": 6.5,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:17세기] 교도관이 쓰던 열쇠 총",
+      "broll_t": 35.7,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/14971.mp4",
+          "t": 5.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "자물쇠도 열고 [orange:총알도 쏜대요]",
+      "broll_t": 24.9,
+      "broll_id": 0,
+      "sfx": "surprise/042_마법봉"
+    },
+    {
+      "type": "clip",
+      "from_id": 19,
+      "to_id": 19,
+      "subs": [
+        "@첨리 [orange:얼마] 원하세요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 20,
+      "to_id": 20,
+      "subs": [
+        "{big} @손님 [yellow:700만원]이요"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:무기 전문가]를 불렀더니",
+      "broll_t": 111.0,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 38,
+      "to_id": 39,
+      "subs": [
+        "@전문가 이걸 [cyan:열쇠 총]이라 하는데",
+        "@전문가 [orange:정말 귀한] 물건이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 41,
+      "to_id": 41,
+      "subs": [
+        "@전문가 [cyan:1680~1720년] 물건이죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "narration",
+      "text": "원래 [orange:자물쇠]까지 남은 건 처음이래요",
+      "broll_t": 171.4,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전"
+    },
+    {
+      "type": "narration",
+      "text": "잘 쏴지면 [big:green:1,400만원]",
+      "broll_t": 167.1,
+      "broll_id": 0,
+      "sfx": "cash/201_코인5"
+    },
+    {
+      "type": "narration",
+      "text": "그래서 [orange:사격장]에서 시험 발사!",
+      "broll_t": 213.9,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬",
+      "ext": [
+        {
+          "file": "ext/36767.mp4",
+          "t": 3.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 121,
+      "to_id": 122,
+      "subs": [
+        "@릭 접시는 [orange:어디서] 났어?",
+        "@첨리 위층 [cyan:부엌]에서요"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "300년 된 총, [red:진짜 쏴질까]?",
+      "broll_t": 286.4,
+      "broll_id": 0,
+      "sfx": "tension/253_긴장된 심장박동"
+    },
+    {
+      "type": "narration",
+      "text": "[big:orange:접시 박살]!",
+      "broll_t": 291.2,
+      "broll_id": 0,
+      "sfx": "impact/084_폭발 -b묵직"
+    },
+    {
+      "type": "clip",
+      "from_id": 143,
+      "to_id": 143,
+      "subs": [
+        "@릭 그래서 [orange:얼마]짜리예요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "경매가 [green:1,400만원] 판정!",
+      "broll_t": 321.5,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동"
+    },
+    {
+      "type": "clip",
+      "from_id": 156,
+      "to_id": 156,
+      "subs": [
+        "@릭 얼마 원해요?"
+      ],
+      "sfx": "whoosh/352_후윽",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 157,
+      "to_id": 157,
+      "subs": [
+        "{big} @손님 [yellow:1,050만원]!"
+      ],
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 158,
+      "to_id": 158,
+      "subs": [
+        "@첨리 아까 [orange:700만원]이라며!"
+      ],
+      "sfx": "question/103_띠요용(바운스)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 159,
+      "to_id": 159,
+      "subs": [
+        "@손님 감정가가 [green:1,400만원]인데요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 4,
+      "drop_end_words": 6
+    },
+    {
+      "type": "clip",
+      "from_id": 167,
+      "to_id": 168,
+      "subs": [
+        "@릭 [yellow:700만원] 드릴게요",
+        "@릭 충분히 [green:후한 값]이에요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 169,
+      "to_id": 169,
+      "subs": [
+        "@손님 [yellow:770만원] 어때요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 170,
+      "to_id": 170,
+      "subs": [
+        "@릭 난 [yellow:700만원]이요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 171,
+      "to_id": 172,
+      "subs": [
+        "@손님 [orange:중간]에서 만나죠",
+        "@손님 [yellow:742만원]?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 173,
+      "to_id": 173,
+      "subs": [
+        "{big} @첨리 [green:728만원]에 콜!"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 176,
+      "to_id": 176,
+      "subs": [
+        "@첨리 이게 [cyan:협상]이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 179,
+      "to_id": 179,
+      "subs": [
+        "@손님 [green:728만원] 챙겼고 // @손님 [orange:완전 만족]해요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:728만원]에 거래 성사",
+      "broll_t": 304.9,
+      "broll_id": 0,
+      "sfx": "success/341_짜잔_금관악기"
+    },
+    {
+      "type": "narration",
+      "text": "근데 나중엔 [cyan:전문가 회사]가",
+      "broll_t": 311.3,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "[red:1,399만3천원]에 내놨대요",
+      "broll_t": 181.1,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 84.5,
+      "to": 88.9,
+      "cx": 0.3,
+      "cy": 0.38,
+      "h": 0.78
+    },
+    {
+      "from": 90.8,
+      "to": 96.2,
+      "cx": 0.3,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 111.0,
+      "to": 116.2,
+      "cx": 0.3,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 167.0,
+      "to": 171.3,
+      "cx": 0.3,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 240.4,
+      "to": 248.4,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 308.4,
+      "to": 310.1,
+      "cx": 0.28,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 321.4,
+      "to": 323.3,
+      "cx": 0.3,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 333.2,
+      "to": 335.2,
+      "cx": 0.28,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 338.0,
+      "to": 340.5,
+      "cx": 0.55,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 340.5,
+      "to": 342.1,
+      "cx": 0.77,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 355.9,
+      "to": 358.4,
+      "cx": 0.28,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 361.6,
+      "to": 363.2,
+      "cx": 0.28,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 6.3,
+      "to": 9.5,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 181.0,
+      "to": 183.5,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 304.8,
+      "to": 308.4,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1.0
+    },
+    {
+      "from": 311.2,
+      "to": 315.5,
+      "cx": 0.42,
+      "cy": 0.5,
+      "h": 1.0
+    }
+  ]
+}

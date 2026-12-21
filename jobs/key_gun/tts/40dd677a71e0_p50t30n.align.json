@@ -1,0 +1,29 @@
+{
+ "text": "이 열쇠가 진짜 총이라고?",
+ "words": [
+  {
+   "word": "이",
+   "start": 0.041,
+   "end": 0.122,
+   "aligned": true
+  },
+  {
+   "word": "열쇠가",
+   "start": 0.163,
+   "end": 0.528,
+   "aligned": true
+  },
+  {
+   "word": "진짜",
+   "start": 0.61,
+   "end": 0.833,
+   "aligned": true
+  },
+  {
+   "word": "총이라고?",
+   "start": 0.894,
+   "end": 1.321,
+   "aligned": true
+  }
+ ]
+}

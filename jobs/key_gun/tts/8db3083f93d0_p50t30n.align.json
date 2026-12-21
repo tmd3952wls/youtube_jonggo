@@ -1,0 +1,35 @@
+{
+ "text": "300년 된 총, 진짜 쏴질까?",
+ "words": [
+  {
+   "word": "300년",
+   "start": 0.04,
+   "end": 0.404,
+   "aligned": true
+  },
+  {
+   "word": "된",
+   "start": 0.465,
+   "end": 0.546,
+   "aligned": true
+  },
+  {
+   "word": "총,",
+   "start": 0.647,
+   "end": 0.788,
+   "aligned": true
+  },
+  {
+   "word": "진짜",
+   "start": 0.97,
+   "end": 1.172,
+   "aligned": true
+  },
+  {
+   "word": "쏴질까?",
+   "start": 1.192,
+   "end": 1.576,
+   "aligned": true
+  }
+ ]
+}

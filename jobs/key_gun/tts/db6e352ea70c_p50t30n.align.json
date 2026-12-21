@@ -1,0 +1,23 @@
+{
+ "text": "경매가 1,400만원 판정!",
+ "words": [
+  {
+   "word": "경매가",
+   "start": 0.04,
+   "end": 0.384,
+   "aligned": true
+  },
+  {
+   "word": "1,400만원",
+   "start": 0.586,
+   "end": 1.252,
+   "aligned": true
+  },
+  {
+   "word": "판정!",
+   "start": 1.353,
+   "end": 1.777,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "text": "이 열쇠가",
+    "start": 0.0,
+    "end": 0.56,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.433
+  },
+  {
+    "text": "진짜 총이라고?",
+    "start": 0.56,
+    "end": 1.433,
+    "method": "whisperx",
+    "prop_start": 0.309,
+    "seg_start": 0.0,
+    "seg_end": 1.433
+  },
+  {
+    "text": "17세기 교도관이",
+    "start": 1.433,
+    "end": 2.406,
+    "method": "whisperx",
+    "prop_start": 1.433,
+    "seg_start": 1.433,
+    "seg_end": 3.333
+  },
+  {
+    "text": "쓰던 열쇠 총",
+    "start": 2.406,
+    "end": 3.333,
+    "method": "whisperx",
+    "prop_start": 2.746,
+    "seg_start": 1.433,
+    "seg_end": 3.333
+  },
+  {
+    "text": "자물쇠도 열고",
+    "start": 3.333,
+    "end": 4.153,
+    "method": "whisperx",
+    "prop_start": 3.333,
+    "seg_start": 3.333,
+    "seg_end": 5.167
+  },
+  {
+    "text": "총알도 쏜대요",
+    "start": 4.153,
+    "end": 5.174,
+    "method": "whisperx",
+    "prop_start": 3.894,
+    "seg_start": 3.333,
+    "seg_end": 5.167
+  },
+  {
+    "text": "무기 전문가를 불렀더니",
+    "start": 6.933,
+    "end": 8.367,
+    "method": "whisperx",
+    "prop_start": 6.933,
+    "seg_start": 6.933,
+    "seg_end": 8.367
+  },
+  {
+    "text": "원래 자물쇠까지",
+    "start": 14.333,
+    "end": 15.346,
+    "method": "whisperx",
+    "prop_start": 14.333,
+    "seg_start": 14.333,
+    "seg_end": 16.433
+  },
+  {
+    "text": "남은 건 처음이래요",
+    "start": 15.346,
+    "end": 16.439,
+    "method": "whisperx",
+    "prop_start": 15.659,
+    "seg_start": 14.333,
+    "seg_end": 16.433
+  },
+  {
+    "text": "잘 쏴지면 1,400만원",
+    "start": 16.433,
+    "end": 17.7,
+    "method": "whisperx",
+    "prop_start": 16.433,
+    "seg_start": 16.433,
+    "seg_end": 17.7
+  },
+  {
+    "text": "그래서 사격장에서",
+    "start": 17.7,
+    "end": 18.699,
+    "method": "whisperx",
+    "prop_start": 17.7,
+    "seg_start": 17.7,
+    "seg_end": 19.467
+  },
+  {
+    "text": "시험 발사!",
+    "start": 18.699,
+    "end": 19.467,
+    "method": "whisperx",
+    "prop_start": 19.016,
+    "seg_start": 17.7,
+    "seg_end": 19.467
+  },
+  {
+    "text": "300년 된 총,",
+    "start": 21.767,
+    "end": 22.687,
+    "method": "whisperx",
+    "prop_start": 21.767,
+    "seg_start": 21.767,
+    "seg_end": 23.533
+  },
+  {
+    "text": "진짜 쏴질까?",
+    "start": 22.687,
+    "end": 23.533,
+    "method": "whisperx",
+    "prop_start": 22.486,
+    "seg_start": 21.767,
+    "seg_end": 23.533
+  },
+  {
+    "text": "접시 박살!",
+    "start": 23.533,
+    "end": 24.3,
+    "method": "whisperx",
+    "prop_start": 23.533,
+    "seg_start": 23.533,
+    "seg_end": 24.267
+  },
+  {
+    "text": "경매가 1,400만원 판정!",
+    "start": 25.167,
+    "end": 26.967,
+    "method": "whisperx",
+    "prop_start": 25.167,
+    "seg_start": 25.167,
+    "seg_end": 26.967
+  },
+  {
+    "text": "결국 728만원에 거래 성사",
+    "start": 45.133,
+    "end": 47.167,
+    "method": "whisperx",
+    "prop_start": 45.133,
+    "seg_start": 45.133,
+    "seg_end": 47.167
+  },
+  {
+    "text": "근데 나중엔 전문가 회사가",
+    "start": 47.167,
+    "end": 48.733,
+    "method": "whisperx",
+    "prop_start": 47.167,
+    "seg_start": 47.167,
+    "seg_end": 48.733
+  },
+  {
+    "text": "1,399만3천원에",
+    "start": 48.733,
+    "end": 50.08,
+    "method": "whisperx",
+    "prop_start": 48.733,
+    "seg_start": 48.733,
+    "seg_end": 50.833
+  },
+  {
+    "text": "내놨대요",
+    "start": 50.08,
+    "end": 50.833,
+    "method": "whisperx",
+    "prop_start": 50.239,
+    "seg_start": 48.733,
+    "seg_end": 50.833
+  }
+]

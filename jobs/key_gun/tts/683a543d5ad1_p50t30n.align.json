@@ -1,0 +1,23 @@
+{
+ "text": "잘 쏴지면 1,400만원",
+ "words": [
+  {
+   "word": "잘",
+   "start": 0.041,
+   "end": 0.163,
+   "aligned": true
+  },
+  {
+   "word": "쏴지면",
+   "start": 0.326,
+   "end": 0.59,
+   "aligned": true
+  },
+  {
+   "word": "1,400만원",
+   "start": 0.692,
+   "end": 1.16,
+   "aligned": true
+  }
+ ]
+}

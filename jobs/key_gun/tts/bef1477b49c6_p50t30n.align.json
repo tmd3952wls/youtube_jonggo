@@ -1,0 +1,17 @@
+{
+ "text": "접시 박살!",
+ "words": [
+  {
+   "word": "접시",
+   "start": 0.04,
+   "end": 0.283,
+   "aligned": true
+  },
+  {
+   "word": "박살!",
+   "start": 0.343,
+   "end": 0.767,
+   "aligned": true
+  }
+ ]
+}

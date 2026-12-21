@@ -1,0 +1,29 @@
+{
+ "text": "자물쇠도 열고 총알도 쏜대요",
+ "words": [
+  {
+   "word": "자물쇠도",
+   "start": 0.04,
+   "end": 0.506,
+   "aligned": true
+  },
+  {
+   "word": "열고",
+   "start": 0.567,
+   "end": 0.789,
+   "aligned": true
+  },
+  {
+   "word": "총알도",
+   "start": 0.87,
+   "end": 1.174,
+   "aligned": true
+  },
+  {
+   "word": "쏜대요",
+   "start": 1.275,
+   "end": 1.841,
+   "aligned": true
+  }
+ ]
+}
