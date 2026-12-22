@@ -1,0 +1,41 @@
+{
+ "text": "결국 호텔에서 다시 만난 두 사람",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "호텔에서",
+   "start": 0.342,
+   "end": 0.764,
+   "aligned": true
+  },
+  {
+   "word": "다시",
+   "start": 0.825,
+   "end": 1.026,
+   "aligned": true
+  },
+  {
+   "word": "만난",
+   "start": 1.066,
+   "end": 1.267,
+   "aligned": true
+  },
+  {
+   "word": "두",
+   "start": 1.347,
+   "end": 1.428,
+   "aligned": true
+  },
+  {
+   "word": "사람",
+   "start": 1.508,
+   "end": 1.629,
+   "aligned": true
+  }
+ ]
+}

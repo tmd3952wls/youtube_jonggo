@@ -1,0 +1,35 @@
+{
+ "text": "손님이 21년 넘게 아낀 보물인데",
+ "words": [
+  {
+   "word": "손님이",
+   "start": 0.06,
+   "end": 0.402,
+   "aligned": true
+  },
+  {
+   "word": "21년",
+   "start": 0.644,
+   "end": 0.885,
+   "aligned": true
+  },
+  {
+   "word": "넘게",
+   "start": 0.945,
+   "end": 1.147,
+   "aligned": true
+  },
+  {
+   "word": "아낀",
+   "start": 1.187,
+   "end": 1.388,
+   "aligned": true
+  },
+  {
+   "word": "보물인데",
+   "start": 1.469,
+   "end": 1.831,
+   "aligned": true
+  }
+ ]
+}

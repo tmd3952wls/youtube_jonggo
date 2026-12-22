@@ -1,0 +1,29 @@
+{
+ "text": "무려 반값을 불러 버리자",
+ "words": [
+  {
+   "word": "무려",
+   "start": 0.081,
+   "end": 0.284,
+   "aligned": true
+  },
+  {
+   "word": "반값을",
+   "start": 0.345,
+   "end": 0.831,
+   "aligned": true
+  },
+  {
+   "word": "불러",
+   "start": 0.913,
+   "end": 1.095,
+   "aligned": true
+  },
+  {
+   "word": "버리자",
+   "start": 1.176,
+   "end": 1.622,
+   "aligned": true
+  }
+ ]
+}

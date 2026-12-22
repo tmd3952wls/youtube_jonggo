@@ -1,0 +1,47 @@
+{
+ "text": "미국 초대 대통령 조지 워싱턴의 3피스 정장",
+ "words": [
+  {
+   "word": "미국",
+   "start": 0.04,
+   "end": 0.221,
+   "aligned": true
+  },
+  {
+   "word": "초대",
+   "start": 0.321,
+   "end": 0.502,
+   "aligned": true
+  },
+  {
+   "word": "대통령",
+   "start": 0.562,
+   "end": 0.924,
+   "aligned": true
+  },
+  {
+   "word": "조지",
+   "start": 1.024,
+   "end": 1.265,
+   "aligned": true
+  },
+  {
+   "word": "워싱턴의",
+   "start": 1.305,
+   "end": 1.787,
+   "aligned": true
+  },
+  {
+   "word": "3피스",
+   "start": 1.807,
+   "end": 2.329,
+   "aligned": true
+  },
+  {
+   "word": "정장",
+   "start": 2.389,
+   "end": 2.65,
+   "aligned": true
+  }
+ ]
+}

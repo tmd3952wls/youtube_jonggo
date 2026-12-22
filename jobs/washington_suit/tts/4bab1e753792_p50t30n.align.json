@@ -1,0 +1,35 @@
+{
+ "text": "미국 초대 대통령의 3피스 정장",
+ "words": [
+  {
+   "word": "미국",
+   "start": 0.04,
+   "end": 0.201,
+   "aligned": true
+  },
+  {
+   "word": "초대",
+   "start": 0.301,
+   "end": 0.502,
+   "aligned": true
+  },
+  {
+   "word": "대통령의",
+   "start": 0.562,
+   "end": 1.004,
+   "aligned": true
+  },
+  {
+   "word": "3피스",
+   "start": 1.024,
+   "end": 1.506,
+   "aligned": true
+  },
+  {
+   "word": "정장",
+   "start": 1.566,
+   "end": 1.787,
+   "aligned": true
+  }
+ ]
+}

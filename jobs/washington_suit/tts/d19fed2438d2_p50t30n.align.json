@@ -1,0 +1,29 @@
+{
+ "text": "워싱턴 집안에서 대대로 물려받다",
+ "words": [
+  {
+   "word": "워싱턴",
+   "start": 0.041,
+   "end": 0.425,
+   "aligned": true
+  },
+  {
+   "word": "집안에서",
+   "start": 0.506,
+   "end": 0.932,
+   "aligned": true
+  },
+  {
+   "word": "대대로",
+   "start": 0.993,
+   "end": 1.276,
+   "aligned": true
+  },
+  {
+   "word": "물려받다",
+   "start": 1.337,
+   "end": 1.924,
+   "aligned": true
+  }
+ ]
+}

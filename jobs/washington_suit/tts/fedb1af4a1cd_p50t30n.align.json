@@ -1,0 +1,29 @@
+{
+ "text": "1750~60년대 옷인데 전부 비단",
+ "words": [
+  {
+   "word": "1750~60년대",
+   "start": 0.182,
+   "end": 0.787,
+   "aligned": true
+  },
+  {
+   "word": "옷인데",
+   "start": 0.807,
+   "end": 1.069,
+   "aligned": true
+  },
+  {
+   "word": "전부",
+   "start": 1.13,
+   "end": 1.331,
+   "aligned": true
+  },
+  {
+   "word": "비단",
+   "start": 1.412,
+   "end": 1.694,
+   "aligned": true
+  }
+ ]
+}

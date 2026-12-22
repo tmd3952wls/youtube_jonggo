@@ -1,0 +1,254 @@
+[
+  {
+    "text": "워싱턴이 입던",
+    "start": 0.0,
+    "end": 0.794,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.933
+  },
+  {
+    "text": "옷이 42억원!",
+    "start": 0.794,
+    "end": 1.933,
+    "method": "whisperx",
+    "prop_start": 0.482,
+    "seg_start": 0.0,
+    "seg_end": 1.933
+  },
+  {
+    "text": "미국 초대 대통령 조지",
+    "start": 2.533,
+    "end": 3.788,
+    "method": "whisperx",
+    "prop_start": 2.533,
+    "seg_start": 2.533,
+    "seg_end": 5.333
+  },
+  {
+    "text": "워싱턴의 3피스 정장",
+    "start": 3.788,
+    "end": 5.333,
+    "method": "whisperx",
+    "prop_start": 3.666,
+    "seg_start": 2.533,
+    "seg_end": 5.333
+  },
+  {
+    "text": "워싱턴 집안에서",
+    "start": 6.067,
+    "end": 7.01,
+    "method": "whisperx",
+    "prop_start": 6.067,
+    "seg_start": 6.067,
+    "seg_end": 8.0
+  },
+  {
+    "text": "대대로 물려받다",
+    "start": 7.01,
+    "end": 8.0,
+    "method": "whisperx",
+    "prop_start": 7.322,
+    "seg_start": 6.067,
+    "seg_end": 8.0
+  },
+  {
+    "text": "뉴욕 경매에 나온 걸 샀대요",
+    "start": 8.0,
+    "end": 9.578,
+    "method": "whisperx",
+    "prop_start": 8.0,
+    "seg_start": 8.0,
+    "seg_end": 9.567
+  },
+  {
+    "text": "손님이 21년 넘게",
+    "start": 9.567,
+    "end": 10.704,
+    "method": "whisperx",
+    "prop_start": 9.567,
+    "seg_start": 9.567,
+    "seg_end": 11.567
+  },
+  {
+    "text": "아낀 보물인데",
+    "start": 10.704,
+    "end": 11.567,
+    "method": "whisperx",
+    "prop_start": 10.977,
+    "seg_start": 9.567,
+    "seg_end": 11.567
+  },
+  {
+    "text": "1750~60년대",
+    "start": 13.533,
+    "end": 14.29,
+    "method": "whisperx",
+    "prop_start": 13.533,
+    "seg_start": 13.533,
+    "seg_end": 15.233
+  },
+  {
+    "text": "옷인데 전부 비단",
+    "start": 14.29,
+    "end": 15.233,
+    "method": "whisperx",
+    "prop_start": 14.618,
+    "seg_start": 13.533,
+    "seg_end": 15.233
+  },
+  {
+    "text": "전문가도 진품으로 보는데",
+    "start": 16.4,
+    "end": 17.833,
+    "method": "whisperx",
+    "prop_start": 16.4,
+    "seg_start": 16.4,
+    "seg_end": 17.833
+  },
+  {
+    "text": "값 없는 물건은",
+    "start": 19.033,
+    "end": 19.948,
+    "method": "whisperx",
+    "prop_start": 19.033,
+    "seg_start": 19.033,
+    "seg_end": 20.767
+  },
+  {
+    "text": "없다는 손님",
+    "start": 19.948,
+    "end": 20.767,
+    "method": "whisperx",
+    "prop_start": 20.032,
+    "seg_start": 19.033,
+    "seg_end": 20.767
+  },
+  {
+    "text": "큰돈이라고 놀라자",
+    "start": 22.6,
+    "end": 23.633,
+    "method": "whisperx",
+    "prop_start": 22.6,
+    "seg_start": 22.6,
+    "seg_end": 23.633
+  },
+  {
+    "text": "수십억 물건도",
+    "start": 24.333,
+    "end": 25.105,
+    "method": "whisperx",
+    "prop_start": 24.333,
+    "seg_start": 24.333,
+    "seg_end": 26.3
+  },
+  {
+    "text": "고민한 적 없다던 릭",
+    "start": 25.105,
+    "end": 26.3,
+    "method": "whisperx",
+    "prop_start": 25.098,
+    "seg_start": 24.333,
+    "seg_end": 26.3
+  },
+  {
+    "text": "결국 호텔에서",
+    "start": 26.8,
+    "end": 27.575,
+    "method": "whisperx",
+    "prop_start": 26.8,
+    "seg_start": 26.8,
+    "seg_end": 28.6
+  },
+  {
+    "text": "다시 만난 두 사람",
+    "start": 27.575,
+    "end": 28.6,
+    "method": "whisperx",
+    "prop_start": 27.844,
+    "seg_start": 26.8,
+    "seg_end": 28.6
+  },
+  {
+    "text": "무려 반값을 불러 버리자",
+    "start": 29.267,
+    "end": 30.9,
+    "method": "whisperx",
+    "prop_start": 29.267,
+    "seg_start": 29.267,
+    "seg_end": 30.9
+  },
+  {
+    "text": "릭이 28억원까지 올리자",
+    "start": 32.633,
+    "end": 34.2,
+    "method": "whisperx",
+    "prop_start": 32.633,
+    "seg_start": 32.633,
+    "seg_end": 34.2
+  },
+  {
+    "text": "처음보다 7억원 깎아준 값",
+    "start": 37.333,
+    "end": 38.967,
+    "method": "whisperx",
+    "prop_start": 37.333,
+    "seg_start": 37.333,
+    "seg_end": 38.967
+  },
+  {
+    "text": "42억원 정장,",
+    "start": 43.3,
+    "end": 44.274,
+    "method": "whisperx",
+    "prop_start": 43.3,
+    "seg_start": 43.3,
+    "seg_end": 45.167
+  },
+  {
+    "text": "결국 거래 불발",
+    "start": 44.274,
+    "end": 45.167,
+    "method": "whisperx",
+    "prop_start": 43.987,
+    "seg_start": 43.3,
+    "seg_end": 45.167
+  },
+  {
+    "text": "근데 누렇게 바랜 이",
+    "start": 45.167,
+    "end": 46.167,
+    "method": "whisperx",
+    "prop_start": 45.167,
+    "seg_start": 45.167,
+    "seg_end": 47.333
+  },
+  {
+    "text": "옷, 원래는 분홍색",
+    "start": 46.167,
+    "end": 47.333,
+    "method": "whisperx",
+    "prop_start": 46.016,
+    "seg_start": 45.167,
+    "seg_end": 47.333
+  },
+  {
+    "text": "지금도 분홍빛이",
+    "start": 47.333,
+    "end": 48.172,
+    "method": "whisperx",
+    "prop_start": 47.333,
+    "seg_start": 47.333,
+    "seg_end": 49.1
+  },
+  {
+    "text": "남아 있대요",
+    "start": 48.172,
+    "end": 49.1,
+    "method": "whisperx",
+    "prop_start": 48.444,
+    "seg_start": 47.333,
+    "seg_end": 49.1
+  }
+]

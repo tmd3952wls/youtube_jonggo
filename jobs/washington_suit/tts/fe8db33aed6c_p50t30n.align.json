@@ -1,0 +1,35 @@
+{
+ "text": "값 없는 물건은 없다는 손님",
+ "words": [
+  {
+   "word": "값",
+   "start": 0.04,
+   "end": 0.201,
+   "aligned": true
+  },
+  {
+   "word": "없는",
+   "start": 0.281,
+   "end": 0.422,
+   "aligned": true
+  },
+  {
+   "word": "물건은",
+   "start": 0.543,
+   "end": 0.904,
+   "aligned": true
+  },
+  {
+   "word": "없다는",
+   "start": 0.965,
+   "end": 1.286,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 1.387,
+   "end": 1.588,
+   "aligned": true
+  }
+ ]
+}

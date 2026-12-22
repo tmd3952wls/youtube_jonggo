@@ -1,0 +1,41 @@
+{
+ "text": "수십억 물건도 고민한 적 없다던 릭",
+ "words": [
+  {
+   "word": "수십억",
+   "start": 0.06,
+   "end": 0.361,
+   "aligned": true
+  },
+  {
+   "word": "물건도",
+   "start": 0.441,
+   "end": 0.742,
+   "aligned": true
+  },
+  {
+   "word": "고민한",
+   "start": 0.822,
+   "end": 1.143,
+   "aligned": true
+  },
+  {
+   "word": "적",
+   "start": 1.203,
+   "end": 1.304,
+   "aligned": true
+  },
+  {
+   "word": "없다던",
+   "start": 1.344,
+   "end": 1.705,
+   "aligned": true
+  },
+  {
+   "word": "릭",
+   "start": 1.805,
+   "end": 1.825,
+   "aligned": true
+  }
+ ]
+}

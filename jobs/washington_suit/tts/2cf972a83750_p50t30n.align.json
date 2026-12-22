@@ -1,0 +1,29 @@
+{
+ "text": "처음보다 7억원 깎아준 값",
+ "words": [
+  {
+   "word": "처음보다",
+   "start": 0.04,
+   "end": 0.506,
+   "aligned": true
+  },
+  {
+   "word": "7억원",
+   "start": 0.688,
+   "end": 0.93,
+   "aligned": true
+  },
+  {
+   "word": "깎아준",
+   "start": 1.031,
+   "end": 1.395,
+   "aligned": true
+  },
+  {
+   "word": "값",
+   "start": 1.497,
+   "end": 1.517,
+   "aligned": true
+  }
+ ]
+}

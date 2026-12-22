@@ -1,0 +1,17 @@
+{
+ "text": "큰돈이라고 놀라자",
+ "words": [
+  {
+   "word": "큰돈이라고",
+   "start": 0.041,
+   "end": 0.551,
+   "aligned": true
+  },
+  {
+   "word": "놀라자",
+   "start": 0.612,
+   "end": 1.02,
+   "aligned": true
+  }
+ ]
+}

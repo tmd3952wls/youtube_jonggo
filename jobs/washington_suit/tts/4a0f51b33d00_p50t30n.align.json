@@ -1,0 +1,35 @@
+{
+ "text": "42억원 정장, 결국 거래 불발",
+ "words": [
+  {
+   "word": "42억원",
+   "start": 0.201,
+   "end": 0.542,
+   "aligned": true
+  },
+  {
+   "word": "정장,",
+   "start": 0.623,
+   "end": 0.924,
+   "aligned": true
+  },
+  {
+   "word": "결국",
+   "start": 1.024,
+   "end": 1.245,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.286,
+   "end": 1.466,
+   "aligned": true
+  },
+  {
+   "word": "불발",
+   "start": 1.547,
+   "end": 1.727,
+   "aligned": true
+  }
+ ]
+}

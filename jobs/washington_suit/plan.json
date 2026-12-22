@@ -1,0 +1,579 @@
+{
+  "title_lines": [
+    {
+      "text": "조지 워싱턴이 입던",
+      "color": "yellow"
+    },
+    {
+      "text": "옷이 42억원이라고?!",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "조지 워싱턴이 입던 정장, 42억원 부른 주인",
+    "description": "미국 초대 대통령 조지 워싱턴이 입던 3피스 정장! 주인이 부른 값은 42억원. 릭은 21억원, 28억원까지 올려 보는데... #전당포사나이들 #조지워싱턴 #골동품 #흥정 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "조지워싱턴",
+      "워싱턴정장",
+      "미국대통령",
+      "골동품",
+      "경매",
+      "릭해리슨",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "워싱턴이 입던 옷이 [big:yellow:42억원]!",
+      "broll_t": 50.4,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 12,
+      "to_id": 12,
+      "subs": [
+        "@릭 와, [orange:놀랍네요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "미국 초대 대통령 조지 워싱턴의 [cyan:3피스 정장]",
+      "broll_t": 11.95,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/40603.mp4",
+          "t": 2.0,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 18,
+      "to_id": 18,
+      "subs": [
+        "@릭 이건 [orange:어디서] 났어요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:워싱턴 집안]에서 대대로 물려받다",
+      "broll_t": 68.5,
+      "broll_id": 0,
+      "sfx": "swell/087_스르륵 효과음"
+    },
+    {
+      "type": "narration",
+      "text": "뉴욕 경매에 나온 걸 샀대요",
+      "broll_t": 123.1,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "손님이 [cyan:21년] 넘게 아낀 보물인데",
+      "broll_t": 83.36,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 20,
+      "to_id": 20,
+      "subs": [
+        "@손님 [cyan:워싱턴 칼] 사기 전엔 1등이었죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 12
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:1750~60년대] 옷인데 전부 비단",
+      "broll_t": 13.95,
+      "broll_id": 0,
+      "sfx": "surprise/042_마법봉",
+      "ext": [
+        {
+          "file": "ext/48151.mp4",
+          "t": 8.4,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 40,
+      "to_id": 40,
+      "subs": [
+        "@전문가 [orange:200년] 넘은 옷이잖아요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "전문가도 [green:진품]으로 보는데",
+      "broll_t": 139.95,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동"
+    },
+    {
+      "type": "clip",
+      "from_id": 46,
+      "to_id": 46,
+      "subs": [
+        "@릭 이 옷도 [orange:가격]이 있어요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "narration",
+      "text": "값 없는 물건은 없다는 손님",
+      "broll_t": 138.15,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 53,
+      "to_id": 53,
+      "subs": [
+        "@릭 그래서 [orange:얼마]예요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 55,
+      "to_id": 55,
+      "subs": [
+        "{big} @손님 [yellow:42억원]!"
+      ],
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "큰돈이라고 놀라자",
+      "broll_t": 151.45,
+      "broll_id": 0,
+      "sfx": "question/144_띠용(빠른)"
+    },
+    {
+      "type": "clip",
+      "from_id": 57,
+      "to_id": 57,
+      "subs": [
+        "@손님 [cyan:그만한] 옷이죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "수십억 물건도 고민한 적 없다던 릭",
+      "broll_t": 173.2,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "subs": [
+        "@릭 [orange:지금까지는]요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [cyan:호텔]에서 다시 만난 두 사람",
+      "broll_t": 193.0,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 88,
+      "to_id": 88,
+      "subs": [
+        "{big} @릭 [yellow:21억원]?"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "무려 [red:반값]을 불러 버리자",
+      "broll_t": 213.33,
+      "broll_id": 0,
+      "sfx": "surprise/255_놀람_반전"
+    },
+    {
+      "type": "clip",
+      "from_id": 90,
+      "to_id": 90,
+      "subs": [
+        "@손님 제 [cyan:핵심 소장품]이라서요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "릭이 [green:28억원]까지 올리자",
+      "broll_t": 211.7,
+      "broll_id": 0,
+      "sfx": "cash/467_코인4"
+    },
+    {
+      "type": "clip",
+      "from_id": 93,
+      "to_id": 94,
+      "subs": [
+        "@손님 진짜 [orange:마지막 가격]은",
+        "{big} @손님 [yellow:35억원]이요!"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "처음보다 [green:7억원] 깎아준 값",
+      "broll_t": 108.95,
+      "broll_id": 0,
+      "sfx": "pop/008_팝"
+    },
+    {
+      "type": "clip",
+      "from_id": 96,
+      "to_id": 96,
+      "subs": [
+        "@손님 [red:절대] 못 깎아요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 97,
+      "to_id": 97,
+      "subs": [
+        "@릭 그럼 옷은 [red:포기]할게요"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 98,
+      "to_id": 99,
+      "subs": [
+        "@릭 근데 그거 알아요?",
+        "@릭 어차피 [orange:저한테 안 맞아요]"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "narration",
+      "text": "42억원 정장, 결국 [red:거래 불발]",
+      "broll_t": 183.85,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "근데 누렇게 바랜 이 옷, 원래는 [pink:분홍색]",
+      "broll_t": 125.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "지금도 [pink:분홍빛]이 남아 있대요",
+      "broll_t": 99.62,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 173.13,
+      "to": 177.43,
+      "cx": 0.72,
+      "cy": 0.4,
+      "h": 0.74
+    },
+    {
+      "from": 50.33,
+      "to": 53.5,
+      "cx": 0.58,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 47.63,
+      "to": 48.97,
+      "cx": 0.74,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 11.93,
+      "to": 13.93,
+      "cx": 0.6,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 65.53,
+      "to": 66.57,
+      "cx": 0.66,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 68.43,
+      "to": 75.17,
+      "cx": 0.4,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 123.03,
+      "to": 125.17,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 75.17,
+      "to": 78.33,
+      "cx": 0.62,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 13.93,
+      "to": 16.1,
+      "cx": 0.4,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 116.7,
+      "to": 118.5,
+      "cx": 0.3,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 139.93,
+      "to": 141.93,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 144.9,
+      "to": 146.4,
+      "cx": 0.68,
+      "cy": 0.42,
+      "h": 0.8
+    },
+    {
+      "from": 149.8,
+      "to": 151.4,
+      "cx": 0.4,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 151.4,
+      "to": 153.27,
+      "cx": 0.7,
+      "cy": 0.4,
+      "h": 0.72
+    },
+    {
+      "from": 155.57,
+      "to": 156.53,
+      "cx": 0.4,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 206.57,
+      "to": 208.57,
+      "cx": 0.4,
+      "cy": 0.36,
+      "h": 0.7
+    },
+    {
+      "from": 83.33,
+      "to": 85.5,
+      "cx": 0.72,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 129.77,
+      "to": 131.5,
+      "cx": 0.8,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 138.13,
+      "to": 139.93,
+      "cx": 0.75,
+      "cy": 0.42,
+      "h": 0.78
+    },
+    {
+      "from": 213.3,
+      "to": 215.5,
+      "cx": 0.74,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 108.93,
+      "to": 112.67,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 99.6,
+      "to": 101.6,
+      "cx": 0.45,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 245.5,
+      "to": 247.4,
+      "cx": 0.38,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 192.1,
+      "to": 196.23,
+      "cx": 0.68,
+      "cy": 0.45,
+      "h": 0.8
+    },
+    {
+      "from": 221.27,
+      "to": 223.43,
+      "cx": 0.42,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 227.1,
+      "to": 228.93,
+      "cx": 0.62,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 211.67,
+      "to": 213.3,
+      "cx": 0.5,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 233.6,
+      "to": 237.87,
+      "cx": 0.72,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 237.87,
+      "to": 238.73,
+      "cx": 0.72,
+      "cy": 0.45,
+      "h": 0.8
+    },
+    {
+      "from": 241.27,
+      "to": 245.5,
+      "cx": 0.72,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 249.07,
+      "to": 251.47,
+      "cx": 0.4,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 253.33,
+      "to": 255.83,
+      "cx": 0.35,
+      "cy": 0.42,
+      "h": 0.8
+    },
+    {
+      "from": 183.77,
+      "to": 186.47,
+      "cx": 0.3,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 125.17,
+      "to": 127.6,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 88.97,
+      "to": 90.5,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 90.5,
+      "to": 91.73,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

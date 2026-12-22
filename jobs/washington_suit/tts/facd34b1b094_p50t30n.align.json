@@ -1,0 +1,23 @@
+{
+ "text": "전문가도 진품으로 보는데",
+ "words": [
+  {
+   "word": "전문가도",
+   "start": 0.041,
+   "end": 0.466,
+   "aligned": true
+  },
+  {
+   "word": "진품으로",
+   "start": 0.527,
+   "end": 0.912,
+   "aligned": true
+  },
+  {
+   "word": "보는데",
+   "start": 0.993,
+   "end": 1.276,
+   "aligned": true
+  }
+ ]
+}

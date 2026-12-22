@@ -1,0 +1,29 @@
+{
+ "text": "워싱턴이 입던 옷이 42억원!",
+ "words": [
+  {
+   "word": "워싱턴이",
+   "start": 0.04,
+   "end": 0.543,
+   "aligned": true
+  },
+  {
+   "word": "입던",
+   "start": 0.583,
+   "end": 0.784,
+   "aligned": true
+  },
+  {
+   "word": "옷이",
+   "start": 0.844,
+   "end": 1.045,
+   "aligned": true
+  },
+  {
+   "word": "42억원!",
+   "start": 1.065,
+   "end": 1.407,
+   "aligned": true
+  }
+ ]
+}

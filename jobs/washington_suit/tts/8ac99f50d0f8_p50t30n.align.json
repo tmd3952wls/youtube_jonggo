@@ -1,0 +1,47 @@
+{
+ "text": "근데 누렇게 바랜 이 옷, 원래는 분홍색",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.222,
+   "aligned": true
+  },
+  {
+   "word": "누렇게",
+   "start": 0.303,
+   "end": 0.626,
+   "aligned": true
+  },
+  {
+   "word": "바랜",
+   "start": 0.687,
+   "end": 0.889,
+   "aligned": true
+  },
+  {
+   "word": "이",
+   "start": 0.949,
+   "end": 1.03,
+   "aligned": true
+  },
+  {
+   "word": "옷,",
+   "start": 1.05,
+   "end": 1.151,
+   "aligned": true
+  },
+  {
+   "word": "원래는",
+   "start": 1.313,
+   "end": 1.656,
+   "aligned": true
+  },
+  {
+   "word": "분홍색",
+   "start": 1.757,
+   "end": 2.08,
+   "aligned": true
+  }
+ ]
+}

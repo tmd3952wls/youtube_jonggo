@@ -1,0 +1,35 @@
+{
+ "text": "뉴욕 경매에 나온 걸 샀대요",
+ "words": [
+  {
+   "word": "뉴욕",
+   "start": 0.04,
+   "end": 0.243,
+   "aligned": true
+  },
+  {
+   "word": "경매에",
+   "start": 0.344,
+   "end": 0.688,
+   "aligned": true
+  },
+  {
+   "word": "나온",
+   "start": 0.748,
+   "end": 0.93,
+   "aligned": true
+  },
+  {
+   "word": "걸",
+   "start": 0.991,
+   "end": 1.092,
+   "aligned": true
+  },
+  {
+   "word": "샀대요",
+   "start": 1.173,
+   "end": 1.578,
+   "aligned": true
+  }
+ ]
+}
