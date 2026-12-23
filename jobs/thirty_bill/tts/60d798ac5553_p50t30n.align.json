@@ -1,0 +1,29 @@
+{
+ "text": "그래서 얼마를 원하냐고 묻자",
+ "words": [
+  {
+   "word": "그래서",
+   "start": 0.02,
+   "end": 0.323,
+   "aligned": true
+  },
+  {
+   "word": "얼마를",
+   "start": 0.383,
+   "end": 0.726,
+   "aligned": true
+  },
+  {
+   "word": "원하냐고",
+   "start": 0.826,
+   "end": 1.209,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 1.29,
+   "end": 1.613,
+   "aligned": true
+  }
+ ]
+}

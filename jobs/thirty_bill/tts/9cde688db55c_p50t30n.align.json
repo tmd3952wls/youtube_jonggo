@@ -1,0 +1,23 @@
+{
+ "text": "실수로 20달러를 찍었대요",
+ "words": [
+  {
+   "word": "실수로",
+   "start": 0.101,
+   "end": 0.403,
+   "aligned": true
+  },
+  {
+   "word": "20달러를",
+   "start": 0.424,
+   "end": 0.968,
+   "aligned": true
+  },
+  {
+   "word": "찍었대요",
+   "start": 1.069,
+   "end": 1.553,
+   "aligned": true
+  }
+ ]
+}

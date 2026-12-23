@@ -1,0 +1,35 @@
+{
+ "text": "정부가 이 지폐를 급히 거둬들였지만",
+ "words": [
+  {
+   "word": "정부가",
+   "start": 0.04,
+   "end": 0.404,
+   "aligned": true
+  },
+  {
+   "word": "이",
+   "start": 0.424,
+   "end": 0.485,
+   "aligned": true
+  },
+  {
+   "word": "지폐를",
+   "start": 0.546,
+   "end": 0.829,
+   "aligned": true
+  },
+  {
+   "word": "급히",
+   "start": 0.95,
+   "end": 1.152,
+   "aligned": true
+  },
+  {
+   "word": "거둬들였지만",
+   "start": 1.212,
+   "end": 1.859,
+   "aligned": true
+  }
+ ]
+}

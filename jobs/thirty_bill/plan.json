@@ -1,0 +1,539 @@
+{
+  "title_lines": [
+    {
+      "text": "세상에 없는 지폐",
+      "color": "yellow"
+    },
+    {
+      "text": "30달러의 충격 가격",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "keep_usd": true,
+  "pinned_comment": "",
+  "upload": {
+    "title": "잘못 찍힌 30달러 지폐, 값이 4,900만원?!",
+    "description": "앞은 20달러, 뒤는 10달러! 1974년에 잘못 찍힌 '30달러 지폐'를 들고 온 손님. 부른 값은 4,900만원인데, 첨리는 얼마까지 불렀을까요? #전당포사나이들 #희귀지폐 #30달러지폐 #흥정 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "30달러지폐",
+      "희귀지폐",
+      "인쇄오류",
+      "지폐수집",
+      "달러",
+      "첨리",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "30달러 지폐가 [big:yellow:4,900만원]!",
+      "broll_t": 97.75,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 0,
+      "to_id": 0,
+      "subs": [
+        "@손님 [cyan:미국 정부]가 찍은 거예요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 22
+    },
+    {
+      "type": "clip",
+      "from_id": 1,
+      "to_id": 1,
+      "subs": [
+        "@첨리 어디 한번 봐요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "앞은 [cyan:20달러], 뒤집으면 [orange:10달러]",
+      "broll_t": 10.78,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "clip",
+      "from_id": 9,
+      "to_id": 9,
+      "subs": [
+        "@첨리 [orange:인쇄기]가 잘못된 거예요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 7
+    },
+    {
+      "type": "narration",
+      "text": "뒷면에 [orange:10달러]를 먼저 찍고",
+      "broll_t": 179.3,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/24354.mp4",
+          "t": 2.5,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 10,
+      "to_id": 10,
+      "subs": [
+        "@손님 앞면도 10달러로 찍어야 하는데"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 15
+    },
+    {
+      "type": "narration",
+      "text": "실수로 [red:20달러]를 찍었대요",
+      "broll_t": 141.52,
+      "broll_id": 0,
+      "sfx": "surprise/042_마법봉"
+    },
+    {
+      "type": "narration",
+      "text": "별명도 무려 [yellow:오류의 왕]",
+      "broll_t": 66.8,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 34,
+      "to_id": 34,
+      "subs": [
+        "@첨리 제 눈엔 [green:완벽]한데요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "narration",
+      "text": "얼마를 원하냐고 묻자",
+      "broll_t": 39.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 37,
+      "to_id": 37,
+      "subs": [
+        "{big} @손님 [yellow:4,900만원]이요!"
+      ],
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 38,
+      "to_id": 38,
+      "subs": [
+        "@첨리 30달러치곤 [orange:큰돈]이네요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "결국 [cyan:지폐 전문가]를 부르는데",
+      "broll_t": 162.6,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "narration",
+      "text": "그냥 쓰면 고작 [red:4만2천원]",
+      "broll_t": 168.85,
+      "broll_id": 0,
+      "sfx": "question/144_띠용(빠른)",
+      "ext": [
+        {
+          "file": "ext/18297.mp4",
+          "t": 9.8,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 54,
+      "to_id": 54,
+      "subs": [
+        "@전문가 그럼 [red:손해] 좀 보시죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 72,
+      "to_id": 72,
+      "subs": [
+        "@첨리 그래서 [orange:얼마]짜리예요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "보통은 [green:4,200만원], 최고로 잘 받으면",
+      "broll_t": 173.95,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동"
+    },
+    {
+      "type": "clip",
+      "from_id": 75,
+      "to_id": 75,
+      "subs": [
+        "{big} @전문가 [yellow:5,600만원]!"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false,
+      "drop_end_words": 5
+    },
+    {
+      "type": "narration",
+      "text": "자신감이 붙은 손님",
+      "broll_t": 197.53,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 87,
+      "to_id": 87,
+      "subs": [
+        "@손님 여전히 [yellow:4,900만원]이요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "첨리가 조심스레 부른 값은",
+      "broll_t": 199.45,
+      "broll_id": 0,
+      "sfx": "pop/008_팝"
+    },
+    {
+      "type": "clip",
+      "from_id": 92,
+      "to_id": 92,
+      "subs": [
+        "{big} @첨리 [yellow:2,800만원]!"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false,
+      "drop_end_words": 7
+    },
+    {
+      "type": "clip",
+      "from_id": 95,
+      "to_id": 96,
+      "subs": [
+        "@손님 그건 [red:안 되겠네요]",
+        "{big} @손님 [yellow:3,850만원]?"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 98,
+      "to_id": 98,
+      "subs": [
+        "@첨리 이게 [orange:마지막 제안]이에요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "[green:3,080만원]까지 올려 보지만",
+      "broll_t": 252.72,
+      "broll_id": 0,
+      "sfx": "cash/467_코인4"
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 103,
+      "subs": [
+        "@손님 [yellow:3,500만원] 밑으론 안 돼요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[green:420만원] 차이로 결국 [red:거래 불발]",
+      "broll_t": 267.3,
+      "broll_id": 0,
+      "sfx": "fail/019_삐삑 (오답 -짧은)"
+    },
+    {
+      "type": "clip",
+      "from_id": 110,
+      "to_id": 110,
+      "subs": [
+        "@손님 3,080만원은 [red:말도 안 되죠]"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "정부가 이 지폐를 급히 거둬들였지만",
+      "broll_t": 94.3,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "겨우 [cyan:26, 27장]쯤 빠져나갔대요",
+      "broll_t": 182.75,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 94.23,
+      "to": 99.67,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 5.03,
+      "to": 7.83,
+      "cx": 0.33,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 7.83,
+      "to": 10.73,
+      "cx": 0.67,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 10.73,
+      "to": 16.37,
+      "cx": 0.4,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 44.83,
+      "to": 48.67,
+      "cx": 0.63,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 179.23,
+      "to": 184.73,
+      "cx": 0.58,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 52.43,
+      "to": 55.4,
+      "cx": 0.27,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 141.5,
+      "to": 143.23,
+      "cx": 0.6,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 66.7,
+      "to": 72.23,
+      "cx": 0.56,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 99.67,
+      "to": 104.73,
+      "cx": 0.6,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 39.57,
+      "to": 41.17,
+      "cx": 0.33,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 107.47,
+      "to": 109.83,
+      "cx": 0.47,
+      "cy": 0.36,
+      "h": 0.7
+    },
+    {
+      "from": 109.83,
+      "to": 112.67,
+      "cx": 0.35,
+      "cy": 0.39,
+      "h": 0.76
+    },
+    {
+      "from": 112.67,
+      "to": 115.17,
+      "cx": 0.74,
+      "cy": 0.36,
+      "h": 0.7
+    },
+    {
+      "from": 162.5,
+      "to": 166.3,
+      "cx": 0.55,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 168.8,
+      "to": 170.87,
+      "cx": 0.62,
+      "cy": 0.42,
+      "h": 0.8
+    },
+    {
+      "from": 143.23,
+      "to": 144.8,
+      "cx": 0.67,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 184.73,
+      "to": 187.1,
+      "cx": 0.42,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 173.93,
+      "to": 176.33,
+      "cx": 0.62,
+      "cy": 0.42,
+      "h": 0.8
+    },
+    {
+      "from": 195,
+      "to": 197.5,
+      "cx": 0.66,
+      "cy": 0.4,
+      "h": 0.76
+    },
+    {
+      "from": 197.5,
+      "to": 199.43,
+      "cx": 0.55,
+      "cy": 0.42,
+      "h": 0.8
+    },
+    {
+      "from": 217.3,
+      "to": 220.93,
+      "cx": 0.29,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 199.43,
+      "to": 201.57,
+      "cx": 0.58,
+      "cy": 0.42,
+      "h": 0.8
+    },
+    {
+      "from": 235.2,
+      "to": 240.93,
+      "cx": 0.6,
+      "cy": 0.38,
+      "h": 0.74
+    },
+    {
+      "from": 240.93,
+      "to": 248.17,
+      "cx": 0.3,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 248.17,
+      "to": 252.7,
+      "cx": 0.73,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 252.7,
+      "to": 254.97,
+      "cx": 0.74,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 260.73,
+      "to": 267.23,
+      "cx": 0.29,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 267.23,
+      "to": 270.63,
+      "cx": 0.68,
+      "cy": 0.39,
+      "h": 0.77
+    },
+    {
+      "from": 273.63,
+      "to": 280.77,
+      "cx": 0.66,
+      "cy": 0.4,
+      "h": 0.78
+    }
+  ]
+}

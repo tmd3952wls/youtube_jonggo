@@ -1,0 +1,29 @@
+{
+ "text": "첨리가 조심스레 부른 값은",
+ "words": [
+  {
+   "word": "첨리가",
+   "start": 0.061,
+   "end": 0.486,
+   "aligned": true
+  },
+  {
+   "word": "조심스레",
+   "start": 0.567,
+   "end": 1.032,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 1.093,
+   "end": 1.235,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 1.295,
+   "end": 1.558,
+   "aligned": true
+  }
+ ]
+}

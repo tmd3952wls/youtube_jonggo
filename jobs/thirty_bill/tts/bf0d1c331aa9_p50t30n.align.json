@@ -1,0 +1,29 @@
+{
+ "text": "뒷면에 10달러를 먼저 찍고",
+ "words": [
+  {
+   "word": "뒷면에",
+   "start": 0.04,
+   "end": 0.383,
+   "aligned": true
+  },
+  {
+   "word": "10달러를",
+   "start": 0.503,
+   "end": 0.926,
+   "aligned": true
+  },
+  {
+   "word": "먼저",
+   "start": 0.987,
+   "end": 1.228,
+   "aligned": true
+  },
+  {
+   "word": "찍고",
+   "start": 1.329,
+   "end": 1.51,
+   "aligned": true
+  }
+ ]
+}

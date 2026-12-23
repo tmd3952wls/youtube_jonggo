@@ -1,0 +1,29 @@
+{
+ "text": "앞은 20달러, 뒤집으면 10달러",
+ "words": [
+  {
+   "word": "앞은",
+   "start": 0.02,
+   "end": 0.281,
+   "aligned": true
+  },
+  {
+   "word": "20달러,",
+   "start": 0.442,
+   "end": 0.863,
+   "aligned": true
+  },
+  {
+   "word": "뒤집으면",
+   "start": 0.963,
+   "end": 1.365,
+   "aligned": true
+  },
+  {
+   "word": "10달러",
+   "start": 1.385,
+   "end": 1.827,
+   "aligned": true
+  }
+ ]
+}

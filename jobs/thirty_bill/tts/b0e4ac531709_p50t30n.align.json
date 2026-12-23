@@ -1,0 +1,29 @@
+{
+ "text": "실수로 20달러를 찍어 버렸대요",
+ "words": [
+  {
+   "word": "실수로",
+   "start": 0.081,
+   "end": 0.404,
+   "aligned": true
+  },
+  {
+   "word": "20달러를",
+   "start": 0.445,
+   "end": 0.99,
+   "aligned": true
+  },
+  {
+   "word": "찍어",
+   "start": 1.071,
+   "end": 1.253,
+   "aligned": true
+  },
+  {
+   "word": "버렸대요",
+   "start": 1.334,
+   "end": 1.839,
+   "aligned": true
+  }
+ ]
+}

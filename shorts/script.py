@@ -246,17 +246,19 @@ def add_krw_paren(text, rate=KRW_RATE):
 
 def validate(plan, transcript, rate=KRW_RATE):
     """대본 형식 점검. 고칠 수 있는 건 고치고(달러 금액 → 원화로 변환), 치명적이면 예외."""
+    # "keep_usd": true → 달러가 값이 아니라 물건 이름인 대본(예: 30달러 지폐)은 원화 자동 환산을 하지 않음 (값은 대본에 원화로 직접 적음)
+    conv = (lambda x, _rate: x) if plan.get("keep_usd") else add_krw
     from .sfxlib import CATEGORIES
     ids = {t["id"] for t in transcript}
     assert len(plan.get("title_lines", [])) >= 1, "title_lines 가 비어 있음"
     if plan.get("pinned_comment"):  # 고정댓글은 '10만 달러(약 1억 4천만 원)' 처럼 달러 + 원화 병기 (사용자 예시 형식)
         plan["pinned_comment"] = add_krw_paren(plan["pinned_comment"], rate)
     for ln in plan["title_lines"]:
-        ln["text"] = add_krw(ln["text"], rate)
+        ln["text"] = conv(ln["text"], rate)
     up = plan.get("upload", {})
     for k in ("title", "description"):
         if up.get(k):
-            up[k] = add_krw(up[k], rate)
+            up[k] = conv(up[k], rate)
     for i, s in enumerate(plan["segments"]):
         if s.get("sfx"):
             base_sfx = str(s["sfx"]).split("/", 1)[0]
@@ -264,7 +266,7 @@ def validate(plan, transcript, rate=KRW_RATE):
                 s["sfx"] = None  # 모르는 효과음 이름은 무시
         if s["type"] == "narration":
             assert s.get("text"), f"segment {i}: 내레이션 text 없음"
-            s["text"] = add_krw(s["text"], rate)
+            s["text"] = conv(s["text"], rate)
             if s.get("broll_id") not in ids:
                 s["broll_id"] = min(ids)
         elif s["type"] == "clip":
@@ -272,7 +274,7 @@ def validate(plan, transcript, rate=KRW_RATE):
                 f"segment {i}: clip id 범위 오류 {s['from_id']}~{s['to_id']}"
             n = s["to_id"] - s["from_id"] + 1
             subs = s.get("subs", [])
-            s["subs"] = [add_krw(x, rate) for x in (subs + [""] * n)[:n]]
+            s["subs"] = [conv(x, rate) for x in (subs + [""] * n)[:n]]
         else:
             raise ValueError(f"segment {i}: 알 수 없는 type {s['type']}")
     return plan

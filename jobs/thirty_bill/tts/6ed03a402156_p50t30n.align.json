@@ -1,0 +1,23 @@
+{
+ "text": "30달러 지폐가 4,900만원!",
+ "words": [
+  {
+   "word": "30달러",
+   "start": 0.303,
+   "end": 0.566,
+   "aligned": true
+  },
+  {
+   "word": "지폐가",
+   "start": 0.627,
+   "end": 0.95,
+   "aligned": true
+  },
+  {
+   "word": "4,900만원!",
+   "start": 1.051,
+   "end": 1.476,
+   "aligned": true
+  }
+ ]
+}

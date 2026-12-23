@@ -1,0 +1,23 @@
+{
+ "text": "자신감이 붙은 손님",
+ "words": [
+  {
+   "word": "자신감이",
+   "start": 0.02,
+   "end": 0.505,
+   "aligned": true
+  },
+  {
+   "word": "붙은",
+   "start": 0.586,
+   "end": 0.808,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 0.889,
+   "end": 1.071,
+   "aligned": true
+  }
+ ]
+}

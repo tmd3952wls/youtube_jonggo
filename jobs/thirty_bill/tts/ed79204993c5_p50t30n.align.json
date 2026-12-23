@@ -1,0 +1,23 @@
+{
+ "text": "3,080만원까지 올려 보지만",
+ "words": [
+  {
+   "word": "3,080만원까지",
+   "start": 0.343,
+   "end": 1.151,
+   "aligned": true
+  },
+  {
+   "word": "올려",
+   "start": 1.211,
+   "end": 1.393,
+   "aligned": true
+  },
+  {
+   "word": "보지만",
+   "start": 1.474,
+   "end": 1.716,
+   "aligned": true
+  }
+ ]
+}

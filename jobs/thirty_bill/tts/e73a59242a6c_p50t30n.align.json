@@ -1,0 +1,29 @@
+{
+ "text": "별명도 무려 오류의 왕",
+ "words": [
+  {
+   "word": "별명도",
+   "start": 0.02,
+   "end": 0.443,
+   "aligned": true
+  },
+  {
+   "word": "무려",
+   "start": 0.503,
+   "end": 0.704,
+   "aligned": true
+  },
+  {
+   "word": "오류의",
+   "start": 0.805,
+   "end": 1.127,
+   "aligned": true
+  },
+  {
+   "word": "왕",
+   "start": 1.227,
+   "end": 1.248,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "보통은 4,200만원, 최고로 잘 받으면",
+ "words": [
+  {
+   "word": "보통은",
+   "start": 0.04,
+   "end": 0.401,
+   "aligned": true
+  },
+  {
+   "word": "4,200만원,",
+   "start": 0.782,
+   "end": 1.344,
+   "aligned": true
+  },
+  {
+   "word": "최고로",
+   "start": 1.444,
+   "end": 1.745,
+   "aligned": true
+  },
+  {
+   "word": "잘",
+   "start": 1.826,
+   "end": 1.946,
+   "aligned": true
+  },
+  {
+   "word": "받으면",
+   "start": 2.026,
+   "end": 2.267,
+   "aligned": true
+  }
+ ]
+}

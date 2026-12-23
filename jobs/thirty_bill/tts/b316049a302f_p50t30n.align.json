@@ -1,0 +1,29 @@
+{
+ "text": "그냥 쓰면 고작 4만2천원",
+ "words": [
+  {
+   "word": "그냥",
+   "start": 0.0,
+   "end": 0.202,
+   "aligned": true
+  },
+  {
+   "word": "쓰면",
+   "start": 0.304,
+   "end": 0.506,
+   "aligned": true
+  },
+  {
+   "word": "고작",
+   "start": 0.587,
+   "end": 0.79,
+   "aligned": true
+  },
+  {
+   "word": "4만2천원",
+   "start": 0.81,
+   "end": 1.478,
+   "aligned": true
+  }
+ ]
+}

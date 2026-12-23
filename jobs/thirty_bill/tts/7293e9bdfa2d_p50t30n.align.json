@@ -1,0 +1,29 @@
+{
+ "text": "겨우 26, 27장쯤 빠져나갔대요",
+ "words": [
+  {
+   "word": "겨우",
+   "start": 0.04,
+   "end": 0.241,
+   "aligned": true
+  },
+  {
+   "word": "26,",
+   "start": 0.261,
+   "end": 0.482,
+   "aligned": true
+  },
+  {
+   "word": "27장쯤",
+   "start": 0.542,
+   "end": 1.306,
+   "aligned": true
+  },
+  {
+   "word": "빠져나갔대요",
+   "start": 1.386,
+   "end": 2.13,
+   "aligned": true
+  }
+ ]
+}

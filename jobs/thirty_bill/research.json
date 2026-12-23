@@ -1,0 +1,45 @@
+{
+ "company": "Collector Fred shows Chumlee a 1974 $20/$10 double-denomination error note ('$30 bill')",
+ "product": "Pawn Stars clip '1974 Misprinted $30 Bill (Season 14)' (YouTube JXtM7W8tWsc, about 13.3M views)",
+ "facts": [
+  {
+   "fact": "$20 front, $10 back, series 1974",
+   "source": "broadcast transcript 10.9-16.2, 40-41s"
+  },
+  {
+   "fact": "Backs printed first with $10, then fronts accidentally printed with $20",
+   "source": "broadcast transcript 48.8-57.3s"
+  },
+  {
+   "fact": "Double-denomination errors are known as 'the king of errors'",
+   "source": "on-screen caption 18-30s"
+  },
+  {
+   "fact": "Asking price $35,000 (4,900만원)",
+   "source": "broadcast transcript 107.6-110s"
+  },
+  {
+   "fact": "Expert: auction value 30,000 on an average day, 40,000 on the greatest day (4,200만~5,600만원)",
+   "source": "broadcast transcript 187-198.5s"
+  },
+  {
+   "fact": "Chumlee 20,000 -> seller 27,500 -> Chumlee 22,000 last offer -> seller not below 25,000 -> no deal",
+   "source": "broadcast transcript 231-268s"
+  },
+  {
+   "fact": "Seller afterwards: 22K was out of the question",
+   "source": "broadcast transcript 273-275.5s"
+  },
+  {
+   "fact": "The Fed retrieved as many as they could; maybe 26, 27 escaped",
+   "source": "broadcast transcript 149.6-157.4s"
+  }
+ ],
+ "sources": [
+  "https://www.youtube.com/watch?v=JXtM7W8tWsc",
+  "https://www.history.com/shows/pawn-stars/season-14/episode-30"
+ ],
+ "exchange_rate": "1 USD = 1,400 KRW",
+ "epilogue_note": "No confirmed post-show sale found; epilogue uses the broadcast fact that about 26-27 notes escaped.",
+ "ext_clips": "Mixkit free stock: 24354 (woman counting dollars), 18297 (wallet with banknotes)"
+}

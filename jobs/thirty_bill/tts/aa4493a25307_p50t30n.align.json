@@ -1,0 +1,35 @@
+{
+ "text": "420만원 차이로 결국 거래 불발",
+ "words": [
+  {
+   "word": "420만원",
+   "start": 0.06,
+   "end": 0.583,
+   "aligned": true
+  },
+  {
+   "word": "차이로",
+   "start": 0.663,
+   "end": 0.884,
+   "aligned": true
+  },
+  {
+   "word": "결국",
+   "start": 0.964,
+   "end": 1.185,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.266,
+   "end": 1.447,
+   "aligned": true
+  },
+  {
+   "word": "불발",
+   "start": 1.527,
+   "end": 1.708,
+   "aligned": true
+  }
+ ]
+}
