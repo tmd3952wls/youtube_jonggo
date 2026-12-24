@@ -1,0 +1,507 @@
+{
+  "title_lines": [
+    {
+      "text": "크리스마스에 받은",
+      "color": "yellow"
+    },
+    {
+      "text": "자전거의 충격 가격",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "크리스마스 선물 자전거, 값이 2,800만원?!",
+    "description": "열 살 크리스마스에 선물 받은 우주선 모양 자전거 '스페이스랜더'! 2,800만원을 부른 손님과 첨리의 흥정, 그리고 10년 만의 첫 보너스까지. #전당포사나이들 #크리스마스 #희귀자전거 #첨리 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "스페이스랜더",
+      "희귀자전거",
+      "크리스마스선물",
+      "빈티지자전거",
+      "첨리",
+      "흥정",
+      "보너스"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "선물 받은 자전거가 [big:yellow:2,800만원]!",
+      "broll_t": 84.05,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "운전하던 [cyan:첨리]가 딱 발견했죠",
+      "broll_t": 132.2,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "narration",
+      "text": "보통 자전거와 달리 [cyan:우주선]을 닮았는데",
+      "broll_t": 22.3,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/41875.mp4",
+          "t": 2.2,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "프랑스 박물관에서 똑같은 걸 보자",
+      "broll_t": 58.27,
+      "broll_id": 0,
+      "sfx": "surprise/042_마법봉"
+    },
+    {
+      "type": "clip",
+      "from_id": 20,
+      "to_id": 20,
+      "subs": [
+        "@손님 [red:분위기] 확 깨졌죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 22,
+      "to_id": 22,
+      "subs": [
+        "@손님 신혼여행보다 [orange:자전거]에 더 설렜거든요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "열 살 [pink:크리스마스]에 받아 평생 아꼈지만",
+      "broll_t": 81.17,
+      "broll_id": 0,
+      "sfx": "ding/185_Ting",
+      "ext": [
+        {
+          "file": "ext/41888.mp4",
+          "t": 5.6,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 43,
+      "to_id": 43,
+      "subs": [
+        "@손님 [red:소송]이 생겨서 돈이 급해요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "얼마를 원하냐고 묻자",
+      "broll_t": 99.7,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 47,
+      "to_id": 47,
+      "subs": [
+        "{big} @손님 [yellow:2,800만원]이요!"
+      ],
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 48,
+      "to_id": 48,
+      "subs": [
+        "@첨리 어우야…"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 49,
+      "to_id": 49,
+      "subs": [
+        "{big} @첨리 [yellow:980만원] 어때요?"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 51,
+      "to_id": 51,
+      "subs": [
+        "@첨리 [green:현금]으로 바로요!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 52,
+      "to_id": 52,
+      "subs": [
+        "{big} @손님 [yellow:1,680만원]은요?"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[green:1,190만원]을 부르자 머리를 싸매더니",
+      "broll_t": 115.4,
+      "broll_id": 0,
+      "sfx": "question/144_띠용(빠른)"
+    },
+    {
+      "type": "narration",
+      "text": "[green:1,260만원]이면 판다는 손님",
+      "broll_t": 118.7,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "narration",
+      "text": "첨리가 딱 [orange:42만원]만 더 깎자",
+      "broll_t": 88.3,
+      "broll_id": 0,
+      "sfx": "pop/008_팝"
+    },
+    {
+      "type": "clip",
+      "from_id": 60,
+      "to_id": 61,
+      "subs": [
+        "@손님 [red:재판]이 코앞이라…",
+        "@손님 좋아요!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[green:1,218만원]에 극적으로 거래 성사",
+      "broll_t": 128.9,
+      "broll_id": 0,
+      "sfx": "success/341_짜잔_금관악기"
+    },
+    {
+      "type": "narration",
+      "text": "그런데 가게로 돌아오자",
+      "broll_t": 159.4,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 75,
+      "to_id": 75,
+      "subs": [
+        "@코리 누가 그런 [red:큰돈]을 쓰래!"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 100,
+      "to_id": 100,
+      "subs": [
+        "@릭 [yellow:1,260만원]도 안 주고 샀죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "비싸면 [green:2,800만원]까지 가는 자전거",
+      "broll_t": 61.0,
+      "broll_id": 0,
+      "sfx": "ding/239_정답음_띠롱_띵동"
+    },
+    {
+      "type": "clip",
+      "from_id": 104,
+      "to_id": 104,
+      "subs": [
+        "@릭 그래서 [orange:보너스] 줄 거예요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "10년 만에 받은 첫 보너스 [big:yellow:140만원]!",
+      "broll_t": 236.75,
+      "broll_id": 0,
+      "sfx": "cash/467_코인4"
+    },
+    {
+      "type": "clip",
+      "from_id": 109,
+      "to_id": 109,
+      "subs": [
+        "@첨리 와, [green:고마워요]!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 118,
+      "to_id": 118,
+      "subs": [
+        "@첨리 이걸로 [yellow:금니 그릴] 낄래요!"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 120,
+      "to_id": 120,
+      "subs": [
+        "@영감님 금 그릴엔 [orange:햄버거] 못 굽는다"
+      ],
+      "sfx": "question/103_띠요용(바운스)",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "narration",
+      "text": "출시 땐 고작 [red:12만5천원]이었는데",
+      "broll_t": 135.4,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "안 팔려서 겨우 [cyan:522대]만 나왔대요",
+      "broll_t": 50.5,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 83.9,
+      "to": 87.47,
+      "cx": 0.58,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 131.77,
+      "to": 135.3,
+      "cx": 0.35,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 60.8,
+      "to": 65.7,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 233,
+      "to": 236.7,
+      "cx": 0.38,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 87.47,
+      "to": 92.47,
+      "cx": 0.53,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 20.77,
+      "to": 26.23,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 58.23,
+      "to": 60.8,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 43.03,
+      "to": 50.43,
+      "cx": 0.58,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 81.13,
+      "to": 83.9,
+      "cx": 0.58,
+      "cy": 0.4,
+      "h": 0.78
+    },
+    {
+      "from": 92.47,
+      "to": 97.8,
+      "cx": 0.6,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 99.67,
+      "to": 101.73,
+      "cx": 0.6,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 101.73,
+      "to": 103.47,
+      "cx": 0.68,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 103.47,
+      "to": 104.63,
+      "cx": 0.49,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 106.07,
+      "to": 110.5,
+      "cx": 0.53,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 110.5,
+      "to": 112.6,
+      "cx": 0.7,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 115.33,
+      "to": 121.5,
+      "cx": 0.52,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 97.8,
+      "to": 99.67,
+      "cx": 0.5,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 126.53,
+      "to": 128.5,
+      "cx": 0.54,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 128.5,
+      "to": 131.77,
+      "cx": 0.62,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 159.37,
+      "to": 160.9,
+      "cx": 0.52,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 162.53,
+      "to": 165.4,
+      "cx": 0.67,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 223,
+      "to": 229.93,
+      "cx": 0.38,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 236.7,
+      "to": 239.73,
+      "cx": 0.6,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 242,
+      "to": 245.17,
+      "cx": 0.57,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 265.77,
+      "to": 272.93,
+      "cx": 0.55,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 272.93,
+      "to": 277.33,
+      "cx": 0.52,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 135.33,
+      "to": 138.33,
+      "cx": 0.52,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 50.43,
+      "to": 54.33,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

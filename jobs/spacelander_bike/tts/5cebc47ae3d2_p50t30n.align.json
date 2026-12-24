@@ -1,0 +1,29 @@
+{
+ "text": "1,218만원에 극적으로 거래 성사",
+ "words": [
+  {
+   "word": "1,218만원에",
+   "start": 0.323,
+   "end": 1.029,
+   "aligned": true
+  },
+  {
+   "word": "극적으로",
+   "start": 1.09,
+   "end": 1.433,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.513,
+   "end": 1.675,
+   "aligned": true
+  },
+  {
+   "word": "성사",
+   "start": 1.735,
+   "end": 1.937,
+   "aligned": true
+  }
+ ]
+}

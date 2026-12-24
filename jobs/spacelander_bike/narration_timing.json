@@ -1,0 +1,236 @@
+[
+  {
+    "text": "선물 받은 자전거가",
+    "start": 0.0,
+    "end": 1.058,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.067
+  },
+  {
+    "text": "2,800만원!",
+    "start": 1.058,
+    "end": 2.067,
+    "method": "whisperx",
+    "prop_start": 0.676,
+    "seg_start": 0.0,
+    "seg_end": 2.067
+  },
+  {
+    "text": "운전하던 첨리가",
+    "start": 2.067,
+    "end": 2.94,
+    "method": "whisperx",
+    "prop_start": 2.067,
+    "seg_start": 2.067,
+    "seg_end": 3.767
+  },
+  {
+    "text": "딱 발견했죠",
+    "start": 2.94,
+    "end": 3.773,
+    "method": "whisperx",
+    "prop_start": 3.285,
+    "seg_start": 2.067,
+    "seg_end": 3.767
+  },
+  {
+    "text": "보통 자전거와 달리",
+    "start": 3.767,
+    "end": 4.909,
+    "method": "whisperx",
+    "prop_start": 3.767,
+    "seg_start": 3.767,
+    "seg_end": 6.067
+  },
+  {
+    "text": "우주선을 닮았는데",
+    "start": 4.909,
+    "end": 6.067,
+    "method": "whisperx",
+    "prop_start": 4.653,
+    "seg_start": 3.767,
+    "seg_end": 6.067
+  },
+  {
+    "text": "프랑스 박물관에서",
+    "start": 6.067,
+    "end": 7.05,
+    "method": "whisperx",
+    "prop_start": 6.067,
+    "seg_start": 6.067,
+    "seg_end": 7.967
+  },
+  {
+    "text": "똑같은 걸 보자",
+    "start": 7.05,
+    "end": 7.972,
+    "method": "whisperx",
+    "prop_start": 7.075,
+    "seg_start": 6.067,
+    "seg_end": 7.967
+  },
+  {
+    "text": "열 살 크리스마스에",
+    "start": 10.8,
+    "end": 11.753,
+    "method": "whisperx",
+    "prop_start": 10.8,
+    "seg_start": 10.8,
+    "seg_end": 13.167
+  },
+  {
+    "text": "받아 평생 아꼈지만",
+    "start": 11.753,
+    "end": 13.167,
+    "method": "whisperx",
+    "prop_start": 12.278,
+    "seg_start": 10.8,
+    "seg_end": 13.167
+  },
+  {
+    "text": "얼마를 원하냐고 묻자",
+    "start": 15.5,
+    "end": 16.8,
+    "method": "whisperx",
+    "prop_start": 15.5,
+    "seg_start": 15.5,
+    "seg_end": 16.8
+  },
+  {
+    "text": "1,190만원을 부르자",
+    "start": 21.633,
+    "end": 22.807,
+    "method": "whisperx",
+    "prop_start": 21.633,
+    "seg_start": 21.633,
+    "seg_end": 23.767
+  },
+  {
+    "text": "머리를 싸매더니",
+    "start": 22.807,
+    "end": 23.767,
+    "method": "whisperx",
+    "prop_start": 23.153,
+    "seg_start": 21.633,
+    "seg_end": 23.767
+  },
+  {
+    "text": "1,260만원이면",
+    "start": 23.767,
+    "end": 24.968,
+    "method": "whisperx",
+    "prop_start": 23.767,
+    "seg_start": 23.767,
+    "seg_end": 25.733
+  },
+  {
+    "text": "판다는 손님",
+    "start": 24.968,
+    "end": 25.733,
+    "method": "whisperx",
+    "prop_start": 25.213,
+    "seg_start": 23.767,
+    "seg_end": 25.733
+  },
+  {
+    "text": "첨리가 딱 42만원만 더 깎자",
+    "start": 25.733,
+    "end": 27.7,
+    "method": "whisperx",
+    "prop_start": 25.733,
+    "seg_start": 25.733,
+    "seg_end": 27.7
+  },
+  {
+    "text": "1,218만원에",
+    "start": 29.233,
+    "end": 30.273,
+    "method": "whisperx",
+    "prop_start": 29.233,
+    "seg_start": 29.233,
+    "seg_end": 31.3
+  },
+  {
+    "text": "극적으로 거래 성사",
+    "start": 30.273,
+    "end": 31.3,
+    "method": "whisperx",
+    "prop_start": 30.5,
+    "seg_start": 29.233,
+    "seg_end": 31.3
+  },
+  {
+    "text": "그런데 가게로 돌아오자",
+    "start": 31.3,
+    "end": 32.733,
+    "method": "whisperx",
+    "prop_start": 31.3,
+    "seg_start": 31.3,
+    "seg_end": 32.733
+  },
+  {
+    "text": "비싸면 2,800만원까지 가는 자전거",
+    "start": 36.167,
+    "end": 38.1,
+    "method": "whisperx",
+    "prop_start": 36.167,
+    "seg_start": 36.167,
+    "seg_end": 38.1
+  },
+  {
+    "text": "10년 만에 받은 첫",
+    "start": 39.3,
+    "end": 40.316,
+    "method": "whisperx",
+    "prop_start": 39.3,
+    "seg_start": 39.3,
+    "seg_end": 41.533
+  },
+  {
+    "text": "보너스 140만원!",
+    "start": 40.316,
+    "end": 41.533,
+    "method": "whisperx",
+    "prop_start": 40.022,
+    "seg_start": 39.3,
+    "seg_end": 41.533
+  },
+  {
+    "text": "출시 땐 고작",
+    "start": 45.467,
+    "end": 46.241,
+    "method": "whisperx",
+    "prop_start": 45.467,
+    "seg_start": 45.467,
+    "seg_end": 47.567
+  },
+  {
+    "text": "12만5천원이었는데",
+    "start": 46.241,
+    "end": 47.567,
+    "method": "whisperx",
+    "prop_start": 46.109,
+    "seg_start": 45.467,
+    "seg_end": 47.567
+  },
+  {
+    "text": "안 팔려서 겨우",
+    "start": 47.567,
+    "end": 48.367,
+    "method": "whisperx",
+    "prop_start": 47.567,
+    "seg_start": 47.567,
+    "seg_end": 49.7
+  },
+  {
+    "text": "522대만 나왔대요",
+    "start": 48.367,
+    "end": 49.7,
+    "method": "whisperx",
+    "prop_start": 48.176,
+    "seg_start": 47.567,
+    "seg_end": 49.7
+  }
+]

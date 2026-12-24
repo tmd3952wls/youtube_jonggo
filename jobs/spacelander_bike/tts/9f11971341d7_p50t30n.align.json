@@ -1,0 +1,35 @@
+{
+ "text": "보통 자전거와 달리 우주선을 닮았는데",
+ "words": [
+  {
+   "word": "보통",
+   "start": 0.02,
+   "end": 0.263,
+   "aligned": true
+  },
+  {
+   "word": "자전거와",
+   "start": 0.364,
+   "end": 0.829,
+   "aligned": true
+  },
+  {
+   "word": "달리",
+   "start": 0.889,
+   "end": 1.112,
+   "aligned": true
+  },
+  {
+   "word": "우주선을",
+   "start": 1.192,
+   "end": 1.597,
+   "aligned": true
+  },
+  {
+   "word": "닮았는데",
+   "start": 1.677,
+   "end": 2.142,
+   "aligned": true
+  }
+ ]
+}

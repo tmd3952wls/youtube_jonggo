@@ -1,0 +1,41 @@
+{
+ "text": "10년 만에 받은 첫 보너스 140만원!",
+ "words": [
+  {
+   "word": "10년",
+   "start": 0.08,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "만에",
+   "start": 0.422,
+   "end": 0.583,
+   "aligned": true
+  },
+  {
+   "word": "받은",
+   "start": 0.623,
+   "end": 0.784,
+   "aligned": true
+  },
+  {
+   "word": "첫",
+   "start": 0.845,
+   "end": 0.965,
+   "aligned": true
+  },
+  {
+   "word": "보너스",
+   "start": 1.066,
+   "end": 1.347,
+   "aligned": true
+  },
+  {
+   "word": "140만원!",
+   "start": 1.367,
+   "end": 1.79,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "text": "열 살 크리스마스에 받아 평생 아꼈지만",
+ "words": [
+  {
+   "word": "열",
+   "start": 0.04,
+   "end": 0.14,
+   "aligned": true
+  },
+  {
+   "word": "살",
+   "start": 0.241,
+   "end": 0.321,
+   "aligned": true
+  },
+  {
+   "word": "크리스마스에",
+   "start": 0.401,
+   "end": 0.943,
+   "aligned": true
+  },
+  {
+   "word": "받아",
+   "start": 1.003,
+   "end": 1.184,
+   "aligned": true
+  },
+  {
+   "word": "평생",
+   "start": 1.264,
+   "end": 1.605,
+   "aligned": true
+  },
+  {
+   "word": "아꼈지만",
+   "start": 1.625,
+   "end": 2.047,
+   "aligned": true
+  }
+ ]
+}

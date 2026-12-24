@@ -1,0 +1,29 @@
+{
+ "text": "1,190만원을 부르자 머리를 싸매더니",
+ "words": [
+  {
+   "word": "1,190만원을",
+   "start": 0.181,
+   "end": 0.803,
+   "aligned": true
+  },
+  {
+   "word": "부르자",
+   "start": 0.883,
+   "end": 1.164,
+   "aligned": true
+  },
+  {
+   "word": "머리를",
+   "start": 1.224,
+   "end": 1.485,
+   "aligned": true
+  },
+  {
+   "word": "싸매더니",
+   "start": 1.606,
+   "end": 1.967,
+   "aligned": true
+  }
+ ]
+}

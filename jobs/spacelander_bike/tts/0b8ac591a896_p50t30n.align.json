@@ -1,0 +1,23 @@
+{
+ "text": "그런데 가게로 돌아오자",
+ "words": [
+  {
+   "word": "그런데",
+   "start": 0.02,
+   "end": 0.366,
+   "aligned": true
+  },
+  {
+   "word": "가게로",
+   "start": 0.488,
+   "end": 0.794,
+   "aligned": true
+  },
+  {
+   "word": "돌아오자",
+   "start": 0.855,
+   "end": 1.262,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "운전하던 첨리가 딱 발견했죠",
+ "words": [
+  {
+   "word": "운전하던",
+   "start": 0.02,
+   "end": 0.442,
+   "aligned": true
+  },
+  {
+   "word": "첨리가",
+   "start": 0.502,
+   "end": 0.823,
+   "aligned": true
+  },
+  {
+   "word": "딱",
+   "start": 0.923,
+   "end": 1.044,
+   "aligned": true
+  },
+  {
+   "word": "발견했죠",
+   "start": 1.124,
+   "end": 1.706,
+   "aligned": true
+  }
+ ]
+}

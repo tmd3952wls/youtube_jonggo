@@ -1,0 +1,35 @@
+{
+ "text": "프랑스 박물관에서 똑같은 걸 보자",
+ "words": [
+  {
+   "word": "프랑스",
+   "start": 0.02,
+   "end": 0.344,
+   "aligned": true
+  },
+  {
+   "word": "박물관에서",
+   "start": 0.405,
+   "end": 0.973,
+   "aligned": true
+  },
+  {
+   "word": "똑같은",
+   "start": 1.033,
+   "end": 1.358,
+   "aligned": true
+  },
+  {
+   "word": "걸",
+   "start": 1.418,
+   "end": 1.499,
+   "aligned": true
+  },
+  {
+   "word": "보자",
+   "start": 1.58,
+   "end": 1.905,
+   "aligned": true
+  }
+ ]
+}

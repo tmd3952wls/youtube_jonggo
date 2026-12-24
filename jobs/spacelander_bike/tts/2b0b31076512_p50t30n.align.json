@@ -1,0 +1,23 @@
+{
+ "text": "1,260만원이면 판다는 손님",
+ "words": [
+  {
+   "word": "1,260만원이면",
+   "start": 0.182,
+   "end": 1.17,
+   "aligned": true
+  },
+  {
+   "word": "판다는",
+   "start": 1.251,
+   "end": 1.574,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 1.654,
+   "end": 1.816,
+   "aligned": true
+  }
+ ]
+}

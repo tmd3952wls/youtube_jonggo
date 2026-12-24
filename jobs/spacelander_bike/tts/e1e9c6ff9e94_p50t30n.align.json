@@ -1,0 +1,29 @@
+{
+ "text": "선물 받은 자전거가 2,800만원!",
+ "words": [
+  {
+   "word": "선물",
+   "start": 0.06,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "받은",
+   "start": 0.363,
+   "end": 0.564,
+   "aligned": true
+  },
+  {
+   "word": "자전거가",
+   "start": 0.625,
+   "end": 1.088,
+   "aligned": true
+  },
+  {
+   "word": "2,800만원!",
+   "start": 1.108,
+   "end": 1.693,
+   "aligned": true
+  }
+ ]
+}

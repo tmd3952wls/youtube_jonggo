@@ -1,0 +1,35 @@
+{
+ "text": "첨리가 딱 42만원만 더 깎자",
+ "words": [
+  {
+   "word": "첨리가",
+   "start": 0.04,
+   "end": 0.363,
+   "aligned": true
+  },
+  {
+   "word": "딱",
+   "start": 0.444,
+   "end": 0.545,
+   "aligned": true
+  },
+  {
+   "word": "42만원만",
+   "start": 0.626,
+   "end": 1.292,
+   "aligned": true
+  },
+  {
+   "word": "더",
+   "start": 1.373,
+   "end": 1.434,
+   "aligned": true
+  },
+  {
+   "word": "깎자",
+   "start": 1.514,
+   "end": 1.757,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "안 팔려서 겨우 522대만 나왔대요",
+ "words": [
+  {
+   "word": "안",
+   "start": 0.02,
+   "end": 0.101,
+   "aligned": true
+  },
+  {
+   "word": "팔려서",
+   "start": 0.202,
+   "end": 0.547,
+   "aligned": true
+  },
+  {
+   "word": "겨우",
+   "start": 0.607,
+   "end": 0.769,
+   "aligned": true
+  },
+  {
+   "word": "522대만",
+   "start": 0.85,
+   "end": 1.356,
+   "aligned": true
+  },
+  {
+   "word": "나왔대요",
+   "start": 1.417,
+   "end": 1.903,
+   "aligned": true
+  }
+ ]
+}

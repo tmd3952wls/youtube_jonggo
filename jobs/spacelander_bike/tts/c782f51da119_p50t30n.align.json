@@ -1,0 +1,29 @@
+{
+ "text": "출시 땐 고작 12만5천원이었는데",
+ "words": [
+  {
+   "word": "출시",
+   "start": 0.08,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "땐",
+   "start": 0.342,
+   "end": 0.442,
+   "aligned": true
+  },
+  {
+   "word": "고작",
+   "start": 0.523,
+   "end": 0.684,
+   "aligned": true
+  },
+  {
+   "word": "12만5천원이었는데",
+   "start": 0.824,
+   "end": 1.91,
+   "aligned": true
+  }
+ ]
+}

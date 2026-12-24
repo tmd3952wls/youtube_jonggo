@@ -1,0 +1,29 @@
+{
+ "text": "비싸면 2,800만원까지 가는 자전거",
+ "words": [
+  {
+   "word": "비싸면",
+   "start": 0.02,
+   "end": 0.384,
+   "aligned": true
+  },
+  {
+   "word": "2,800만원까지",
+   "start": 0.424,
+   "end": 1.272,
+   "aligned": true
+  },
+  {
+   "word": "가는",
+   "start": 1.313,
+   "end": 1.454,
+   "aligned": true
+  },
+  {
+   "word": "자전거",
+   "start": 1.535,
+   "end": 1.838,
+   "aligned": true
+  }
+ ]
+}
