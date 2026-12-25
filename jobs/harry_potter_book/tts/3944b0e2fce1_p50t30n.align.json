@@ -1,0 +1,29 @@
+{
+ "text": "두 사인을 나란히 비교하자",
+ "words": [
+  {
+   "word": "두",
+   "start": 0.04,
+   "end": 0.141,
+   "aligned": true
+  },
+  {
+   "word": "사인을",
+   "start": 0.221,
+   "end": 0.503,
+   "aligned": true
+  },
+  {
+   "word": "나란히",
+   "start": 0.583,
+   "end": 0.885,
+   "aligned": true
+  },
+  {
+   "word": "비교하자",
+   "start": 0.966,
+   "end": 1.368,
+   "aligned": true
+  }
+ ]
+}

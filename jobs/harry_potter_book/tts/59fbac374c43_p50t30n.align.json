@@ -1,0 +1,41 @@
+{
+ "text": "시장에서 아예 빼야 한다던 이 책",
+ "words": [
+  {
+   "word": "시장에서",
+   "start": 0.04,
+   "end": 0.464,
+   "aligned": true
+  },
+  {
+   "word": "아예",
+   "start": 0.524,
+   "end": 0.685,
+   "aligned": true
+  },
+  {
+   "word": "빼야",
+   "start": 0.806,
+   "end": 1.028,
+   "aligned": true
+  },
+  {
+   "word": "한다던",
+   "start": 1.068,
+   "end": 1.411,
+   "aligned": true
+  },
+  {
+   "word": "이",
+   "start": 1.451,
+   "end": 1.512,
+   "aligned": true
+  },
+  {
+   "word": "책",
+   "start": 1.613,
+   "end": 1.633,
+   "aligned": true
+  }
+ ]
+}

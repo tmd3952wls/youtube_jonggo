@@ -1,0 +1,35 @@
+{
+ "text": "전 세계에서 1억2천만부나 팔린 책",
+ "words": [
+  {
+   "word": "전",
+   "start": 0.04,
+   "end": 0.162,
+   "aligned": true
+  },
+  {
+   "word": "세계에서",
+   "start": 0.262,
+   "end": 0.606,
+   "aligned": true
+  },
+  {
+   "word": "1억2천만부나",
+   "start": 0.626,
+   "end": 1.474,
+   "aligned": true
+  },
+  {
+   "word": "팔린",
+   "start": 1.555,
+   "end": 1.777,
+   "aligned": true
+  },
+  {
+   "word": "책",
+   "start": 1.858,
+   "end": 1.878,
+   "aligned": true
+  }
+ ]
+}

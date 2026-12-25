@@ -1,0 +1,29 @@
+{
+ "text": "영국에서 샀고 보증서까지 있다는데",
+ "words": [
+  {
+   "word": "영국에서",
+   "start": 0.02,
+   "end": 0.541,
+   "aligned": true
+  },
+  {
+   "word": "샀고",
+   "start": 0.602,
+   "end": 0.862,
+   "aligned": true
+  },
+  {
+   "word": "보증서까지",
+   "start": 0.942,
+   "end": 1.604,
+   "aligned": true
+  },
+  {
+   "word": "있다는데",
+   "start": 1.644,
+   "end": 2.065,
+   "aligned": true
+  }
+ ]
+}

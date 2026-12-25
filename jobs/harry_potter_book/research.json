@@ -1,0 +1,44 @@
+{
+ "company": "Seller Anton brings a signed Harry Potter and the Philosopher's Stone deluxe edition to Rick",
+ "product": "Pawn Stars clip 'UNREAL PRICE for RARE Harry Potter First Edition (Season 18)' (YouTube LIc0d5wTQkM, about 2.0M views)",
+ "facts": [
+  {
+   "fact": "Seller asks $10,000 (x1,400 = 14,000,000 KRW)",
+   "source": "broadcast transcript 37.5-43, 91.9-94.3s"
+  },
+  {
+   "fact": "Bought from a dealer in England; has a certificate of authenticity",
+   "source": "broadcast transcript 70.7-85.4s"
+  },
+  {
+   "fact": "Over 120 million copies of the book sold worldwide",
+   "source": "on-screen caption 61-66s"
+  },
+  {
+   "fact": "Deluxe edition published in 1999, gilt",
+   "source": "broadcast transcript 144-164.8s"
+  },
+  {
+   "fact": "Rowling signatures are very often forged",
+   "source": "broadcast transcript 173-177.8s"
+  },
+  {
+   "fact": "Lines gone over twice, shakiness, squished signature",
+   "source": "broadcast transcript 196-219s"
+  },
+  {
+   "fact": "Expert: in her opinion not a real signature, worth less than an unsigned copy, should be taken off the market, value zero",
+   "source": "broadcast transcript 221.6-247.6s"
+  },
+  {
+   "fact": "Rick passes; seller will probably give it to a great-grandchild",
+   "source": "broadcast transcript 258-273s"
+  }
+ ],
+ "sources": [
+  "https://www.youtube.com/watch?v=LIc0d5wTQkM"
+ ],
+ "exchange_rate": "1 USD = 1,400 KRW",
+ "epilogue_note": "No post-show sale found; epilogue uses the broadcast only.",
+ "ext_clips": "Mixkit free stock: 4897 (woman reading), 4542 (father and son reading)"
+}

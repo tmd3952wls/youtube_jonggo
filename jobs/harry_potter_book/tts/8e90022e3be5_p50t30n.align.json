@@ -1,0 +1,23 @@
+{
+ "text": "해리포터 사인본이 1,400만원!",
+ "words": [
+  {
+   "word": "해리포터",
+   "start": 0.0,
+   "end": 0.423,
+   "aligned": true
+  },
+  {
+   "word": "사인본이",
+   "start": 0.504,
+   "end": 0.846,
+   "aligned": true
+  },
+  {
+   "word": "1,400만원!",
+   "start": 0.927,
+   "end": 1.632,
+   "aligned": true
+  }
+ ]
+}

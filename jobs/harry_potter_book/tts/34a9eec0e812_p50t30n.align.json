@@ -1,0 +1,29 @@
+{
+ "text": "그래서 고서 전문가를 불렀더니",
+ "words": [
+  {
+   "word": "그래서",
+   "start": 0.02,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "고서",
+   "start": 0.322,
+   "end": 0.564,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.644,
+   "end": 1.088,
+   "aligned": true
+  },
+  {
+   "word": "불렀더니",
+   "start": 1.168,
+   "end": 1.571,
+   "aligned": true
+  }
+ ]
+}

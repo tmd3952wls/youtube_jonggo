@@ -1,0 +1,29 @@
+{
+ "text": "금박까지 두른 1999년 호화판인데",
+ "words": [
+  {
+   "word": "금박까지",
+   "start": 0.02,
+   "end": 0.505,
+   "aligned": true
+  },
+  {
+   "word": "두른",
+   "start": 0.565,
+   "end": 1.09,
+   "aligned": true
+  },
+  {
+   "word": "1999년",
+   "start": 1.171,
+   "end": 1.574,
+   "aligned": true
+  },
+  {
+   "word": "호화판인데",
+   "start": 1.655,
+   "end": 2.18,
+   "aligned": true
+  }
+ ]
+}

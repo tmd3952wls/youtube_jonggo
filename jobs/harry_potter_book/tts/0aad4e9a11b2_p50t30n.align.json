@@ -1,0 +1,29 @@
+{
+ "text": "떨린 자국에 찌그러진 글씨까지",
+ "words": [
+  {
+   "word": "떨린",
+   "start": 0.02,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "자국에",
+   "start": 0.342,
+   "end": 0.624,
+   "aligned": true
+  },
+  {
+   "word": "찌그러진",
+   "start": 0.745,
+   "end": 1.107,
+   "aligned": true
+  },
+  {
+   "word": "글씨까지",
+   "start": 1.168,
+   "end": 1.651,
+   "aligned": true
+  }
+ ]
+}

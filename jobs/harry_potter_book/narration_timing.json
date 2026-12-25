@@ -1,0 +1,137 @@
+[
+  {
+    "text": "해리포터 사인본이",
+    "start": 0.0,
+    "end": 0.877,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.633
+  },
+  {
+    "text": "1,400만원!",
+    "start": 0.877,
+    "end": 1.633,
+    "method": "whisperx",
+    "prop_start": 0.49,
+    "seg_start": 0.0,
+    "seg_end": 1.633
+  },
+  {
+    "text": "전 세계에서 1억2천만부나 팔린 책",
+    "start": 5.333,
+    "end": 7.333,
+    "method": "whisperx",
+    "prop_start": 5.333,
+    "seg_start": 5.333,
+    "seg_end": 7.333
+  },
+  {
+    "text": "영국에서 샀고",
+    "start": 7.333,
+    "end": 8.225,
+    "method": "whisperx",
+    "prop_start": 7.333,
+    "seg_start": 7.333,
+    "seg_end": 9.533
+  },
+  {
+    "text": "보증서까지 있다는데",
+    "start": 8.225,
+    "end": 9.533,
+    "method": "whisperx",
+    "prop_start": 7.982,
+    "seg_start": 7.333,
+    "seg_end": 9.533
+  },
+  {
+    "text": "그래서 고서 전문가를 불렀더니",
+    "start": 14.533,
+    "end": 16.3,
+    "method": "whisperx",
+    "prop_start": 14.533,
+    "seg_start": 14.533,
+    "seg_end": 16.3
+  },
+  {
+    "text": "금박까지 두른",
+    "start": 21.333,
+    "end": 22.454,
+    "method": "whisperx",
+    "prop_start": 21.333,
+    "seg_start": 21.333,
+    "seg_end": 23.667
+  },
+  {
+    "text": "1999년 호화판인데",
+    "start": 22.454,
+    "end": 23.667,
+    "method": "whisperx",
+    "prop_start": 21.995,
+    "seg_start": 21.333,
+    "seg_end": 23.667
+  },
+  {
+    "text": "두 사인을 나란히 비교하자",
+    "start": 29.0,
+    "end": 30.533,
+    "method": "whisperx",
+    "prop_start": 29.0,
+    "seg_start": 29.0,
+    "seg_end": 30.533
+  },
+  {
+    "text": "떨린 자국에 찌그러진 글씨까지",
+    "start": 31.967,
+    "end": 33.8,
+    "method": "whisperx",
+    "prop_start": 31.967,
+    "seg_start": 31.967,
+    "seg_end": 33.8
+  },
+  {
+    "text": "1,400만원은커녕 거래 불발",
+    "start": 44.633,
+    "end": 46.3,
+    "method": "whisperx",
+    "prop_start": 44.633,
+    "seg_start": 44.633,
+    "seg_end": 46.3
+  },
+  {
+    "text": "시장에서 아예",
+    "start": 47.633,
+    "end": 48.389,
+    "method": "whisperx",
+    "prop_start": 47.633,
+    "seg_start": 47.633,
+    "seg_end": 49.4
+  },
+  {
+    "text": "빼야 한다던 이 책",
+    "start": 48.389,
+    "end": 49.4,
+    "method": "whisperx",
+    "prop_start": 48.167,
+    "seg_start": 47.633,
+    "seg_end": 49.4
+  },
+  {
+    "text": "아마 증손주에게",
+    "start": 49.4,
+    "end": 50.426,
+    "method": "whisperx",
+    "prop_start": 49.4,
+    "seg_start": 49.4,
+    "seg_end": 51.2
+  },
+  {
+    "text": "줄 거래요",
+    "start": 50.426,
+    "end": 51.2,
+    "method": "whisperx",
+    "prop_start": 50.588,
+    "seg_start": 49.4,
+    "seg_end": 51.2
+  }
+]

@@ -1,0 +1,23 @@
+{
+ "text": "1,400만원은커녕 거래 불발",
+ "words": [
+  {
+   "word": "1,400만원은커녕",
+   "start": 0.081,
+   "end": 0.972,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.053,
+   "end": 1.236,
+   "aligned": true
+  },
+  {
+   "word": "불발",
+   "start": 1.317,
+   "end": 1.519,
+   "aligned": true
+  }
+ ]
+}

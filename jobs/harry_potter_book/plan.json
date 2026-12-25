@@ -1,0 +1,518 @@
+{
+  "title_lines": [
+    {
+      "text": "해리포터 사인본의",
+      "color": "yellow"
+    },
+    {
+      "text": "충격적인 감정가?!",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "1,400만원 부른 해리포터 사인본의 충격 감정가",
+    "description": "영국에서 산 해리포터 '마법사의 돌' 호화판, 작가 사인까지 있다며 1,400만원을 불렀는데… 고서 전문가가 진짜 사인본과 나란히 비교하자 밝혀진 반전! #전당포사나이들 #해리포터 #JK롤링 #희귀책 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "해리포터",
+      "마법사의돌",
+      "JK롤링",
+      "사인본",
+      "희귀책",
+      "감정",
+      "릭해리슨"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "해리포터 사인본이 [big:yellow:1,400만원]!",
+      "broll_t": 41.6,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 7,
+      "to_id": 8,
+      "subs": [
+        "@릭 작가가 [yellow:억만장자] 됐죠",
+        "@릭 [orange:막대기] 든 꼬마 얘기로요"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "전 세계에서 [cyan:1억2천만부]나 팔린 책",
+      "broll_t": 45.0,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/4897.mp4",
+          "t": 3.0,
+          "dur": 1.2,
+          "fx": 0.62
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "영국에서 샀고 [cyan:보증서]까지 있다는데",
+      "broll_t": 82.35,
+      "broll_id": 0,
+      "sfx": "whoosh/119_넘기는소리(장면효과)"
+    },
+    {
+      "type": "clip",
+      "from_id": 35,
+      "to_id": 35,
+      "subs": [
+        "@릭 얼마 받고 싶으세요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 36,
+      "to_id": 36,
+      "subs": [
+        "{big} @손님 [yellow:1,400만원]이요!"
+      ],
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 38,
+      "to_id": 39,
+      "subs": [
+        "@릭 맞을 수도, 아닐 수도 있죠",
+        "@릭 저는 전혀 [red:몰라요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그래서 [cyan:고서 전문가]를 불렀더니",
+      "broll_t": 118.6,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "clip",
+      "from_id": 54,
+      "to_id": 55,
+      "subs": [
+        "@전문가 [green:진짜 사인본]을 가져왔어요",
+        "@전문가 사인을 비교해 보려고요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 71,
+      "to_id": 71,
+      "subs": [
+        "@전문가 책 상태는 [green:최고]네요"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "금박까지 두른 [cyan:1999년 호화판]인데",
+      "broll_t": 159.25,
+      "broll_id": 0,
+      "sfx": "surprise/042_마법봉"
+    },
+    {
+      "type": "clip",
+      "from_id": 73,
+      "to_id": 73,
+      "subs": [
+        "@전문가 롤링은 [red:가짜 사인]이 정말 정말 많아요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 76,
+      "to_id": 77,
+      "subs": [
+        "@릭 안쪽 좀 봐 주세요",
+        "@릭 [pink:마법] 한번 부려 보시죠!"
+      ],
+      "sfx": "surprise/225_Magical",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "두 사인을 나란히 비교하자",
+      "broll_t": 189.85,
+      "broll_id": 0,
+      "sfx": "swell/253_긴장된 심장박동"
+    },
+    {
+      "type": "clip",
+      "from_id": 82,
+      "to_id": 82,
+      "subs": [
+        "@전문가 선을 [red:두 번] 그었죠?"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "떨린 자국에 [red:찌그러진] 글씨까지",
+      "broll_t": 199.15,
+      "broll_id": 0,
+      "sfx": "pop/008_팝"
+    },
+    {
+      "type": "clip",
+      "from_id": 88,
+      "to_id": 88,
+      "subs": [
+        "@전문가 [red:위조 사인]에 흔한 특징이죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 91,
+      "to_id": 92,
+      "subs": [
+        "@전문가 유감이지만…",
+        "{big} @전문가 [red:가짜] 같아요"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 93,
+      "to_id": 93,
+      "subs": [
+        "@손님 전혀 [orange:몰랐어요]…"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 94,
+      "to_id": 94,
+      "subs": [
+        "@릭 그럼 책값은요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 97,
+      "to_id": 97,
+      "subs": [
+        "@전문가 [cyan:사인 없는 책]보다 못해요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 100,
+      "to_id": 100,
+      "subs": [
+        "{big} @전문가 가치는 [red:0원]!"
+      ],
+      "sfx": "impact/014_두둥탁!",
+      "mark": false,
+      "skip_words": 6
+    },
+    {
+      "type": "clip",
+      "from_id": 108,
+      "to_id": 108,
+      "subs": [
+        "@릭 가짜라서 저는 [red:못 사요]"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[yellow:1,400만원]은커녕 [red:거래 불발]",
+      "broll_t": 259.6,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 113,
+      "to_id": 113,
+      "subs": [
+        "@손님 정말 [red:실망]했어요"
+      ],
+      "sfx": "fail/099_허무한 결말",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "시장에서 아예 [red:빼야 한다]던 이 책",
+      "broll_t": 268.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "아마 [cyan:증손주]에게 줄 거래요",
+      "broll_t": 270.8,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/4542.mp4",
+          "t": 3.6,
+          "dur": 1.2,
+          "fx": 0.42
+        }
+      ],
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 41.5,
+      "to": 46.83,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 15.93,
+      "to": 18.1,
+      "cx": 0.35,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 18.1,
+      "to": 20.4,
+      "cx": 0.44,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 82.3,
+      "to": 84.46,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 89.5,
+      "to": 91.03,
+      "cx": 0.42,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 91.03,
+      "to": 94.46,
+      "cx": 0.6,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 94.47,
+      "to": 98.63,
+      "cx": 0.41,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 118.4,
+      "to": 122.36,
+      "cx": 0.46,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 126.17,
+      "to": 130.66,
+      "cx": 0.5,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 168.13,
+      "to": 172.2,
+      "cx": 0.4,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 159.17,
+      "to": 162.33,
+      "cx": 0.4,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 173.93,
+      "to": 177.8,
+      "cx": 0.38,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 181.5,
+      "to": 183.93,
+      "cx": 0.42,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 183.93,
+      "to": 185.6,
+      "cx": 0.3,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 189.8,
+      "to": 192.26,
+      "cx": 0.48,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 197.1,
+      "to": 199.1,
+      "cx": 0.34,
+      "cy": 0.45,
+      "h": 0.8
+    },
+    {
+      "from": 199.1,
+      "to": 201.3,
+      "cx": 0.48,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 211.13,
+      "to": 217.33,
+      "cx": 0.28,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 221.23,
+      "to": 224.76,
+      "cx": 0.35,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 227.3,
+      "to": 229.9,
+      "cx": 0.62,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 229.9,
+      "to": 231.43,
+      "cx": 0.41,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 234.33,
+      "to": 240.86,
+      "cx": 0.31,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 240.86,
+      "to": 244.56,
+      "cx": 0.4,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 244.56,
+      "to": 247.56,
+      "cx": 0.33,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 257.13,
+      "to": 259.55,
+      "cx": 0.28,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 259.55,
+      "to": 261.43,
+      "cx": 0.35,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 84.46,
+      "to": 86.63,
+      "cx": 0.6,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 266.33,
+      "to": 267.9,
+      "cx": 0.34,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 267.9,
+      "to": 270.76,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 270.77,
+      "to": 271.8,
+      "cx": 0.35,
+      "cy": 0.4,
+      "h": 0.8
+    }
+  ]
+}
