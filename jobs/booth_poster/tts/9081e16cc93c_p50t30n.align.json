@@ -1,0 +1,29 @@
+{
+ "text": "진품은 세상에 딱 4장뿐이고",
+ "words": [
+  {
+   "word": "진품은",
+   "start": 0.06,
+   "end": 0.482,
+   "aligned": true
+  },
+  {
+   "word": "세상에",
+   "start": 0.562,
+   "end": 0.884,
+   "aligned": true
+  },
+  {
+   "word": "딱",
+   "start": 0.964,
+   "end": 1.064,
+   "aligned": true
+  },
+  {
+   "word": "4장뿐이고",
+   "start": 1.185,
+   "end": 1.707,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "진품 값은 무려 2억5,200만원",
+ "words": [
+  {
+   "word": "진품",
+   "start": 0.04,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 0.403,
+   "end": 0.664,
+   "aligned": true
+  },
+  {
+   "word": "무려",
+   "start": 0.745,
+   "end": 0.886,
+   "aligned": true
+  },
+  {
+   "word": "2억5,200만원",
+   "start": 0.906,
+   "end": 1.248,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "현상금은 당시 미국 역대 최고였대요",
+ "words": [
+  {
+   "word": "현상금은",
+   "start": 0.02,
+   "end": 0.464,
+   "aligned": true
+  },
+  {
+   "word": "당시",
+   "start": 0.545,
+   "end": 0.827,
+   "aligned": true
+  },
+  {
+   "word": "미국",
+   "start": 0.888,
+   "end": 1.09,
+   "aligned": true
+  },
+  {
+   "word": "역대",
+   "start": 1.17,
+   "end": 1.433,
+   "aligned": true
+  },
+  {
+   "word": "최고였대요",
+   "start": 1.554,
+   "end": 2.2,
+   "aligned": true
+  }
+ ]
+}

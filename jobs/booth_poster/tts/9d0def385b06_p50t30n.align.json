@@ -1,0 +1,23 @@
+{
+ "text": "결국 거래 불발",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.02,
+   "end": 0.265,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 0.366,
+   "end": 0.55,
+   "aligned": true
+  },
+  {
+   "word": "불발",
+   "start": 0.631,
+   "end": 0.814,
+   "aligned": true
+  }
+ ]
+}

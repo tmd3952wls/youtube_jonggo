@@ -1,0 +1,29 @@
+{
+ "text": "두 전단을 나란히 비교하자",
+ "words": [
+  {
+   "word": "두",
+   "start": 0.04,
+   "end": 0.141,
+   "aligned": true
+  },
+  {
+   "word": "전단을",
+   "start": 0.201,
+   "end": 0.543,
+   "aligned": true
+  },
+  {
+   "word": "나란히",
+   "start": 0.624,
+   "end": 0.886,
+   "aligned": true
+  },
+  {
+   "word": "비교하자",
+   "start": 0.966,
+   "end": 1.53,
+   "aligned": true
+  }
+ ]
+}

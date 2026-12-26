@@ -1,0 +1,35 @@
+{
+ "text": "손님이 떠나자 릭이 전문가를 붙잡는데",
+ "words": [
+  {
+   "word": "손님이",
+   "start": 0.06,
+   "end": 0.363,
+   "aligned": true
+  },
+  {
+   "word": "떠나자",
+   "start": 0.443,
+   "end": 0.765,
+   "aligned": true
+  },
+  {
+   "word": "릭이",
+   "start": 0.846,
+   "end": 1.027,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 1.088,
+   "end": 1.551,
+   "aligned": true
+  },
+  {
+   "word": "붙잡는데",
+   "start": 1.632,
+   "end": 2.095,
+   "aligned": true
+  }
+ ]
+}

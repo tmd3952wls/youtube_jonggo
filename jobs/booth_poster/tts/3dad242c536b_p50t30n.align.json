@@ -1,0 +1,23 @@
+{
+ "text": "마지막 가격 2억1천만원에도",
+ "words": [
+  {
+   "word": "마지막",
+   "start": 0.041,
+   "end": 0.324,
+   "aligned": true
+  },
+  {
+   "word": "가격",
+   "start": 0.385,
+   "end": 0.689,
+   "aligned": true
+  },
+  {
+   "word": "2억1천만원에도",
+   "start": 0.709,
+   "end": 1.763,
+   "aligned": true
+  }
+ ]
+}

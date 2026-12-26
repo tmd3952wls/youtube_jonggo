@@ -1,0 +1,32 @@
+{
+ "company": "Seller John brings a framed John Wilkes Booth wanted poster",
+ "product": "Pawn Stars clip 'John Wilkes Booth Wanted Poster Makes SERIOUS Money (Season 4)' (YouTube uEzZI5Poqvg, about 1.06M views)",
+ "facts": [
+  {
+   "fact": "Booth shot Lincoln April 14, 1865; poster printed April 20 (6 days later)",
+   "source": "on-screen caption 13-26s; transcript 42.9-47.3s"
+  },
+  {
+   "fact": "Pristine example about $100,000 (1.4억); seller asks one third, shown as $33,000 (4,620만원)",
+   "source": "transcript 143-151s; on-screen tag 152s"
+  },
+  {
+   "fact": "Seller's poster is an early souvenir reproduction, worth under $100 (14만원)",
+   "source": "transcript 325-354s"
+  },
+  {
+   "fact": "Expert's comparison poster is genuine; only four of this type known to exist; $100,000 reward was the highest ever issued in America at that time",
+   "source": "transcript 224-250s"
+  },
+  {
+   "fact": "Negotiation for the genuine one: 180k / 100k / 120k / 160k / 125k / 150k final, no deal",
+   "source": "transcript 400-456s, on-screen tags"
+  }
+ ],
+ "sources": [
+  "https://www.youtube.com/watch?v=uEzZI5Poqvg"
+ ],
+ "exchange_rate": "1 USD = 1,400 KRW",
+ "epilogue_note": "No confirmed post-show sale of this exact poster; epilogue uses the broadcast only.",
+ "ext_clips": "Mixkit free stock: 46425 (woman visiting gallery), 45831 (woman walking through archive shelves)"
+}

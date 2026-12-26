@@ -1,0 +1,23 @@
+{
+ "text": "상태만 좋으면 1억4천만원짜리라",
+ "words": [
+  {
+   "word": "상태만",
+   "start": 0.06,
+   "end": 0.423,
+   "aligned": true
+  },
+  {
+   "word": "좋으면",
+   "start": 0.504,
+   "end": 0.827,
+   "aligned": true
+  },
+  {
+   "word": "1억4천만원짜리라",
+   "start": 0.988,
+   "end": 2.218,
+   "aligned": true
+  }
+ ]
+}

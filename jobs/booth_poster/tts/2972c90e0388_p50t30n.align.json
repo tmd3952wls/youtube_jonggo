@@ -1,0 +1,23 @@
+{
+ "text": "그래서 전문가를 불렀더니",
+ "words": [
+  {
+   "word": "그래서",
+   "start": 0.02,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.383,
+   "end": 0.846,
+   "aligned": true
+  },
+  {
+   "word": "불렀더니",
+   "start": 0.906,
+   "end": 1.309,
+   "aligned": true
+  }
+ ]
+}

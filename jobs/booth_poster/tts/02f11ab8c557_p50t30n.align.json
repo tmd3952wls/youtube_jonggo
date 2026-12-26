@@ -1,0 +1,41 @@
+{
+ "text": "암살 엿새 뒤 찍어낸 현상수배 전단인데",
+ "words": [
+  {
+   "word": "암살",
+   "start": 0.02,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "엿새",
+   "start": 0.342,
+   "end": 0.604,
+   "aligned": true
+  },
+  {
+   "word": "뒤",
+   "start": 0.664,
+   "end": 0.725,
+   "aligned": true
+  },
+  {
+   "word": "찍어낸",
+   "start": 0.805,
+   "end": 1.107,
+   "aligned": true
+  },
+  {
+   "word": "현상수배",
+   "start": 1.188,
+   "end": 1.691,
+   "aligned": true
+  },
+  {
+   "word": "전단인데",
+   "start": 1.752,
+   "end": 2.215,
+   "aligned": true
+  }
+ ]
+}

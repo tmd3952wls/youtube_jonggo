@@ -1,0 +1,525 @@
+{
+  "title_lines": [
+    {
+      "text": "링컨 암살범을 쫓던",
+      "color": "yellow"
+    },
+    {
+      "text": "전단의 소름돋는 값",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "링컨 암살범 수배 전단, 진짜는 2억5,200만원?!",
+    "description": "링컨 대통령 암살범을 쫓던 1865년 현상수배 전단! 손님 것은 14만원도 안 되는 복제본으로 밝혀졌는데, 비교하려고 가져온 진품에 릭이 반해 버렸습니다. 과연 살 수 있을까요? #전당포사나이들 #링컨 #현상수배 #골동품 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "링컨",
+      "존윌크스부스",
+      "현상수배",
+      "전단지",
+      "미국역사",
+      "골동품",
+      "감정",
+      "릭해리슨"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "링컨 암살범 전단이 [big:yellow:2억5,200만원]!",
+      "broll_t": 240.9,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "암살 엿새 뒤 찍어낸 [cyan:현상수배 전단]인데",
+      "broll_t": 195.65,
+      "broll_id": 0,
+      "sfx": "whoosh/119_넘기는소리(장면효과)"
+    },
+    {
+      "type": "clip",
+      "from_id": 13,
+      "to_id": 13,
+      "subs": [
+        "@손님 그때 [cyan:몇 장] 안 찍었거든요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "상태만 좋으면 [yellow:1억4천만원]짜리라",
+      "broll_t": 51.3,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/46425.mp4",
+          "t": 7.5,
+          "dur": 1.2,
+          "fx": 0.3
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 8,
+      "to_id": 8,
+      "subs": [
+        "{big} @손님 [yellow:4,620만원]은요!"
+      ],
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 77,
+      "to_id": 77,
+      "subs": [
+        "@릭 옛날 사람이 [red:위조]했으면 어떡해요?"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그래서 [cyan:전문가]를 불렀더니",
+      "broll_t": 204.9,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "clip",
+      "from_id": 97,
+      "to_id": 97,
+      "subs": [
+        "@전문가 고객이 [green:진품]을 갖고 있어요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 101,
+      "to_id": 101,
+      "subs": [
+        "@전문가 이건 [green:확실한 진품]이에요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 103,
+      "subs": [
+        "@릭 우와, 세상에!"
+      ],
+      "sfx": "surprise/042_마법봉",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "두 전단을 나란히 비교하자",
+      "broll_t": 308.3,
+      "broll_id": 0,
+      "sfx": "swell/253_긴장된 심장박동"
+    },
+    {
+      "type": "clip",
+      "from_id": 145,
+      "to_id": 145,
+      "subs": [
+        "@전문가 손님 건 [red:기념품 복제본]이에요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 142,
+      "to_id": 142,
+      "subs": [
+        "{big} @전문가 [red:14만원]도 안 돼요"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "손님이 떠나자 릭이 [cyan:전문가]를 붙잡는데",
+      "broll_t": 357.3,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 160,
+      "to_id": 160,
+      "subs": [
+        "@릭 이건 [cyan:얼마]예요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 161,
+      "to_id": 161,
+      "subs": [
+        "@전문가 [pink:진심]이세요?"
+      ],
+      "sfx": "question/103_띠요용(바운스)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "진품 값은 무려 [yellow:2억5,200만원]",
+      "broll_t": 391.05,
+      "broll_id": 0,
+      "sfx": "cash/467_코인4"
+    },
+    {
+      "type": "narration",
+      "text": "릭이 [yellow:1억4천만원]을 불러도 퇴짜",
+      "broll_t": 405.75,
+      "broll_id": 0,
+      "sfx": "pop/008_팝"
+    },
+    {
+      "type": "clip",
+      "from_id": 176,
+      "to_id": 176,
+      "subs": [
+        "{big} @릭 [yellow:1억6,800만원]?"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 177,
+      "to_id": 177,
+      "subs": [
+        "@전문가 지금 그 값엔 [red:안 돼요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 179,
+      "to_id": 181,
+      "subs": [
+        "{big} @전문가 [yellow:2억2,400만원]!",
+        "@전문가 수표 쓰시면",
+        "@전문가 [green:바로 끝]이에요"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 182,
+      "to_id": 183,
+      "subs": [
+        "{big} @릭 [yellow:1억7,500만원]!",
+        "@릭 고객한테 전화 좀 해봐요"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 184,
+      "to_id": 184,
+      "subs": [
+        "@전문가 그건 [red:못 해드려요]"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "마지막 가격 [yellow:2억1천만원]에도",
+      "broll_t": 393.45,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 188,
+      "to_id": 188,
+      "subs": [
+        "@릭 다음에 또 봬요!"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [red:거래 불발]",
+      "broll_t": 475.0,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 196,
+      "to_id": 196,
+      "subs": [
+        "@릭 찔러는 봐야죠, 그쵸?"
+      ],
+      "sfx": "fail/099_허무한 결말",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "진품은 세상에 [cyan:딱 4장]뿐이고",
+      "broll_t": 244.9,
+      "broll_id": 0,
+      "sfx": null,
+      "ext": [
+        {
+          "file": "ext/45831.mp4",
+          "t": 4.2,
+          "dur": 1.2,
+          "fx": 0.5
+        }
+      ],
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "현상금은 당시 미국 [yellow:역대 최고]였대요",
+      "broll_t": 234.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 240.43,
+      "to": 243.5,
+      "cx": 0.42,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 51.16,
+      "to": 54.56,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 37.5,
+      "to": 40.9,
+      "cx": 0.67,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 194.9,
+      "to": 198.36,
+      "cx": 0.57,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 393.36,
+      "to": 395.4,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 26.7,
+      "to": 31.86,
+      "cx": 0.64,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 178.43,
+      "to": 185.3,
+      "cx": 0.35,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 204.83,
+      "to": 206.4,
+      "cx": 0.37,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 215.33,
+      "to": 217.96,
+      "cx": 0.67,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 224.63,
+      "to": 227.7,
+      "cx": 0.3,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 227.7,
+      "to": 230.03,
+      "cx": 0.3,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 307.16,
+      "to": 316.5,
+      "cx": 0.42,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 341.66,
+      "to": 346.1,
+      "cx": 0.33,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 346.1,
+      "to": 353.6,
+      "cx": 0.37,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 357.23,
+      "to": 361.7,
+      "cx": 0.4,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 376.33,
+      "to": 377.66,
+      "cx": 0.33,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 377.66,
+      "to": 381.9,
+      "cx": 0.62,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 391,
+      "to": 393.36,
+      "cx": 0.6,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 405.7,
+      "to": 408.46,
+      "cx": 0.41,
+      "cy": 0.39,
+      "h": 0.74
+    },
+    {
+      "from": 418.63,
+      "to": 421.33,
+      "cx": 0.43,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 421.33,
+      "to": 424.76,
+      "cx": 0.67,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 426.93,
+      "to": 432.23,
+      "cx": 0.64,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 432.23,
+      "to": 435.76,
+      "cx": 0.5,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 435.76,
+      "to": 436.9,
+      "cx": 0.7,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 481.2,
+      "to": 486,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 452.96,
+      "to": 456.53,
+      "cx": 0.35,
+      "cy": 0.38,
+      "h": 0.74
+    },
+    {
+      "from": 474.73,
+      "to": 481.2,
+      "cx": 0.52,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 472.1,
+      "to": 474.4,
+      "cx": 0.39,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 244.83,
+      "to": 249.7,
+      "cx": 0.52,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 234.1,
+      "to": 237.73,
+      "cx": 0.48,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

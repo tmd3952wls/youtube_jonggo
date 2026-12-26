@@ -1,0 +1,29 @@
+{
+ "text": "릭이 1억4천만원을 불러도 퇴짜",
+ "words": [
+  {
+   "word": "릭이",
+   "start": 0.061,
+   "end": 0.262,
+   "aligned": true
+  },
+  {
+   "word": "1억4천만원을",
+   "start": 0.383,
+   "end": 1.049,
+   "aligned": true
+  },
+  {
+   "word": "불러도",
+   "start": 1.13,
+   "end": 1.453,
+   "aligned": true
+  },
+  {
+   "word": "퇴짜",
+   "start": 1.533,
+   "end": 1.735,
+   "aligned": true
+  }
+ ]
+}

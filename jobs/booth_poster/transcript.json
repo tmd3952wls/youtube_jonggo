@@ -1,0 +1,1232 @@
+[
+  {
+    "id": 0,
+    "start": 0.3,
+    "end": 1.5,
+    "text": "What do we got?"
+  },
+  {
+    "id": 1,
+    "start": 1.6,
+    "end": 5.3,
+    "text": "I have a John Wilkes Booth wanted poster"
+  },
+  {
+    "id": 2,
+    "start": 5.4,
+    "end": 9.14,
+    "text": "after the assassination of Abraham Lincoln at Ford's Theater."
+  },
+  {
+    "id": 3,
+    "start": 9.24,
+    "end": 13.14,
+    "text": "This is a really, really important part of American history."
+  },
+  {
+    "id": 4,
+    "start": 13.24,
+    "end": 18.59,
+    "text": "I came to the pawn shop today to sell my John Wilkes Booth"
+  },
+  {
+    "id": 5,
+    "start": 18.69,
+    "end": 19.83,
+    "text": "wanted poster."
+  },
+  {
+    "id": 6,
+    "start": 19.93,
+    "end": 23.47,
+    "text": "A pristine poster of this type is worth around $100,000."
+  },
+  {
+    "id": 7,
+    "start": 23.57,
+    "end": 26.37,
+    "text": "My poster is not quite pristine."
+  },
+  {
+    "id": 8,
+    "start": 26.47,
+    "end": 28.97,
+    "text": "So I'm hoping to get maybe a third of that."
+  },
+  {
+    "id": 9,
+    "start": 29.07,
+    "end": 31.67,
+    "text": "And I want to use the money to buy more documents."
+  },
+  {
+    "id": 10,
+    "start": 31.67,
+    "end": 32.81,
+    "text": "So where did you get this?"
+  },
+  {
+    "id": 11,
+    "start": 32.91,
+    "end": 35.35,
+    "text": "Well, I bought this from a collector in Illinois."
+  },
+  {
+    "id": 12,
+    "start": 35.45,
+    "end": 38.05,
+    "text": "There's only about 30 or 40 of these in existence."
+  },
+  {
+    "id": 13,
+    "start": 38.15,
+    "end": 39.55,
+    "text": "There wasn't a lot of posters put out,"
+  },
+  {
+    "id": 14,
+    "start": 39.65,
+    "end": 41.75,
+    "text": "because by the time they started printing posters,"
+  },
+  {
+    "id": 15,
+    "start": 41.85,
+    "end": 42.75,
+    "text": "he was already caught."
+  },
+  {
+    "id": 16,
+    "start": 42.85,
+    "end": 44.69,
+    "text": "Yeah, this was printed in April 20th,"
+  },
+  {
+    "id": 17,
+    "start": 44.79,
+    "end": 47.29,
+    "text": "and he was killed on April 26th."
+  },
+  {
+    "id": 18,
+    "start": 47.39,
+    "end": 48.79,
+    "text": "The manhunt for John Wilkes Booth"
+  },
+  {
+    "id": 19,
+    "start": 48.89,
+    "end": 51.59,
+    "text": "is one of the most intense chapters in American history."
+  },
+  {
+    "id": 20,
+    "start": 51.69,
+    "end": 54.47,
+    "text": "And original wanted posters are extremely rare"
+  },
+  {
+    "id": 21,
+    "start": 54.57,
+    "end": 56.03,
+    "text": "and worth a ton of money."
+  },
+  {
+    "id": 22,
+    "start": 56.13,
+    "end": 59.03,
+    "text": "Lincoln, he had like a union troop with him, right?"
+  },
+  {
+    "id": 23,
+    "start": 59.03,
+    "end": 61.57,
+    "text": "He had a private policeman, and he went down"
+  },
+  {
+    "id": 24,
+    "start": 61.67,
+    "end": 64.31,
+    "text": "to take a better seat in the theater to see the play."
+  },
+  {
+    "id": 25,
+    "start": 64.41,
+    "end": 66.41,
+    "text": "OK, yeah, lack security, and he just"
+  },
+  {
+    "id": 26,
+    "start": 66.51,
+    "end": 67.91,
+    "text": "walked right up to the booth and shot him, right?"
+  },
+  {
+    "id": 27,
+    "start": 68.01,
+    "end": 68.91,
+    "text": "Walked right in it."
+  },
+  {
+    "id": 28,
+    "start": 69.01,
+    "end": 70.41,
+    "text": "Yeah, I know John Wilkes Booth."
+  },
+  {
+    "id": 29,
+    "start": 70.51,
+    "end": 72.11,
+    "text": "He was one of the most famous actors in America,"
+  },
+  {
+    "id": 30,
+    "start": 72.21,
+    "end": 74.71,
+    "text": "and he was even rated like the handsomest man in America"
+  },
+  {
+    "id": 31,
+    "start": 74.81,
+    "end": 76.05,
+    "text": "or something like that."
+  },
+  {
+    "id": 32,
+    "start": 76.15,
+    "end": 78.15,
+    "text": "And the most photographed man of one time."
+  },
+  {
+    "id": 33,
+    "start": 78.25,
+    "end": 80.65,
+    "text": "Everyone knows the story from history class."
+  },
+  {
+    "id": 34,
+    "start": 80.75,
+    "end": 83.63,
+    "text": "John Wilkes Booth shot Abraham Lincoln at Ford's Theater,"
+  },
+  {
+    "id": 35,
+    "start": 83.73,
+    "end": 85.83,
+    "text": "then jumped down to the stage and escaped."
+  },
+  {
+    "id": 36,
+    "start": 85.93,
+    "end": 88.53,
+    "text": "It was just a massive shock to the country."
+  },
+  {
+    "id": 37,
+    "start": 88.53,
+    "end": 91.23,
+    "text": "Booth was hoping to totally destroy the U.S. government."
+  },
+  {
+    "id": 38,
+    "start": 91.33,
+    "end": 93.33,
+    "text": "He also planned to have the Secretary of State"
+  },
+  {
+    "id": 39,
+    "start": 93.43,
+    "end": 95.03,
+    "text": "and the Vice President assassinated."
+  },
+  {
+    "id": 40,
+    "start": 95.13,
+    "end": 97.53,
+    "text": "He thought that he was gonna be a hero"
+  },
+  {
+    "id": 41,
+    "start": 97.63,
+    "end": 99.33,
+    "text": "if he made it to Virginia."
+  },
+  {
+    "id": 42,
+    "start": 99.43,
+    "end": 102.53,
+    "text": "Let the stain of innocent blood be removed from the land"
+  },
+  {
+    "id": 43,
+    "start": 102.63,
+    "end": 106.23,
+    "text": "by the arrest and punishment of the murderers."
+  },
+  {
+    "id": 44,
+    "start": 106.33,
+    "end": 107.83,
+    "text": "They weren't suspected."
+  },
+  {
+    "id": 45,
+    "start": 107.93,
+    "end": 111.13,
+    "text": "Yes, and this was the largest manhunt in American history."
+  },
+  {
+    "id": 46,
+    "start": 111.23,
+    "end": 112.43,
+    "text": "Wouldn't surprise me."
+  },
+  {
+    "id": 47,
+    "start": 112.53,
+    "end": 115.13,
+    "text": "Lincoln's arguably the greatest president we've ever had."
+  },
+  {
+    "id": 48,
+    "start": 115.23,
+    "end": 117.13,
+    "text": "He was the first president ever to be assassinated."
+  },
+  {
+    "id": 49,
+    "start": 117.13,
+    "end": 120.33,
+    "text": "If Lincoln stayed alive, things would have been a lot different."
+  },
+  {
+    "id": 50,
+    "start": 120.43,
+    "end": 122.17,
+    "text": "We wouldn't have had Andrew Johnson,"
+  },
+  {
+    "id": 51,
+    "start": 122.27,
+    "end": 124.17,
+    "text": "one of the worst presidents in American history."
+  },
+  {
+    "id": 52,
+    "start": 124.27,
+    "end": 125.43,
+    "text": "Very true."
+  },
+  {
+    "id": 53,
+    "start": 125.53,
+    "end": 128.51,
+    "text": "So as far as the poster goes, they're really rare."
+  },
+  {
+    "id": 54,
+    "start": 128.61,
+    "end": 129.77,
+    "text": "They're worth a lot of money."
+  },
+  {
+    "id": 55,
+    "start": 129.87,
+    "end": 131.31,
+    "text": "This one's in pretty rough shape."
+  },
+  {
+    "id": 56,
+    "start": 131.41,
+    "end": 133.81,
+    "text": "An original John Wilkes Booth wanted poster"
+  },
+  {
+    "id": 57,
+    "start": 133.91,
+    "end": 136.85,
+    "text": "would be extremely valuable in any condition."
+  },
+  {
+    "id": 58,
+    "start": 136.95,
+    "end": 138.61,
+    "text": "But when it comes to putting a price on something"
+  },
+  {
+    "id": 59,
+    "start": 138.71,
+    "end": 141.65,
+    "text": "like this, condition always matters."
+  },
+  {
+    "id": 60,
+    "start": 141.75,
+    "end": 142.99,
+    "text": "How much do you want for it?"
+  },
+  {
+    "id": 61,
+    "start": 143.09,
+    "end": 146.03,
+    "text": "Pristine broadsides go for about $100,000."
+  },
+  {
+    "id": 62,
+    "start": 146.03,
+    "end": 147.63,
+    "text": "This obviously isn't pristine."
+  },
+  {
+    "id": 63,
+    "start": 147.73,
+    "end": 149.63,
+    "text": "And if you could give me one-third of that,"
+  },
+  {
+    "id": 64,
+    "start": 149.73,
+    "end": 150.93,
+    "text": "I'd be happy, you know?"
+  },
+  {
+    "id": 65,
+    "start": 151.03,
+    "end": 154.77,
+    "text": "When I pulled it out, I noticed the check was a perfect match."
+  },
+  {
+    "id": 66,
+    "start": 154.87,
+    "end": 156.77,
+    "text": "To be sitting on there so long, it just"
+  },
+  {
+    "id": 67,
+    "start": 156.87,
+    "end": 160.07,
+    "text": "proves to me that it has the age to be a original."
+  },
+  {
+    "id": 68,
+    "start": 160.17,
+    "end": 163.51,
+    "text": "It does look old, but my big problem"
+  },
+  {
+    "id": 69,
+    "start": 163.61,
+    "end": 166.85,
+    "text": "is I don't know if it's legit."
+  },
+  {
+    "id": 70,
+    "start": 166.95,
+    "end": 169.65,
+    "text": "You know, I'm not going to put out money until I know."
+  },
+  {
+    "id": 71,
+    "start": 169.75,
+    "end": 170.95,
+    "text": "This is amazing."
+  },
+  {
+    "id": 72,
+    "start": 171.05,
+    "end": 174.43,
+    "text": "Head and shoulders above anything ever to come in my shop."
+  },
+  {
+    "id": 73,
+    "start": 174.43,
+    "end": 175.97,
+    "text": "But I have to be cautious."
+  },
+  {
+    "id": 74,
+    "start": 176.07,
+    "end": 178.01,
+    "text": "There was a ton of fakes out there."
+  },
+  {
+    "id": 75,
+    "start": 178.11,
+    "end": 180.07,
+    "text": "It's not like fakes have been around for 10 years."
+  },
+  {
+    "id": 76,
+    "start": 180.17,
+    "end": 181.61,
+    "text": "Fakes have always been around."
+  },
+  {
+    "id": 77,
+    "start": 181.71,
+    "end": 184.75,
+    "text": "So how do I know that some guy in the 1800s didn't fake this?"
+  },
+  {
+    "id": 78,
+    "start": 184.85,
+    "end": 186.15,
+    "text": "I'm going to go get my buddy a call."
+  },
+  {
+    "id": 79,
+    "start": 186.25,
+    "end": 187.81,
+    "text": "This guy knows everything there is"
+  },
+  {
+    "id": 80,
+    "start": 187.91,
+    "end": 189.45,
+    "text": "to know about things like this."
+  },
+  {
+    "id": 81,
+    "start": 189.55,
+    "end": 190.75,
+    "text": "Let me get him down here."
+  },
+  {
+    "id": 82,
+    "start": 190.85,
+    "end": 191.85,
+    "text": "We'll get this thing figured out."
+  },
+  {
+    "id": 83,
+    "start": 191.95,
+    "end": 192.75,
+    "text": "OK."
+  },
+  {
+    "id": 84,
+    "start": 192.85,
+    "end": 193.75,
+    "text": "OK. I'll be right back."
+  },
+  {
+    "id": 85,
+    "start": 193.85,
+    "end": 194.95,
+    "text": "Thanks, man."
+  },
+  {
+    "id": 86,
+    "start": 195.05,
+    "end": 195.73,
+    "text": "If this is real, this is amazing."
+  },
+  {
+    "id": 87,
+    "start": 195.83,
+    "end": 197.49,
+    "text": "It should be in a museum, but it's not."
+  },
+  {
+    "id": 88,
+    "start": 197.59,
+    "end": 198.63,
+    "text": "It's in my shop."
+  },
+  {
+    "id": 89,
+    "start": 198.73,
+    "end": 201.63,
+    "text": "And I'm going to do everything I can to get it."
+  },
+  {
+    "id": 90,
+    "start": 201.73,
+    "end": 202.53,
+    "text": "Hey, Dan."
+  },
+  {
+    "id": 91,
+    "start": 202.63,
+    "end": 203.47,
+    "text": "Good to see you."
+  },
+  {
+    "id": 92,
+    "start": 203.47,
+    "end": 204.37,
+    "text": "Wow."
+  },
+  {
+    "id": 93,
+    "start": 204.47,
+    "end": 207.17,
+    "text": "I'm president of early American history auctions."
+  },
+  {
+    "id": 94,
+    "start": 207.27,
+    "end": 210.61,
+    "text": "I'm an expert in civil war, autographs, documents,"
+  },
+  {
+    "id": 95,
+    "start": 210.71,
+    "end": 212.51,
+    "text": "and all the like."
+  },
+  {
+    "id": 96,
+    "start": 212.61,
+    "end": 213.81,
+    "text": "Well, that's an important item."
+  },
+  {
+    "id": 97,
+    "start": 213.91,
+    "end": 217.81,
+    "text": "I happen to have a very good client who owns an original."
+  },
+  {
+    "id": 98,
+    "start": 217.91,
+    "end": 220.69,
+    "text": "And I brought it with me so we could do a comparison"
+  },
+  {
+    "id": 99,
+    "start": 220.79,
+    "end": 221.85,
+    "text": "side by side."
+  },
+  {
+    "id": 100,
+    "start": 221.95,
+    "end": 223.95,
+    "text": "So you have one that's proven to be real?"
+  },
+  {
+    "id": 101,
+    "start": 224.05,
+    "end": 226.05,
+    "text": "It is absolutely genuine."
+  },
+  {
+    "id": 102,
+    "start": 226.15,
+    "end": 228.49,
+    "text": "OK, let's see it."
+  },
+  {
+    "id": 103,
+    "start": 228.59,
+    "end": 229.33,
+    "text": "Holy cow."
+  },
+  {
+    "id": 104,
+    "start": 229.43,
+    "end": 231.67,
+    "text": "This is the real deal."
+  },
+  {
+    "id": 105,
+    "start": 231.67,
+    "end": 235.71,
+    "text": "These are absolutely some of the most iconic documents"
+  },
+  {
+    "id": 106,
+    "start": 235.81,
+    "end": 236.97,
+    "text": "in American history."
+  },
+  {
+    "id": 107,
+    "start": 237.07,
+    "end": 239.21,
+    "text": "Different printers had different styles."
+  },
+  {
+    "id": 108,
+    "start": 239.31,
+    "end": 243.41,
+    "text": "This particular type, there's only four known to exist."
+  },
+  {
+    "id": 109,
+    "start": 243.51,
+    "end": 246.51,
+    "text": "At that time, the $100,000 reward"
+  },
+  {
+    "id": 110,
+    "start": 246.61,
+    "end": 248.85,
+    "text": "was the highest amount ever issued"
+  },
+  {
+    "id": 111,
+    "start": 248.95,
+    "end": 250.29,
+    "text": "in the history of America."
+  },
+  {
+    "id": 112,
+    "start": 250.39,
+    "end": 251.75,
+    "text": "So what's this one worth?"
+  },
+  {
+    "id": 113,
+    "start": 251.85,
+    "end": 256.13,
+    "text": "About a decade ago, one brought approximately $80,000,"
+  },
+  {
+    "id": 114,
+    "start": 256.23,
+    "end": 258.19,
+    "text": "and that was not in as good condition."
+  },
+  {
+    "id": 115,
+    "start": 258.19,
+    "end": 263.09,
+    "text": "This is one of the best of all the existing examples."
+  },
+  {
+    "id": 116,
+    "start": 263.19,
+    "end": 267.33,
+    "text": "John Wilkes Booth was actually a fanatic who thought"
+  },
+  {
+    "id": 117,
+    "start": 267.43,
+    "end": 271.27,
+    "text": "that he had been given a mission from God"
+  },
+  {
+    "id": 118,
+    "start": 271.37,
+    "end": 275.27,
+    "text": "to assassinate Abraham Lincoln because the slaves that"
+  },
+  {
+    "id": 119,
+    "start": 275.37,
+    "end": 279.01,
+    "text": "had been emancipated were now going to be given the vote"
+  },
+  {
+    "id": 120,
+    "start": 279.11,
+    "end": 280.15,
+    "text": "as well."
+  },
+  {
+    "id": 121,
+    "start": 280.25,
+    "end": 283.11,
+    "text": "So, Rick, what are your concerns about this document?"
+  },
+  {
+    "id": 122,
+    "start": 283.21,
+    "end": 285.09,
+    "text": "I just want to make sure it's the real deal."
+  },
+  {
+    "id": 123,
+    "start": 285.19,
+    "end": 287.65,
+    "text": "I know there was tons of them that were faked."
+  },
+  {
+    "id": 124,
+    "start": 287.65,
+    "end": 290.39,
+    "text": "Well, it looks kind of odd because of the color"
+  },
+  {
+    "id": 125,
+    "start": 290.49,
+    "end": 291.89,
+    "text": "and the way it's wrinkled and all,"
+  },
+  {
+    "id": 126,
+    "start": 291.99,
+    "end": 294.23,
+    "text": "but it could be just very aged,"
+  },
+  {
+    "id": 127,
+    "start": 294.33,
+    "end": 297.33,
+    "text": "so it needs a little bit closer examination."
+  },
+  {
+    "id": 128,
+    "start": 297.43,
+    "end": 298.93,
+    "text": "This is very interesting."
+  },
+  {
+    "id": 129,
+    "start": 299.03,
+    "end": 302.53,
+    "text": "The paper is a very old, early paper."
+  },
+  {
+    "id": 130,
+    "start": 302.63,
+    "end": 305.23,
+    "text": "You know, it's not something that was made the other day."
+  },
+  {
+    "id": 131,
+    "start": 305.33,
+    "end": 308.81,
+    "text": "Most of them were right about this size"
+  },
+  {
+    "id": 132,
+    "start": 308.91,
+    "end": 311.75,
+    "text": "because they wanted it to be very, very visible."
+  },
+  {
+    "id": 133,
+    "start": 311.85,
+    "end": 314.35,
+    "text": "This would be kind of difficult to read."
+  },
+  {
+    "id": 134,
+    "start": 314.35,
+    "end": 318.45,
+    "text": "Obviously, the print here is substantially larger"
+  },
+  {
+    "id": 135,
+    "start": 318.55,
+    "end": 322.29,
+    "text": "than the small print here."
+  },
+  {
+    "id": 136,
+    "start": 322.39,
+    "end": 325.53,
+    "text": "I have an idea of exactly what we have here."
+  },
+  {
+    "id": 137,
+    "start": 325.63,
+    "end": 332.06,
+    "text": "I think we have an early reproduction."
+  },
+  {
+    "id": 138,
+    "start": 332.16,
+    "end": 334.42,
+    "text": "It's not a modern piece at all."
+  },
+  {
+    "id": 139,
+    "start": 334.52,
+    "end": 336.7,
+    "text": "Could have been for the 50th anniversary"
+  },
+  {
+    "id": 140,
+    "start": 336.8,
+    "end": 339.56,
+    "text": "of the murder of Abraham Lincoln."
+  },
+  {
+    "id": 141,
+    "start": 339.66,
+    "end": 341.14,
+    "text": "So what do you think it's worth?"
+  },
+  {
+    "id": 142,
+    "start": 341.24,
+    "end": 344.04,
+    "text": "It's probably worth under $100."
+  },
+  {
+    "id": 143,
+    "start": 344.14,
+    "end": 345.04,
+    "text": "OK."
+  },
+  {
+    "id": 144,
+    "start": 345.04,
+    "end": 347.08,
+    "text": "As it turned out, it just happened"
+  },
+  {
+    "id": 145,
+    "start": 347.18,
+    "end": 350.78,
+    "text": "to be an authentic souvenir reproduction that"
+  },
+  {
+    "id": 146,
+    "start": 350.88,
+    "end": 353.82,
+    "text": "was made a long time ago."
+  },
+  {
+    "id": 147,
+    "start": 353.92,
+    "end": 355.12,
+    "text": "It's kind of depressing."
+  },
+  {
+    "id": 148,
+    "start": 355.22,
+    "end": 357.16,
+    "text": "I was hoping to have a little cash on this."
+  },
+  {
+    "id": 149,
+    "start": 357.26,
+    "end": 358.26,
+    "text": "Well, thanks for bringing it in."
+  },
+  {
+    "id": 150,
+    "start": 358.36,
+    "end": 359.16,
+    "text": "Thank you, guys."
+  },
+  {
+    "id": 151,
+    "start": 359.26,
+    "end": 359.96,
+    "text": "Thanks a lot, man."
+  },
+  {
+    "id": 152,
+    "start": 360.06,
+    "end": 361.12,
+    "text": "Thanks."
+  },
+  {
+    "id": 153,
+    "start": 361.22,
+    "end": 363.46,
+    "text": "I'm really bummed that the poster turned out to be a fake."
+  },
+  {
+    "id": 154,
+    "start": 363.56,
+    "end": 365.36,
+    "text": "But with failure comes opportunity."
+  },
+  {
+    "id": 155,
+    "start": 365.46,
+    "end": 367.7,
+    "text": "And now that I got a real one in my sights,"
+  },
+  {
+    "id": 156,
+    "start": 367.8,
+    "end": 370.04,
+    "text": "I'm just hoping we can make a deal."
+  },
+  {
+    "id": 157,
+    "start": 370.14,
+    "end": 371.5,
+    "text": "Sorry that didn't work out for you,"
+  },
+  {
+    "id": 158,
+    "start": 371.6,
+    "end": 373.04,
+    "text": "but we'll see you later."
+  },
+  {
+    "id": 159,
+    "start": 373.14,
+    "end": 374.84,
+    "text": "I want you to hang out for a little bit."
+  },
+  {
+    "id": 160,
+    "start": 374.84,
+    "end": 378.38,
+    "text": "So what do you want for this thing?"
+  },
+  {
+    "id": 161,
+    "start": 378.48,
+    "end": 379.52,
+    "text": "Are you serious?"
+  },
+  {
+    "id": 162,
+    "start": 379.62,
+    "end": 381.38,
+    "text": "Yeah, I'm serious."
+  },
+  {
+    "id": 163,
+    "start": 381.48,
+    "end": 383.82,
+    "text": "I can't begin to tell you how much I want this thing."
+  },
+  {
+    "id": 164,
+    "start": 383.92,
+    "end": 385.58,
+    "text": "It would look great on my wall."
+  },
+  {
+    "id": 165,
+    "start": 385.68,
+    "end": 387.72,
+    "text": "This is exactly the type of item that gets people"
+  },
+  {
+    "id": 166,
+    "start": 387.82,
+    "end": 391.02,
+    "text": "talking about the store and heads to the door."
+  },
+  {
+    "id": 167,
+    "start": 391.12,
+    "end": 392.86,
+    "text": "It's for sale, right?"
+  },
+  {
+    "id": 168,
+    "start": 392.96,
+    "end": 395.5,
+    "text": "Well, I thought we were just comparing it."
+  },
+  {
+    "id": 169,
+    "start": 395.6,
+    "end": 399.3,
+    "text": "OK, I'm just wondering how much you want for it."
+  },
+  {
+    "id": 170,
+    "start": 399.4,
+    "end": 402.14,
+    "text": "I believe that my client would"
+  },
+  {
+    "id": 171,
+    "start": 402.14,
+    "end": 409.66,
+    "text": "would allow me to let it go for $180,000."
+  },
+  {
+    "id": 172,
+    "start": 409.66,
+    "end": 411.66,
+    "text": "You think he would take 100 grand for it?"
+  },
+  {
+    "id": 173,
+    "start": 411.66,
+    "end": 412.98,
+    "text": "I think it's worth more."
+  },
+  {
+    "id": 174,
+    "start": 412.98,
+    "end": 416.06,
+    "text": "I would advise him not to take that."
+  },
+  {
+    "id": 175,
+    "start": 416.06,
+    "end": 418.5,
+    "text": "OK."
+  },
+  {
+    "id": 176,
+    "start": 418.5,
+    "end": 421.38,
+    "text": "Maybe 120?"
+  },
+  {
+    "id": 177,
+    "start": 421.38,
+    "end": 424.18,
+    "text": "That won't work right here right now."
+  },
+  {
+    "id": 178,
+    "start": 424.18,
+    "end": 425.94,
+    "text": "It won't work right now."
+  },
+  {
+    "id": 179,
+    "start": 425.94,
+    "end": 429.86,
+    "text": "I'll tell you what, $160,000."
+  },
+  {
+    "id": 180,
+    "start": 429.86,
+    "end": 431.34,
+    "text": "Write a check."
+  },
+  {
+    "id": 181,
+    "start": 431.34,
+    "end": 433.46,
+    "text": "We're done."
+  },
+  {
+    "id": 182,
+    "start": 433.46,
+    "end": 434.46,
+    "text": "OK, 125."
+  },
+  {
+    "id": 183,
+    "start": 434.46,
+    "end": 435.78,
+    "text": "Call up your buddy, see if they'll take it."
+  },
+  {
+    "id": 184,
+    "start": 435.78,
+    "end": 438.5,
+    "text": "I can't do that for you."
+  },
+  {
+    "id": 185,
+    "start": 438.5,
+    "end": 440.66,
+    "text": "I know you need to make a profit."
+  },
+  {
+    "id": 186,
+    "start": 440.66,
+    "end": 442.86,
+    "text": "This would look incredible in the store."
+  },
+  {
+    "id": 187,
+    "start": 442.86,
+    "end": 454.48,
+    "text": "However, $150 is it."
+  },
+  {
+    "id": 188,
+    "start": 454.48,
+    "end": 456.16,
+    "text": "I'll see you next time you're in the store."
+  },
+  {
+    "id": 189,
+    "start": 456.16,
+    "end": 457.36,
+    "text": "That's fine."
+  },
+  {
+    "id": 190,
+    "start": 457.36,
+    "end": 458.6,
+    "text": "OK."
+  },
+  {
+    "id": 191,
+    "start": 458.6,
+    "end": 463.28,
+    "text": "When Rick offered to buy my client's authentic broadside,"
+  },
+  {
+    "id": 192,
+    "start": 463.28,
+    "end": 465.16,
+    "text": "I was just blown away."
+  },
+  {
+    "id": 193,
+    "start": 465.16,
+    "end": 467.08,
+    "text": "I had no idea it was going to do that."
+  },
+  {
+    "id": 194,
+    "start": 467.08,
+    "end": 470.28,
+    "text": "And it was really fantastic that he had the interest."
+  },
+  {
+    "id": 195,
+    "start": 470.28,
+    "end": 472.36,
+    "text": "but we just couldn't get there."
+  },
+  {
+    "id": 196,
+    "start": 472.36,
+    "end": 473.62,
+    "text": "You can't play me for trying, right?"
+  },
+  {
+    "id": 197,
+    "start": 473.62,
+    "end": 475.28,
+    "text": "Not at all, not for a moment."
+  },
+  {
+    "id": 198,
+    "start": 475.28,
+    "end": 476.12,
+    "text": "Okay, have a good one."
+  },
+  {
+    "id": 199,
+    "start": 476.12,
+    "end": 477.16,
+    "text": "Take care."
+  },
+  {
+    "id": 200,
+    "start": 477.16,
+    "end": 478.48,
+    "text": "I can't win today."
+  },
+  {
+    "id": 201,
+    "start": 478.48,
+    "end": 480.28,
+    "text": "The first one turned out to be fake"
+  },
+  {
+    "id": 202,
+    "start": 480.28,
+    "end": 482.4,
+    "text": "and the real one, I can't make a deal on."
+  },
+  {
+    "id": 203,
+    "start": 482.4,
+    "end": 484.8,
+    "text": "But it was really awesome to be able to see it in person."
+  },
+  {
+    "id": 204,
+    "start": 484.8,
+    "end": 488.04,
+    "text": "Like most people, I've only seen pictures of it in books."
+  }
+]
