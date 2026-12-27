@@ -1,0 +1,35 @@
+{
+ "text": "월트가 따로 세운 가족회사 주식이래요",
+ "words": [
+  {
+   "word": "월트가",
+   "start": 0.04,
+   "end": 0.384,
+   "aligned": true
+  },
+  {
+   "word": "따로",
+   "start": 0.464,
+   "end": 0.606,
+   "aligned": true
+  },
+  {
+   "word": "세운",
+   "start": 0.666,
+   "end": 0.788,
+   "aligned": true
+  },
+  {
+   "word": "가족회사",
+   "start": 0.868,
+   "end": 1.272,
+   "aligned": true
+  },
+  {
+   "word": "주식이래요",
+   "start": 1.333,
+   "end": 1.858,
+   "aligned": true
+  }
+ ]
+}

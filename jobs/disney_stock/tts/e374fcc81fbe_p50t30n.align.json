@@ -1,0 +1,29 @@
+{
+ "text": "사인 전문가에게 사진을 보냈더니",
+ "words": [
+  {
+   "word": "사인",
+   "start": 0.061,
+   "end": 0.284,
+   "aligned": true
+  },
+  {
+   "word": "전문가에게",
+   "start": 0.344,
+   "end": 0.952,
+   "aligned": true
+  },
+  {
+   "word": "사진을",
+   "start": 1.013,
+   "end": 1.296,
+   "aligned": true
+  },
+  {
+   "word": "보냈더니",
+   "start": 1.377,
+   "end": 1.762,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "더는 못 올린다고 버티는데",
+ "words": [
+  {
+   "word": "더는",
+   "start": 0.02,
+   "end": 0.244,
+   "aligned": true
+  },
+  {
+   "word": "못",
+   "start": 0.345,
+   "end": 0.406,
+   "aligned": true
+  },
+  {
+   "word": "올린다고",
+   "start": 0.467,
+   "end": 0.873,
+   "aligned": true
+  },
+  {
+   "word": "버티는데",
+   "start": 0.934,
+   "end": 1.401,
+   "aligned": true
+  }
+ ]
+}

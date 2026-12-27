@@ -1,0 +1,33 @@
+{
+ "company": "Seller Fred brings a 1955 Walt Disney Incorporated stock certificate signed by Walt Disney",
+ "product": "Pawn Stars Do America clip 'DISNEY SIGNED STOCK Worth BILLIONS Today (Season 1)' (YouTube saglbDks29U, about 1.2M views)",
+ "facts": [
+  {
+   "fact": "Certificate no. 3, 2 1/2 shares, issued to Sharon Mae Disney (second daughter), dated December 29, 1955, signed by Walter E. Disney, cancelled",
+   "source": "on-screen certificate; transcript 8-25s"
+  },
+  {
+   "fact": "Seller was at Disneyland aged three on opening day; on air they guess 1.5-2 billion dollars if it were live stock",
+   "source": "transcript 32-50s"
+  },
+  {
+   "fact": "Asks $45,000; expert Steve Grad: looks real, minimum $30,000, $50,000-60,000 at auction",
+   "source": "transcript 76s, 154s, 177-188s"
+  },
+  {
+   "fact": "Offers 28,000 / 40,000 / 30,000 / 37,500 / 32,000 / 35,000 deal",
+   "source": "transcript 205-237s, on-screen tags"
+  },
+  {
+   "fact": "The certificate is typed 'WED ENTERPRISES, INC., formerly' above Walt Disney Incorporated: Walt's separate private family company, not Walt Disney Productions (the studio)",
+   "source": "on-screen certificate 20-26s; Wikipedia 'Retlaw Enterprises' citing LA Times (James F. Peltz)"
+  }
+ ],
+ "sources": [
+  "https://www.youtube.com/watch?v=saglbDks29U",
+  "https://en.wikipedia.org/wiki/Retlaw_Enterprises"
+ ],
+ "exchange_rate": "1 USD = 1,400 KRW",
+ "epilogue_note": "The on-air billions guess treats it as studio stock; the epilogue corrects that. No confirmed resale found.",
+ "ext_clips": "Mixkit free stock: 707 (woman riding a carousel), 38512 (signing a document)"
+}

@@ -1,0 +1,29 @@
+{
+ "text": "살아 있다면 얼마냐고 묻자",
+ "words": [
+  {
+   "word": "살아",
+   "start": 0.06,
+   "end": 0.222,
+   "aligned": true
+  },
+  {
+   "word": "있다면",
+   "start": 0.282,
+   "end": 0.605,
+   "aligned": true
+  },
+  {
+   "word": "얼마냐고",
+   "start": 0.685,
+   "end": 1.068,
+   "aligned": true
+  },
+  {
+   "word": "묻자",
+   "start": 1.129,
+   "end": 1.31,
+   "aligned": true
+  }
+ ]
+}

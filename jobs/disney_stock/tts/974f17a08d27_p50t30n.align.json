@@ -1,0 +1,53 @@
+{
+ "text": "세 살 때 디즈니랜드 개장 날에 갔던 손님",
+ "words": [
+  {
+   "word": "세",
+   "start": 0.08,
+   "end": 0.161,
+   "aligned": true
+  },
+  {
+   "word": "살",
+   "start": 0.261,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "때",
+   "start": 0.442,
+   "end": 0.523,
+   "aligned": true
+  },
+  {
+   "word": "디즈니랜드",
+   "start": 0.623,
+   "end": 1.146,
+   "aligned": true
+  },
+  {
+   "word": "개장",
+   "start": 1.206,
+   "end": 1.468,
+   "aligned": true
+  },
+  {
+   "word": "날에",
+   "start": 1.528,
+   "end": 1.669,
+   "aligned": true
+  },
+  {
+   "word": "갔던",
+   "start": 1.709,
+   "end": 1.93,
+   "aligned": true
+  },
+  {
+   "word": "손님",
+   "start": 2.031,
+   "end": 2.212,
+   "aligned": true
+  }
+ ]
+}

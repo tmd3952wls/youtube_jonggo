@@ -1,0 +1,35 @@
+{
+ "text": "디즈니 둘째 딸의 주식 증서인데",
+ "words": [
+  {
+   "word": "디즈니",
+   "start": 0.04,
+   "end": 0.343,
+   "aligned": true
+  },
+  {
+   "word": "둘째",
+   "start": 0.403,
+   "end": 0.665,
+   "aligned": true
+  },
+  {
+   "word": "딸의",
+   "start": 0.746,
+   "end": 0.907,
+   "aligned": true
+  },
+  {
+   "word": "주식",
+   "start": 0.988,
+   "end": 1.19,
+   "aligned": true
+  },
+  {
+   "word": "증서인데",
+   "start": 1.311,
+   "end": 1.774,
+   "aligned": true
+  }
+ ]
+}

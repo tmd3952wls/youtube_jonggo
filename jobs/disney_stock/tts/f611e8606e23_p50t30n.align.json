@@ -1,0 +1,29 @@
+{
+ "text": "그럼 지금 가치는 얼마일까",
+ "words": [
+  {
+   "word": "그럼",
+   "start": 0.02,
+   "end": 0.202,
+   "aligned": true
+  },
+  {
+   "word": "지금",
+   "start": 0.283,
+   "end": 0.465,
+   "aligned": true
+  },
+  {
+   "word": "가치는",
+   "start": 0.546,
+   "end": 0.931,
+   "aligned": true
+  },
+  {
+   "word": "얼마일까",
+   "start": 0.992,
+   "end": 1.437,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,613 @@
+{
+  "title_lines": [
+    {
+      "text": "월트 디즈니가 사인한",
+      "color": "yellow"
+    },
+    {
+      "text": "주식의 소름돋는 정체",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "월트 디즈니가 직접 사인한 주식, 2조8천억원?!",
+    "description": "월트 디즈니가 직접 사인해 둘째 딸에게 준 1955년 주식 증서! 살아 있는 주식이면 2조8천억원쯤 될 거라던 이 종이, 과연 얼마에 팔렸을까요? 마지막에 밝혀지는 진짜 정체까지 확인해 보세요. #전당포사나이들 #디즈니 #월트디즈니 #주식 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "월트디즈니",
+      "디즈니",
+      "디즈니랜드",
+      "주식증서",
+      "사인",
+      "감정",
+      "코리해리슨",
+      "골동품"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "월트 디즈니가 사인한 주식이 [big:yellow:2조8천억원]?!",
+      "broll_t": 32.0,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "narration",
+      "text": "세 살 때 [cyan:디즈니랜드] 개장 날에 갔던 손님",
+      "broll_t": 9.45,
+      "broll_id": 0,
+      "sfx": "whoosh/119_넘기는소리(장면효과)",
+      "ext": [
+        {
+          "file": "ext/707.mp4",
+          "t": 2.6,
+          "dur": 1.3,
+          "fx": 0.4
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "디즈니 둘째 딸의 [cyan:주식 증서]인데",
+      "broll_t": 16.8,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 15,
+      "to_id": 15,
+      "subs": [
+        "@코리 아깝다, [red:무효]된 거네요"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "살아 있다면 [cyan:얼마]냐고 묻자",
+      "broll_t": 28.3,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 19,
+      "to_id": 19,
+      "subs": [
+        "@손님 [yellow:2조8천억원]쯤?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 4,
+      "drop_end_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 20,
+      "to_id": 20,
+      "subs": [
+        "@코리 아마 그쯤 되겠죠"
+      ],
+      "sfx": "surprise/042_마법봉",
+      "mark": false,
+      "drop_end_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 31,
+      "to_id": 32,
+      "subs": [
+        "@코리 얼마 받으실래요?",
+        "{big} @손님 [yellow:6,300만원]이요!"
+      ],
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:사인 전문가]에게 사진을 보냈더니",
+      "broll_t": 138.55,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅",
+      "ext": [
+        {
+          "file": "ext/38512.mp4",
+          "t": 1.9,
+          "dur": 1.2,
+          "fx": 0.6
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 52,
+      "to_id": 52,
+      "subs": [
+        "@전문가 [red:위조]가 제일 많은데"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 55,
+      "to_id": 55,
+      "subs": [
+        "@전문가 이런 건 [cyan:평생 처음] 봐요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 59,
+      "to_id": 59,
+      "subs": [
+        "@전문가 이건 [cyan:월트]가 직접 했네요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 62,
+      "to_id": 62,
+      "subs": [
+        "@전문가 [cyan:박물관]에 있을 물건이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 63,
+      "to_id": 63,
+      "subs": [
+        "@코리 그럼 [cyan:진짜]인 거죠?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 67,
+      "to_id": 67,
+      "subs": [
+        "@전문가 네, [green:진품] 같아요"
+      ],
+      "sfx": "success/239_정답음_띠롱_띵동",
+      "mark": false,
+      "drop_end_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "그럼 지금 가치는 [cyan:얼마]일까",
+      "broll_t": 165.6,
+      "broll_id": 0,
+      "sfx": "swell/253_긴장된 심장박동"
+    },
+    {
+      "type": "clip",
+      "from_id": 78,
+      "to_id": 78,
+      "subs": [
+        "@전문가 최소 [yellow:4,200만원]이고요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 80,
+      "to_id": 80,
+      "subs": [
+        "{big} @전문가 [yellow:8,400만원]까지!"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "이제 [cyan:코리]가 흥정을 시작하는데",
+      "broll_t": 188.76,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 89,
+      "to_id": 89,
+      "subs": [
+        "{big} @코리 [yellow:3,920만원]!"
+      ],
+      "sfx": "pop/008_팝",
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 90,
+      "to_id": 90,
+      "subs": [
+        "{big} @손님 [yellow:5,600만원]!"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 91,
+      "to_id": 91,
+      "subs": [
+        "@코리 [yellow:4,200만원]은요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 92,
+      "to_id": 92,
+      "subs": [
+        "@손님 [yellow:5,250만원]은요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 93,
+      "to_id": 93,
+      "subs": [
+        "@코리 [yellow:4,480만원] 어때요?"
+      ],
+      "sfx": "ding/316_캡션 딩동",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "더는 [red:못 올린다]고 버티는데",
+      "broll_t": 217.52,
+      "broll_id": 0,
+      "sfx": "fail/019_삐삑 (오답 -짧은)"
+    },
+    {
+      "type": "clip",
+      "from_id": 96,
+      "to_id": 97,
+      "subs": [
+        "@코리 저도 좀 남겨야죠!",
+        "@손님 저도요!"
+      ],
+      "sfx": "question/103_띠요용(바운스)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 100,
+      "to_id": 100,
+      "subs": [
+        "@손님 [yellow:4,900만원]이면 드리죠"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 101,
+      "to_id": 102,
+      "subs": [
+        "@코리 제 허리 부러지겠어요!",
+        "@손님 네!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 103,
+      "to_id": 103,
+      "subs": [
+        "@코리 [green:제가 졌어요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:4,900만원]에 거래 성사",
+      "broll_t": 233.0,
+      "broll_id": 0,
+      "sfx": "success/341_짜잔_금관악기"
+    },
+    {
+      "type": "narration",
+      "text": "근데 이거 [cyan:영화사 디즈니] 말고",
+      "broll_t": 22.8,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "월트가 따로 세운 [yellow:가족회사] 주식이래요",
+      "broll_t": 172.4,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 31.87,
+      "to": 35.9,
+      "cx": 0.67,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 7.6,
+      "to": 10.93,
+      "cx": 0.6,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 16.7,
+      "to": 19.2,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 133.73,
+      "to": 136.07,
+      "cx": 0.6,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 141.33,
+      "to": 142.93,
+      "cx": 0.62,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 188.73,
+      "to": 190.56,
+      "cx": 0.45,
+      "cy": 0.44,
+      "h": 0.86
+    },
+    {
+      "from": 217.5,
+      "to": 219.2,
+      "cx": 0.48,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 39.8,
+      "to": 40.83,
+      "cx": 0.3,
+      "cy": 0.44,
+      "h": 0.84
+    },
+    {
+      "from": 27.9,
+      "to": 31.86,
+      "cx": 0.6,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 46.63,
+      "to": 47.8,
+      "cx": 0.62,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 47.8,
+      "to": 48.96,
+      "cx": 0.37,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 74.87,
+      "to": 75.8,
+      "cx": 0.39,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 75.8,
+      "to": 77.7,
+      "cx": 0.62,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 138.47,
+      "to": 141.3,
+      "cx": 0.71,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 111.27,
+      "to": 113.23,
+      "cx": 0.6,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 113.23,
+      "to": 115.7,
+      "cx": 0.55,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 119.47,
+      "to": 121.7,
+      "cx": 0.6,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 142.93,
+      "to": 147.03,
+      "cx": 0.47,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 153.73,
+      "to": 155.6,
+      "cx": 0.61,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 165.37,
+      "to": 169.03,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 178.8,
+      "to": 181.2,
+      "cx": 0.6,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 183.77,
+      "to": 185.7,
+      "cx": 0.61,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 185.73,
+      "to": 188.7,
+      "cx": 0.48,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 206.83,
+      "to": 208.4,
+      "cx": 0.4,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 208.4,
+      "to": 210.8,
+      "cx": 0.56,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 210.83,
+      "to": 212.8,
+      "cx": 0.41,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 212.83,
+      "to": 214.8,
+      "cx": 0.58,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 214.87,
+      "to": 217.5,
+      "cx": 0.4,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 219.23,
+      "to": 220.4,
+      "cx": 0.35,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 220.4,
+      "to": 221.4,
+      "cx": 0.58,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 225.73,
+      "to": 228.26,
+      "cx": 0.62,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 228.27,
+      "to": 230.36,
+      "cx": 0.36,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 230.37,
+      "to": 232.96,
+      "cx": 0.61,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 232.97,
+      "to": 235.26,
+      "cx": 0.37,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 235.27,
+      "to": 237.93,
+      "cx": 0.3,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 20.3,
+      "to": 26.4,
+      "cx": 0.38,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 172.27,
+      "to": 176.4,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "월트 디즈니가 사인한 주식이 2조8천억원?!",
+ "words": [
+  {
+   "word": "월트",
+   "start": 0.06,
+   "end": 0.322,
+   "aligned": true
+  },
+  {
+   "word": "디즈니가",
+   "start": 0.402,
+   "end": 0.824,
+   "aligned": true
+  },
+  {
+   "word": "사인한",
+   "start": 0.905,
+   "end": 1.166,
+   "aligned": true
+  },
+  {
+   "word": "주식이",
+   "start": 1.247,
+   "end": 1.589,
+   "aligned": true
+  },
+  {
+   "word": "2조8천억원?!",
+   "start": 1.689,
+   "end": 2.514,
+   "aligned": true
+  }
+ ]
+}

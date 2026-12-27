@@ -1,0 +1,164 @@
+[
+  {
+    "text": "월트 디즈니가 사인한",
+    "start": 0.0,
+    "end": 1.197,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.533
+  },
+  {
+    "text": "주식이 2조8천억원?!",
+    "start": 1.197,
+    "end": 2.533,
+    "method": "whisperx",
+    "prop_start": 0.774,
+    "seg_start": 0.0,
+    "seg_end": 2.533
+  },
+  {
+    "text": "세 살 때 디즈니랜드",
+    "start": 2.533,
+    "end": 3.689,
+    "method": "whisperx",
+    "prop_start": 2.533,
+    "seg_start": 2.533,
+    "seg_end": 4.933
+  },
+  {
+    "text": "개장 날에 갔던 손님",
+    "start": 3.689,
+    "end": 4.933,
+    "method": "whisperx",
+    "prop_start": 4.031,
+    "seg_start": 2.533,
+    "seg_end": 4.933
+  },
+  {
+    "text": "디즈니 둘째 딸의",
+    "start": 4.933,
+    "end": 5.871,
+    "method": "whisperx",
+    "prop_start": 4.933,
+    "seg_start": 4.933,
+    "seg_end": 6.9
+  },
+  {
+    "text": "주식 증서인데",
+    "start": 5.871,
+    "end": 6.9,
+    "method": "whisperx",
+    "prop_start": 5.699,
+    "seg_start": 4.933,
+    "seg_end": 6.9
+  },
+  {
+    "text": "살아 있다면 얼마냐고 묻자",
+    "start": 7.867,
+    "end": 9.4,
+    "method": "whisperx",
+    "prop_start": 7.867,
+    "seg_start": 7.867,
+    "seg_end": 9.4
+  },
+  {
+    "text": "사인 전문가에게",
+    "start": 13.4,
+    "end": 14.363,
+    "method": "whisperx",
+    "prop_start": 13.4,
+    "seg_start": 13.4,
+    "seg_end": 15.3
+  },
+  {
+    "text": "사진을 보냈더니",
+    "start": 14.363,
+    "end": 15.3,
+    "method": "whisperx",
+    "prop_start": 14.642,
+    "seg_start": 13.4,
+    "seg_end": 15.3
+  },
+  {
+    "text": "그럼 지금 가치는 얼마일까",
+    "start": 23.533,
+    "end": 25.1,
+    "method": "whisperx",
+    "prop_start": 23.533,
+    "seg_start": 23.533,
+    "seg_end": 25.1
+  },
+  {
+    "text": "이제 코리가 흥정을 시작하는데",
+    "start": 29.267,
+    "end": 30.867,
+    "method": "whisperx",
+    "prop_start": 29.267,
+    "seg_start": 29.267,
+    "seg_end": 30.867
+  },
+  {
+    "text": "더는 못 올린다고 버티는데",
+    "start": 36.7,
+    "end": 38.267,
+    "method": "whisperx",
+    "prop_start": 36.7,
+    "seg_start": 36.7,
+    "seg_end": 38.267
+  },
+  {
+    "text": "결국 4,900만원에",
+    "start": 43.433,
+    "end": 44.849,
+    "method": "whisperx",
+    "prop_start": 43.433,
+    "seg_start": 43.433,
+    "seg_end": 45.567
+  },
+  {
+    "text": "거래 성사",
+    "start": 44.849,
+    "end": 45.567,
+    "method": "whisperx",
+    "prop_start": 45.119,
+    "seg_start": 43.433,
+    "seg_end": 45.567
+  },
+  {
+    "text": "근데 이거 영화사",
+    "start": 45.567,
+    "end": 46.427,
+    "method": "whisperx",
+    "prop_start": 45.567,
+    "seg_start": 45.567,
+    "seg_end": 47.233
+  },
+  {
+    "text": "디즈니 말고",
+    "start": 46.427,
+    "end": 47.233,
+    "method": "whisperx",
+    "prop_start": 46.697,
+    "seg_start": 45.567,
+    "seg_end": 47.233
+  },
+  {
+    "text": "월트가 따로 세운",
+    "start": 47.233,
+    "end": 48.051,
+    "method": "whisperx",
+    "prop_start": 47.233,
+    "seg_start": 47.233,
+    "seg_end": 49.3
+  },
+  {
+    "text": "가족회사 주식이래요",
+    "start": 48.051,
+    "end": 49.3,
+    "method": "whisperx",
+    "prop_start": 47.83,
+    "seg_start": 47.233,
+    "seg_end": 49.3
+  }
+]

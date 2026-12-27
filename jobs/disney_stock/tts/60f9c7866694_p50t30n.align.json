@@ -1,0 +1,41 @@
+{
+ "text": "1955년 디즈니 둘째 딸의 주식 증서인데",
+ "words": [
+  {
+   "word": "1955년",
+   "start": 0.201,
+   "end": 0.844,
+   "aligned": true
+  },
+  {
+   "word": "디즈니",
+   "start": 0.924,
+   "end": 1.246,
+   "aligned": true
+  },
+  {
+   "word": "둘째",
+   "start": 1.326,
+   "end": 1.607,
+   "aligned": true
+  },
+  {
+   "word": "딸의",
+   "start": 1.688,
+   "end": 1.869,
+   "aligned": true
+  },
+  {
+   "word": "주식",
+   "start": 1.949,
+   "end": 2.15,
+   "aligned": true
+  },
+  {
+   "word": "증서인데",
+   "start": 2.27,
+   "end": 2.733,
+   "aligned": true
+  }
+ ]
+}
