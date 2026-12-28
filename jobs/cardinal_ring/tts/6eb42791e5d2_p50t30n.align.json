@@ -1,0 +1,17 @@
+{
+ "text": "최고가를 물어보자",
+ "words": [
+  {
+   "word": "최고가를",
+   "start": 0.04,
+   "end": 0.485,
+   "aligned": true
+  },
+  {
+   "word": "물어보자",
+   "start": 0.566,
+   "end": 0.91,
+   "aligned": true
+  }
+ ]
+}

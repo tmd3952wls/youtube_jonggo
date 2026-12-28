@@ -1,0 +1,29 @@
+{
+ "text": "반지 양옆에 십자가는 있었지만",
+ "words": [
+  {
+   "word": "반지",
+   "start": 0.061,
+   "end": 0.344,
+   "aligned": true
+  },
+  {
+   "word": "양옆에",
+   "start": 0.404,
+   "end": 0.768,
+   "aligned": true
+  },
+  {
+   "word": "십자가는",
+   "start": 0.829,
+   "end": 1.213,
+   "aligned": true
+  },
+  {
+   "word": "있었지만",
+   "start": 1.274,
+   "end": 1.699,
+   "aligned": true
+  }
+ ]
+}

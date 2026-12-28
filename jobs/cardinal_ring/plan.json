@@ -1,0 +1,573 @@
+{
+  "title_lines": [
+    {
+      "text": "추기경이 꼈다는",
+      "color": "yellow"
+    },
+    {
+      "text": "반지의 소름돋는 정체",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "추기경이 꼈다는 840만원 반지, 박물관 관장의 판정은?!",
+    "description": "19세기 추기경의 반지라며 840만원을 부른 손님! 박물관 관장이 반지에서 끝내 찾지 못한 것은 무엇이었을까요? 릭이 부른 마지막 가격과 손님의 재치 있는 대답까지 확인해 보세요. #전당포사나이들 #반지 #보석 #감정 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "추기경",
+      "반지",
+      "골동품",
+      "보석",
+      "가넷",
+      "감정",
+      "릭해리슨",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "추기경이 꼈다는 반지가 [big:yellow:840만원]?!",
+      "broll_t": 26.6,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 1,
+      "to_id": 1,
+      "subs": [
+        "@손님 [cyan:추기경] 반지 팔러 왔어요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 7,
+      "to_id": 7,
+      "subs": [
+        "@릭 성호, 이렇게 긋죠?"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "친구에게서 얻은 [cyan:19세기] 반지인데",
+      "broll_t": 29.3,
+      "broll_id": 0,
+      "sfx": "whoosh/119_넘기는소리(장면효과)",
+      "ext": [
+        {
+          "file": "ext/50782.mp4",
+          "t": 0.6,
+          "dur": 1.2,
+          "fx": 0.35
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "안쪽엔 [cyan:유명 보석상] 이름까지 있다",
+      "broll_t": 36.95,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 22,
+      "to_id": 22,
+      "subs": [
+        "@릭 [cyan:루브르]에도 있는 작품이죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 39,
+      "to_id": 39,
+      "subs": [
+        "@릭 얼마 받으실래요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "손님이 부른 값은 [yellow:840만원]",
+      "broll_t": 71.5,
+      "broll_id": 0,
+      "sfx": "cash/010_철컥띵 (캐셔)"
+    },
+    {
+      "type": "clip",
+      "from_id": 51,
+      "to_id": 51,
+      "subs": [
+        "@손님 갖고 있어 보니 [cyan:믿음]이 가요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭은 [cyan:박물관 관장]을 부르는데",
+      "broll_t": 191.25,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "clip",
+      "from_id": 74,
+      "to_id": 74,
+      "subs": [
+        "@전문가 [cyan:교회 표시]가 있어야 해요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 6
+    },
+    {
+      "type": "narration",
+      "text": "반지 양옆에 [cyan:십자가]는 있었지만",
+      "broll_t": 149.0,
+      "broll_id": 0,
+      "sfx": "swell/253_긴장된 심장박동"
+    },
+    {
+      "type": "clip",
+      "from_id": 81,
+      "to_id": 81,
+      "subs": [
+        "@전문가 [red:교황의 상징]이 없네요"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "subs": [
+        "@손님 [cyan:추기경]도 주교도 아니라고요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 84,
+      "to_id": 84,
+      "subs": [
+        "{big} @전문가 [red:둘 다 아니에요]"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 98,
+      "to_id": 99,
+      "subs": [
+        "@릭 [cyan:보석]만 멀쩡하면",
+        "@릭 제안을 해 볼게요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭은 [cyan:보석]이라도 확인해 보는데",
+      "broll_t": 218.6,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 108,
+      "to_id": 109,
+      "subs": [
+        "@릭 [cyan:가넷]이네?",
+        "@전문가 네, 오렌지 가넷이요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "그렇게 나온 가격은 고작 [big:red:210만원]",
+      "broll_t": 193.3,
+      "broll_id": 0,
+      "sfx": "pop/008_팝"
+    },
+    {
+      "type": "clip",
+      "from_id": 127,
+      "to_id": 127,
+      "subs": [
+        "@릭 비싼 건 [red:따로] 있거든요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 2
+    },
+    {
+      "type": "narration",
+      "text": "[cyan:최고가]를 물어보자",
+      "broll_t": 261.85,
+      "broll_id": 0,
+      "sfx": null
+    },
+    {
+      "type": "clip",
+      "from_id": 131,
+      "to_id": 131,
+      "subs": [
+        "{big} @릭 [yellow:280만원]이 끝!"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 134,
+      "to_id": 134,
+      "subs": [
+        "@릭 사이즈도 [red:못 고쳐요]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "한참 고민하던 손님은",
+      "broll_t": 273.2,
+      "broll_id": 0,
+      "sfx": "tension/029_째깍째깍 (시계)"
+    },
+    {
+      "type": "clip",
+      "from_id": 140,
+      "to_id": 141,
+      "subs": [
+        "@손님 반지를 갖는 것보단",
+        "@손님 [yellow:280만원]이 더 축복이죠"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 143,
+      "to_id": 143,
+      "subs": [
+        "@릭 [green:복 받으셨네요]"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:280만원]에 거래 성사",
+      "broll_t": 289.95,
+      "broll_id": 0,
+      "sfx": "success/341_짜잔_금관악기"
+    },
+    {
+      "type": "narration",
+      "text": "근데 이 반지, 릭네 [cyan:기술자]가 만들면",
+      "broll_t": 293.5,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true,
+      "ext": [
+        {
+          "file": "ext/51651.mp4",
+          "t": 4.3,
+          "dur": 1.2,
+          "fx": 0.5
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "[red:140만원]도 안 든대요",
+      "broll_t": 126.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 2.37,
+      "to": 4.2,
+      "cx": 0.66,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 8.83,
+      "to": 11.27,
+      "cx": 0.45,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 29.17,
+      "to": 31.43,
+      "cx": 0.76,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 25.57,
+      "to": 29.16,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 36.5,
+      "to": 40.3,
+      "cx": 0.52,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 40.31,
+      "to": 42.17,
+      "cx": 0.5,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 69.33,
+      "to": 71.36,
+      "cx": 0.45,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 71.37,
+      "to": 75.33,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 90.47,
+      "to": 92.17,
+      "cx": 0.65,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 104.07,
+      "to": 105.43,
+      "cx": 0.3,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 135.77,
+      "to": 138.1,
+      "cx": 0.56,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 148.3,
+      "to": 154.7,
+      "cx": 0.35,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 154.71,
+      "to": 156.4,
+      "cx": 0.4,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 166.77,
+      "to": 168.65,
+      "cx": 0.5,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 173.97,
+      "to": 178.7,
+      "cx": 0.75,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 178.71,
+      "to": 180.27,
+      "cx": 0.28,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 209.51,
+      "to": 212.25,
+      "cx": 0.24,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 193.2,
+      "to": 196.72,
+      "cx": 0.53,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 191.2,
+      "to": 193.2,
+      "cx": 0.36,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 205.67,
+      "to": 209.5,
+      "cx": 0.55,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 196.73,
+      "to": 197.93,
+      "cx": 0.35,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 197.94,
+      "to": 199.97,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 199.98,
+      "to": 200.96,
+      "cx": 0.35,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 218.57,
+      "to": 220.3,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 220.31,
+      "to": 224.13,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 224.14,
+      "to": 226.4,
+      "cx": 0.7,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 226.41,
+      "to": 227.4,
+      "cx": 0.3,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 253.5,
+      "to": 254.77,
+      "cx": 0.52,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 258.77,
+      "to": 261.8,
+      "cx": 0.48,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 261.81,
+      "to": 264.27,
+      "cx": 0.66,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 265.9,
+      "to": 267.7,
+      "cx": 0.47,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 271.43,
+      "to": 276.27,
+      "cx": 0.78,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 281.9,
+      "to": 285.97,
+      "cx": 0.66,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 288.4,
+      "to": 289.36,
+      "cx": 0.47,
+      "cy": 0.37,
+      "h": 0.74
+    },
+    {
+      "from": 289.37,
+      "to": 291.87,
+      "cx": 0.74,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 293.1,
+      "to": 296.03,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 123.8,
+      "to": 129.2,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

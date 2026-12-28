@@ -1,0 +1,41 @@
+{
+ "text": "근데 이 반지, 릭네 기술자가 만들면",
+ "words": [
+  {
+   "word": "근데",
+   "start": 0.02,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "이",
+   "start": 0.262,
+   "end": 0.283,
+   "aligned": true
+  },
+  {
+   "word": "반지,",
+   "start": 0.363,
+   "end": 0.666,
+   "aligned": true
+  },
+  {
+   "word": "릭네",
+   "start": 0.767,
+   "end": 0.989,
+   "aligned": true
+  },
+  {
+   "word": "기술자가",
+   "start": 1.049,
+   "end": 1.493,
+   "aligned": true
+  },
+  {
+   "word": "만들면",
+   "start": 1.534,
+   "end": 1.857,
+   "aligned": true
+  }
+ ]
+}

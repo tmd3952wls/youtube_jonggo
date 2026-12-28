@@ -1,0 +1,23 @@
+{
+ "text": "한참 고민하던 손님은",
+ "words": [
+  {
+   "word": "한참",
+   "start": 0.02,
+   "end": 0.302,
+   "aligned": true
+  },
+  {
+   "word": "고민하던",
+   "start": 0.402,
+   "end": 0.764,
+   "aligned": true
+  },
+  {
+   "word": "손님은",
+   "start": 0.845,
+   "end": 1.106,
+   "aligned": true
+  }
+ ]
+}

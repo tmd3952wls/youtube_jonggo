@@ -1,0 +1,29 @@
+{
+ "text": "추기경이 꼈다는 반지가 840만원?!",
+ "words": [
+  {
+   "word": "추기경이",
+   "start": 0.06,
+   "end": 0.463,
+   "aligned": true
+  },
+  {
+   "word": "꼈다는",
+   "start": 0.544,
+   "end": 0.906,
+   "aligned": true
+  },
+  {
+   "word": "반지가",
+   "start": 0.987,
+   "end": 1.329,
+   "aligned": true
+  },
+  {
+   "word": "840만원?!",
+   "start": 1.349,
+   "end": 1.913,
+   "aligned": true
+  }
+ ]
+}

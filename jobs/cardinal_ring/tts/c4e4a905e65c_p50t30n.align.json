@@ -1,0 +1,29 @@
+{
+ "text": "친구에게서 얻은 19세기 반지인데",
+ "words": [
+  {
+   "word": "친구에게서",
+   "start": 0.08,
+   "end": 0.582,
+   "aligned": true
+  },
+  {
+   "word": "얻은",
+   "start": 0.622,
+   "end": 0.802,
+   "aligned": true
+  },
+  {
+   "word": "19세기",
+   "start": 0.822,
+   "end": 1.264,
+   "aligned": true
+  },
+  {
+   "word": "반지인데",
+   "start": 1.324,
+   "end": 1.785,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "그렇게 나온 가격은 고작 210만원",
+ "words": [
+  {
+   "word": "그렇게",
+   "start": 0.02,
+   "end": 0.283,
+   "aligned": true
+  },
+  {
+   "word": "나온",
+   "start": 0.344,
+   "end": 0.485,
+   "aligned": true
+  },
+  {
+   "word": "가격은",
+   "start": 0.566,
+   "end": 0.91,
+   "aligned": true
+  },
+  {
+   "word": "고작",
+   "start": 0.991,
+   "end": 1.335,
+   "aligned": true
+  },
+  {
+   "word": "210만원",
+   "start": 1.395,
+   "end": 1.881,
+   "aligned": true
+  }
+ ]
+}

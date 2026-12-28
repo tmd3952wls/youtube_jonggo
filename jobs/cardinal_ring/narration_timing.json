@@ -1,0 +1,191 @@
+[
+  {
+    "text": "추기경이 꼈다는",
+    "start": 0.0,
+    "end": 0.937,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 2.3
+  },
+  {
+    "text": "반지가 840만원?!",
+    "start": 0.937,
+    "end": 2.3,
+    "method": "whisperx",
+    "prop_start": 0.579,
+    "seg_start": 0.0,
+    "seg_end": 2.3
+  },
+  {
+    "text": "친구에게서 얻은",
+    "start": 4.4,
+    "end": 5.172,
+    "method": "whisperx",
+    "prop_start": 4.4,
+    "seg_start": 4.4,
+    "seg_end": 6.4
+  },
+  {
+    "text": "19세기 반지인데",
+    "start": 5.172,
+    "end": 6.4,
+    "method": "whisperx",
+    "prop_start": 5.062,
+    "seg_start": 4.4,
+    "seg_end": 6.4
+  },
+  {
+    "text": "안쪽엔 유명 보석상",
+    "start": 6.4,
+    "end": 7.522,
+    "method": "whisperx",
+    "prop_start": 6.4,
+    "seg_start": 6.4,
+    "seg_end": 8.4
+  },
+  {
+    "text": "이름까지 있다",
+    "start": 7.522,
+    "end": 8.4,
+    "method": "whisperx",
+    "prop_start": 7.803,
+    "seg_start": 6.4,
+    "seg_end": 8.4
+  },
+  {
+    "text": "손님이 부른 값은 840만원",
+    "start": 10.567,
+    "end": 12.533,
+    "method": "whisperx",
+    "prop_start": 10.567,
+    "seg_start": 10.567,
+    "seg_end": 12.533
+  },
+  {
+    "text": "릭은 박물관",
+    "start": 14.167,
+    "end": 14.92,
+    "method": "whisperx",
+    "prop_start": 14.167,
+    "seg_start": 14.167,
+    "seg_end": 15.967
+  },
+  {
+    "text": "관장을 부르는데",
+    "start": 14.92,
+    "end": 15.967,
+    "method": "whisperx",
+    "prop_start": 15.177,
+    "seg_start": 14.167,
+    "seg_end": 15.967
+  },
+  {
+    "text": "반지 양옆에",
+    "start": 17.533,
+    "end": 18.312,
+    "method": "whisperx",
+    "prop_start": 17.533,
+    "seg_start": 17.533,
+    "seg_end": 19.433
+  },
+  {
+    "text": "십자가는 있었지만",
+    "start": 18.312,
+    "end": 19.433,
+    "method": "whisperx",
+    "prop_start": 18.052,
+    "seg_start": 17.533,
+    "seg_end": 19.433
+  },
+  {
+    "text": "릭은 보석이라도",
+    "start": 27.533,
+    "end": 28.415,
+    "method": "whisperx",
+    "prop_start": 27.533,
+    "seg_start": 27.533,
+    "seg_end": 29.3
+  },
+  {
+    "text": "확인해 보는데",
+    "start": 28.415,
+    "end": 29.3,
+    "method": "whisperx",
+    "prop_start": 28.735,
+    "seg_start": 27.533,
+    "seg_end": 29.3
+  },
+  {
+    "text": "그렇게 나온 가격은",
+    "start": 30.467,
+    "end": 31.408,
+    "method": "whisperx",
+    "prop_start": 30.467,
+    "seg_start": 30.467,
+    "seg_end": 32.5
+  },
+  {
+    "text": "고작 210만원",
+    "start": 31.408,
+    "end": 32.5,
+    "method": "whisperx",
+    "prop_start": 31.196,
+    "seg_start": 30.467,
+    "seg_end": 32.5
+  },
+  {
+    "text": "최고가를 물어보자",
+    "start": 33.7,
+    "end": 34.8,
+    "method": "whisperx",
+    "prop_start": 33.7,
+    "seg_start": 33.7,
+    "seg_end": 34.8
+  },
+  {
+    "text": "한참 고민하던 손님은",
+    "start": 37.7,
+    "end": 38.967,
+    "method": "whisperx",
+    "prop_start": 37.7,
+    "seg_start": 37.7,
+    "seg_end": 38.967
+  },
+  {
+    "text": "결국 280만원에 거래 성사",
+    "start": 43.1,
+    "end": 44.967,
+    "method": "whisperx",
+    "prop_start": 43.1,
+    "seg_start": 43.1,
+    "seg_end": 44.967
+  },
+  {
+    "text": "근데 이 반지, 릭네",
+    "start": 44.967,
+    "end": 45.966,
+    "method": "whisperx",
+    "prop_start": 44.967,
+    "seg_start": 44.967,
+    "seg_end": 47.033
+  },
+  {
+    "text": "기술자가 만들면",
+    "start": 45.966,
+    "end": 47.033,
+    "method": "whisperx",
+    "prop_start": 45.846,
+    "seg_start": 44.967,
+    "seg_end": 47.033
+  },
+  {
+    "text": "140만원도 안 든대요",
+    "start": 47.033,
+    "end": 48.533,
+    "method": "whisperx",
+    "prop_start": 47.033,
+    "seg_start": 47.033,
+    "seg_end": 48.533
+  }
+]

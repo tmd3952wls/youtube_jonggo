@@ -1,0 +1,29 @@
+{
+ "text": "릭은 보석이라도 확인해 보는데",
+ "words": [
+  {
+   "word": "릭은",
+   "start": 0.02,
+   "end": 0.263,
+   "aligned": true
+  },
+  {
+   "word": "보석이라도",
+   "start": 0.365,
+   "end": 0.851,
+   "aligned": true
+  },
+  {
+   "word": "확인해",
+   "start": 0.932,
+   "end": 1.236,
+   "aligned": true
+  },
+  {
+   "word": "보는데",
+   "start": 1.317,
+   "end": 1.621,
+   "aligned": true
+  }
+ ]
+}

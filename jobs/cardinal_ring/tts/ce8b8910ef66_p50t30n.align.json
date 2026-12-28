@@ -1,0 +1,35 @@
+{
+ "text": "안쪽엔 유명 보석상 이름까지 있다",
+ "words": [
+  {
+   "word": "안쪽엔",
+   "start": 0.02,
+   "end": 0.404,
+   "aligned": true
+  },
+  {
+   "word": "유명",
+   "start": 0.465,
+   "end": 0.707,
+   "aligned": true
+  },
+  {
+   "word": "보석상",
+   "start": 0.768,
+   "end": 1.132,
+   "aligned": true
+  },
+  {
+   "word": "이름까지",
+   "start": 1.172,
+   "end": 1.596,
+   "aligned": true
+  },
+  {
+   "word": "있다",
+   "start": 1.617,
+   "end": 1.98,
+   "aligned": true
+  }
+ ]
+}

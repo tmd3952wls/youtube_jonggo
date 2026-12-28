@@ -1,0 +1,29 @@
+{
+ "text": "손님이 부른 값은 840만원",
+ "words": [
+  {
+   "word": "손님이",
+   "start": 0.061,
+   "end": 0.364,
+   "aligned": true
+  },
+  {
+   "word": "부른",
+   "start": 0.444,
+   "end": 0.586,
+   "aligned": true
+  },
+  {
+   "word": "값은",
+   "start": 0.646,
+   "end": 0.949,
+   "aligned": true
+  },
+  {
+   "word": "840만원",
+   "start": 1.05,
+   "end": 1.394,
+   "aligned": true
+  }
+ ]
+}
