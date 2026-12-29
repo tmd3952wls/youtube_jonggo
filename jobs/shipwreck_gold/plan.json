@@ -1,0 +1,580 @@
+{
+  "title_lines": [
+    {
+      "text": "할머니 유품 금괴의",
+      "color": "yellow"
+    },
+    {
+      "text": "소름돋는 정체",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "할머니 유품에서 나온 금괴, 500년 전 난파선 보물이었다?!",
+    "description": "할머니 댁을 정리하다 나온 정체 모를 금괴! 녹인 금값만 3,360만원인데, 난파선 전문가가 보자마자 가치가 두 배로 뛰었습니다. 릭과 손님의 밀당 끝에 나온 최종 가격은 얼마였을까요? #전당포사나이들 #금괴 #난파선 #보물 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "금괴",
+      "난파선",
+      "보물",
+      "스페인",
+      "골드바",
+      "감정",
+      "릭해리슨",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "할머니 유품에서 나온 금괴가 [big:yellow:6,720만원]?!",
+      "broll_t": 172.2,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 1,
+      "to_id": 1,
+      "subs": [
+        "@손님 [yellow:금괴] 하나 가져왔어요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "돌아가신 할머니 댁에서",
+      "broll_t": 21.7,
+      "broll_id": 0,
+      "sfx": "whoosh/119_넘기는소리(장면효과)"
+    },
+    {
+      "type": "clip",
+      "from_id": 8,
+      "to_id": 8,
+      "subs": [
+        "@손님 짐 정리하다 나왔어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 10,
+      "to_id": 10,
+      "subs": [
+        "@코리 할아버지가 [red:보석 도둑]?"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "narration",
+      "text": "녹인 금값만 [yellow:3,360만원]",
+      "broll_t": 99.4,
+      "broll_id": 0,
+      "sfx": "cash/010_철컥띵 (캐셔)",
+      "ext": [
+        {
+          "file": "ext/2861.mp4",
+          "t": 3.6,
+          "dur": 1.2,
+          "fx": 0.5
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 49,
+      "to_id": 49,
+      "subs": [
+        "@릭 이거 [cyan:난파선] 물건 같은데?"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false,
+      "skip_words": 4,
+      "drop_end_words": 5
+    },
+    {
+      "type": "narration",
+      "text": "할아버지는 한때 [cyan:카리브해]에 있었다는데",
+      "broll_t": 101.7,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음"
+    },
+    {
+      "type": "clip",
+      "from_id": 55,
+      "to_id": 56,
+      "subs": [
+        "@손님 거기서 뭘 건지고도",
+        "@손님 말 안 하신 걸지도요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 5,
+      "drop_end_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 61,
+      "to_id": 61,
+      "subs": [
+        "@릭 금값보다 [green:훨씬] 비쌀 수도요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭은 [cyan:난파선 전문가]를 부르는데",
+      "broll_t": 167.7,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "clip",
+      "from_id": 80,
+      "to_id": 80,
+      "subs": [
+        "@전문가 [cyan:1500년대] 각인이네요"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "narration",
+      "text": "금 순도를 일부러 [red:낮게] 찍은 이유는",
+      "broll_t": 186.6,
+      "broll_id": 0,
+      "sfx": "tension/029_째깍째깍 (시계)"
+    },
+    {
+      "type": "clip",
+      "from_id": 87,
+      "to_id": 87,
+      "subs": [
+        "@전문가 [red:세금]을 피하려고요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 89,
+      "to_id": 89,
+      "subs": [
+        "@코리 500년 전에도 [red:탈세]를?!"
+      ],
+      "sfx": "pop/008_팝",
+      "mark": false,
+      "skip_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 96,
+      "to_id": 96,
+      "subs": [
+        "@전문가 [cyan:바닷속]에 오래 있었어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 97,
+      "to_id": 97,
+      "subs": [
+        "{big} @전문가 [green:난파선 보물]이에요"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 104,
+      "to_id": 104,
+      "subs": [
+        "@전문가 [yellow:금값의 두 배]예요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 111,
+      "to_id": 111,
+      "subs": [
+        "@손님 [yellow:6,720만원]이라고요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 114,
+      "to_id": 114,
+      "subs": [
+        "{big} @손님 [green:바로 그거죠!]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 129,
+      "to_id": 129,
+      "subs": [
+        "@손님 그럼 [yellow:6,720만원] 다 주세요"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 130,
+      "to_id": 130,
+      "subs": [
+        "@릭 저랑 [red:다른 나라] 말 하시네요"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false,
+      "skip_words": 2,
+      "drop_end_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 131,
+      "to_id": 131,
+      "subs": [
+        "{big} @손님 [yellow:6,160만원]?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭은 [red:경매 수수료 20%]를 대며",
+      "broll_t": 311.15,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 134,
+      "to_id": 134,
+      "subs": [
+        "{big} @릭 [yellow:4,480만원]!"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 135,
+      "to_id": 135,
+      "subs": [
+        "@손님 에이, 더 주셔야죠!"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 3
+    },
+    {
+      "type": "clip",
+      "from_id": 137,
+      "to_id": 137,
+      "subs": [
+        "@릭 [green:4,900만원]! // @릭 이것도 주기 싫어요"
+      ],
+      "sfx": "cash/201_코인5",
+      "mark": false,
+      "skip_words": 2,
+      "drop_end_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 139,
+      "to_id": 140,
+      "subs": [
+        "@손님 좋아요!",
+        "@릭 [green:4,900만원]!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:4,900만원]에 거래 성사",
+      "broll_t": 339.85,
+      "broll_id": 0,
+      "sfx": "ding/379_Correct"
+    },
+    {
+      "type": "narration",
+      "text": "이런 금괴가 나온 난파 장소는 [cyan:단 두 곳]",
+      "broll_t": 251.9,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true,
+      "ext": [
+        {
+          "file": "ext/2862.mp4",
+          "t": 4.2,
+          "dur": 1.2,
+          "fx": 0.5
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "하나가 [cyan:1554년] 스페인 함대래요",
+      "broll_t": 182.6,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 171.34,
+      "to": 176.06,
+      "cx": 0.44,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 0,
+      "to": 1.83,
+      "cx": 0.68,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 1.84,
+      "to": 2.83,
+      "cx": 0.42,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 21.61,
+      "to": 24.73,
+      "cx": 0.38,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 19.94,
+      "to": 21.59,
+      "cx": 0.36,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 24.74,
+      "to": 26.53,
+      "cx": 0.58,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 99.34,
+      "to": 101.56,
+      "cx": 0.42,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 125.27,
+      "to": 126.62,
+      "cx": 0.58,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 101.57,
+      "to": 103.76,
+      "cx": 0.57,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 140.14,
+      "to": 141.72,
+      "cx": 0.4,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 149.57,
+      "to": 152.36,
+      "cx": 0.37,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 167.3,
+      "to": 169.59,
+      "cx": 0.42,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 189.71,
+      "to": 191.66,
+      "cx": 0.65,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 185.47,
+      "to": 189.69,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 208.01,
+      "to": 210.46,
+      "cx": 0.57,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 210.47,
+      "to": 215.12,
+      "cx": 0.35,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 233.78,
+      "to": 235.59,
+      "cx": 0.55,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 241.97,
+      "to": 244.12,
+      "cx": 0.44,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 261.64,
+      "to": 266.7,
+      "cx": 0.44,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 271.24,
+      "to": 273.45,
+      "cx": 0.72,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 275.51,
+      "to": 278.26,
+      "cx": 0.66,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 302.94,
+      "to": 306.2,
+      "cx": 0.68,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 306.27,
+      "to": 309.29,
+      "cx": 0.5,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 309.31,
+      "to": 311.09,
+      "cx": 0.645,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 311.11,
+      "to": 313.55,
+      "cx": 0.4,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 315.97,
+      "to": 317.82,
+      "cx": 0.37,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 317.84,
+      "to": 319.52,
+      "cx": 0.68,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 324.77,
+      "to": 326.72,
+      "cx": 0.38,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 332.67,
+      "to": 334.02,
+      "cx": 0.66,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 334.04,
+      "to": 335.09,
+      "cx": 0.4,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 339.81,
+      "to": 342.9,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 248.51,
+      "to": 254.96,
+      "cx": 0.55,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 181.94,
+      "to": 185.46,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

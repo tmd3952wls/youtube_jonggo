@@ -1,0 +1,35 @@
+{
+ "text": "할머니 유품에서 나온 금괴가 6,720만원?!",
+ "words": [
+  {
+   "word": "할머니",
+   "start": 0.02,
+   "end": 0.301,
+   "aligned": true
+  },
+  {
+   "word": "유품에서",
+   "start": 0.381,
+   "end": 0.803,
+   "aligned": true
+  },
+  {
+   "word": "나온",
+   "start": 0.843,
+   "end": 0.984,
+   "aligned": true
+  },
+  {
+   "word": "금괴가",
+   "start": 1.064,
+   "end": 1.445,
+   "aligned": true
+  },
+  {
+   "word": "6,720만원?!",
+   "start": 1.465,
+   "end": 2.068,
+   "aligned": true
+  }
+ ]
+}

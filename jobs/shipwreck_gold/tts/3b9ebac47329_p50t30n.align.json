@@ -1,0 +1,53 @@
+{
+ "text": "이런 금괴가 나온 난파 장소는 단 두 곳",
+ "words": [
+  {
+   "word": "이런",
+   "start": 0.02,
+   "end": 0.221,
+   "aligned": true
+  },
+  {
+   "word": "금괴가",
+   "start": 0.302,
+   "end": 0.663,
+   "aligned": true
+  },
+  {
+   "word": "나온",
+   "start": 0.724,
+   "end": 0.885,
+   "aligned": true
+  },
+  {
+   "word": "난파",
+   "start": 0.945,
+   "end": 1.206,
+   "aligned": true
+  },
+  {
+   "word": "장소는",
+   "start": 1.246,
+   "end": 1.588,
+   "aligned": true
+  },
+  {
+   "word": "단",
+   "start": 1.689,
+   "end": 1.789,
+   "aligned": true
+  },
+  {
+   "word": "두",
+   "start": 1.91,
+   "end": 2.01,
+   "aligned": true
+  },
+  {
+   "word": "곳",
+   "start": 2.091,
+   "end": 2.111,
+   "aligned": true
+  }
+ ]
+}

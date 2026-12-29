@@ -1,0 +1,35 @@
+{
+ "text": "릭은 경매 수수료 20%를 대며",
+ "words": [
+  {
+   "word": "릭은",
+   "start": 0.04,
+   "end": 0.243,
+   "aligned": true
+  },
+  {
+   "word": "경매",
+   "start": 0.324,
+   "end": 0.587,
+   "aligned": true
+  },
+  {
+   "word": "수수료",
+   "start": 0.688,
+   "end": 0.971,
+   "aligned": true
+  },
+  {
+   "word": "20%를",
+   "start": 0.991,
+   "end": 1.254,
+   "aligned": true
+  },
+  {
+   "word": "대며",
+   "start": 1.315,
+   "end": 1.457,
+   "aligned": true
+  }
+ ]
+}

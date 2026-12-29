@@ -1,0 +1,29 @@
+{
+ "text": "하나가 1554년 스페인 함대래요",
+ "words": [
+  {
+   "word": "하나가",
+   "start": 0.061,
+   "end": 0.404,
+   "aligned": true
+  },
+  {
+   "word": "1554년",
+   "start": 0.747,
+   "end": 1.333,
+   "aligned": true
+  },
+  {
+   "word": "스페인",
+   "start": 1.434,
+   "end": 1.696,
+   "aligned": true
+  },
+  {
+   "word": "함대래요",
+   "start": 1.757,
+   "end": 2.262,
+   "aligned": true
+  }
+ ]
+}

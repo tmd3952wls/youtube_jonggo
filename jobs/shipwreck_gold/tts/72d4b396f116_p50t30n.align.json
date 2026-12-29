@@ -1,0 +1,29 @@
+{
+ "text": "릭은 난파선 전문가를 부르는데",
+ "words": [
+  {
+   "word": "릭은",
+   "start": 0.04,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "난파선",
+   "start": 0.323,
+   "end": 0.727,
+   "aligned": true
+  },
+  {
+   "word": "전문가를",
+   "start": 0.807,
+   "end": 1.251,
+   "aligned": true
+  },
+  {
+   "word": "부르는데",
+   "start": 1.352,
+   "end": 1.695,
+   "aligned": true
+  }
+ ]
+}

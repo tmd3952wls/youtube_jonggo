@@ -1,0 +1,23 @@
+{
+ "text": "녹인 금값만 3,360만원",
+ "words": [
+  {
+   "word": "녹인",
+   "start": 0.04,
+   "end": 0.222,
+   "aligned": true
+  },
+  {
+   "word": "금값만",
+   "start": 0.302,
+   "end": 0.705,
+   "aligned": true
+  },
+  {
+   "word": "3,360만원",
+   "start": 0.725,
+   "end": 1.047,
+   "aligned": true
+  }
+ ]
+}

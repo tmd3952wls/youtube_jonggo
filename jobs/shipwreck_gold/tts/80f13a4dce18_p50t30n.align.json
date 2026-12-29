@@ -1,0 +1,23 @@
+{
+ "text": "돌아가신 할머니 댁에서",
+ "words": [
+  {
+   "word": "돌아가신",
+   "start": 0.02,
+   "end": 0.424,
+   "aligned": true
+  },
+  {
+   "word": "할머니",
+   "start": 0.485,
+   "end": 0.808,
+   "aligned": true
+  },
+  {
+   "word": "댁에서",
+   "start": 0.868,
+   "end": 1.171,
+   "aligned": true
+  }
+ ]
+}

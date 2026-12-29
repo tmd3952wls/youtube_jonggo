@@ -1,0 +1,29 @@
+{
+ "text": "할아버지는 한때 카리브해에 있었다는데",
+ "words": [
+  {
+   "word": "할아버지는",
+   "start": 0.02,
+   "end": 0.484,
+   "aligned": true
+  },
+  {
+   "word": "한때",
+   "start": 0.565,
+   "end": 0.807,
+   "aligned": true
+  },
+  {
+   "word": "카리브해에",
+   "start": 0.887,
+   "end": 1.371,
+   "aligned": true
+  },
+  {
+   "word": "있었다는데",
+   "start": 1.432,
+   "end": 1.956,
+   "aligned": true
+  }
+ ]
+}

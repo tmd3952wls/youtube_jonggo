@@ -1,0 +1,41 @@
+{
+ "text": "금 순도를 일부러 낮게 찍은 이유는",
+ "words": [
+  {
+   "word": "금",
+   "start": 0.04,
+   "end": 0.141,
+   "aligned": true
+  },
+  {
+   "word": "순도를",
+   "start": 0.261,
+   "end": 0.543,
+   "aligned": true
+  },
+  {
+   "word": "일부러",
+   "start": 0.623,
+   "end": 0.905,
+   "aligned": true
+  },
+  {
+   "word": "낮게",
+   "start": 0.965,
+   "end": 1.206,
+   "aligned": true
+  },
+  {
+   "word": "찍은",
+   "start": 1.307,
+   "end": 1.488,
+   "aligned": true
+  },
+  {
+   "word": "이유는",
+   "start": 1.568,
+   "end": 1.769,
+   "aligned": true
+  }
+ ]
+}

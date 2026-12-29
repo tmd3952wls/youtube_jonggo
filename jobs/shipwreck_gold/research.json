@@ -1,0 +1,42 @@
+{
+ "company": "Seller Matt brings a gold bar found while cleaning out his late grandmother's home",
+ "product": "Pawn Stars clip 'SHIPWRECK TREASURE is Worth Its Weight in Gold! (Season 2)' (YouTube lEBXJ57MYVs, about 7.46M views); Season 2 Episode 25 'Gold Diggers'",
+ "facts": [
+  {
+   "fact": "Found among things after grandma passed away; Corey jokes about a jewelry store robber",
+   "source": "transcript 18-26s"
+  },
+  {
+   "fact": "About $24,000 in gold value",
+   "source": "transcript 51-55s, 266-268s"
+  },
+  {
+   "fact": "White growth on the back looks like coral; Rick: looks like shipwreck stuff; grandfather was in the Caribbean for a while",
+   "source": "transcript 121-142s"
+  },
+  {
+   "fact": "Expert Mel: XX stamps are from the 1500s; marked 20 carat though purer, to avoid taxes",
+   "source": "transcript 188-219s"
+  },
+  {
+   "fact": "Definitely shipwreck treasure; worth melt times two, about $48,000",
+   "source": "transcript 234-275s"
+  },
+  {
+   "fact": "Seller $48,000 -> $44,000; Rick cites 20% auction fee, $32,000 -> $35,000; deal at $35,000",
+   "source": "transcript 303-342s"
+  },
+  {
+   "fact": "Two sites have yielded bars of this type: the 1554 Spanish fleet off Texas and a site in the northern Caribbean",
+   "source": "transcript 245-260s"
+  }
+ ],
+ "sources": [
+  "https://www.youtube.com/watch?v=lEBXJ57MYVs",
+  "https://www.looper.com/356348/the-shipwreck-treasure-that-had-a-huge-payout-on-pawn-stars",
+  "https://www.history.com/shows/pawn-stars/season-2/episode-25"
+ ],
+ "exchange_rate": "1 USD = 1,400 KRW",
+ "epilogue_note": "Two searches found no record of a later resale, so the epilogue uses the expert's on-air statement about the two sites.",
+ "ext_clips": "Mixkit free stock: 2861 (pouring gold bullion), 2862 (gold ingots on a shelf)"
+}
