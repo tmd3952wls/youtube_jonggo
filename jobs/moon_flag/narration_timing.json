@@ -1,0 +1,137 @@
+[
+  {
+    "text": "달에 다녀온 국기가",
+    "start": 0.0,
+    "end": 1.055,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.967
+  },
+  {
+    "text": "3,346만원?!",
+    "start": 1.055,
+    "end": 1.967,
+    "method": "whisperx",
+    "prop_start": 0.621,
+    "seg_start": 0.0,
+    "seg_end": 1.967
+  },
+  {
+    "text": "1972년 아폴로 16호에",
+    "start": 4.767,
+    "end": 6.471,
+    "method": "whisperx",
+    "prop_start": 4.767,
+    "seg_start": 4.767,
+    "seg_end": 7.567
+  },
+  {
+    "text": "실렸던 국기인데",
+    "start": 6.471,
+    "end": 7.567,
+    "method": "whisperx",
+    "prop_start": 6.81,
+    "seg_start": 4.767,
+    "seg_end": 7.567
+  },
+  {
+    "text": "최근 3,346만원에",
+    "start": 11.867,
+    "end": 13.249,
+    "method": "whisperx",
+    "prop_start": 11.867,
+    "seg_start": 11.867,
+    "seg_end": 14.1
+  },
+  {
+    "text": "팔린 게 있다는데",
+    "start": 13.249,
+    "end": 14.1,
+    "method": "whisperx",
+    "prop_start": 13.41,
+    "seg_start": 11.867,
+    "seg_end": 14.1
+  },
+  {
+    "text": "릭은 박물관",
+    "start": 17.2,
+    "end": 17.953,
+    "method": "whisperx",
+    "prop_start": 17.2,
+    "seg_start": 17.2,
+    "seg_end": 18.967
+  },
+  {
+    "text": "관장을 부르는데",
+    "start": 17.953,
+    "end": 18.967,
+    "method": "whisperx",
+    "prop_start": 18.21,
+    "seg_start": 17.2,
+    "seg_end": 18.967
+  },
+  {
+    "text": "서명이 가짜일까 봐",
+    "start": 23.767,
+    "end": 24.922,
+    "method": "whisperx",
+    "prop_start": 23.767,
+    "seg_start": 23.767,
+    "seg_end": 26.267
+  },
+  {
+    "text": "감정사까지 부르자",
+    "start": 24.922,
+    "end": 26.267,
+    "method": "whisperx",
+    "prop_start": 25.373,
+    "seg_start": 23.767,
+    "seg_end": 26.267
+  },
+  {
+    "text": "결국 560만원에",
+    "start": 44.467,
+    "end": 45.543,
+    "method": "whisperx",
+    "prop_start": 44.467,
+    "seg_start": 44.467,
+    "seg_end": 46.267
+  },
+  {
+    "text": "거래 성사",
+    "start": 45.543,
+    "end": 46.267,
+    "method": "whisperx",
+    "prop_start": 45.88,
+    "seg_start": 44.467,
+    "seg_end": 46.267
+  },
+  {
+    "text": "우주인마다 20cm 가방에",
+    "start": 46.267,
+    "end": 47.667,
+    "method": "whisperx",
+    "prop_start": 46.267,
+    "seg_start": 46.267,
+    "seg_end": 47.667
+  },
+  {
+    "text": "기념품을 챙겨",
+    "start": 47.667,
+    "end": 48.543,
+    "method": "whisperx",
+    "prop_start": 47.667,
+    "seg_start": 47.667,
+    "seg_end": 49.467
+  },
+  {
+    "text": "달에 갔대요",
+    "start": 48.543,
+    "end": 49.467,
+    "method": "whisperx",
+    "prop_start": 48.512,
+    "seg_start": 47.667,
+    "seg_end": 49.467
+  }
+]

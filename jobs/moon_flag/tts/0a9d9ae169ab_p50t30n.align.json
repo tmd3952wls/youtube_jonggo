@@ -1,0 +1,29 @@
+{
+ "text": "우주인은 20cm 가방 하나에",
+ "words": [
+  {
+   "word": "우주인은",
+   "start": 0.04,
+   "end": 0.363,
+   "aligned": true
+  },
+  {
+   "word": "20cm",
+   "start": 0.404,
+   "end": 0.726,
+   "aligned": true
+  },
+  {
+   "word": "가방",
+   "start": 0.868,
+   "end": 1.069,
+   "aligned": true
+  },
+  {
+   "word": "하나에",
+   "start": 1.11,
+   "end": 1.352,
+   "aligned": true
+  }
+ ]
+}

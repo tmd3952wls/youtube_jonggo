@@ -1,0 +1,35 @@
+{
+ "text": "일단 박물관 관장을 불러 묻는데",
+ "words": [
+  {
+   "word": "일단",
+   "start": 0.02,
+   "end": 0.281,
+   "aligned": true
+  },
+  {
+   "word": "박물관",
+   "start": 0.381,
+   "end": 0.762,
+   "aligned": true
+  },
+  {
+   "word": "관장을",
+   "start": 0.842,
+   "end": 1.183,
+   "aligned": true
+  },
+  {
+   "word": "불러",
+   "start": 1.263,
+   "end": 1.444,
+   "aligned": true
+  },
+  {
+   "word": "묻는데",
+   "start": 1.504,
+   "end": 1.784,
+   "aligned": true
+  }
+ ]
+}

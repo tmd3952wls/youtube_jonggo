@@ -1,0 +1,23 @@
+{
+ "text": "우주인마다 20cm 가방에",
+ "words": [
+  {
+   "word": "우주인마다",
+   "start": 0.04,
+   "end": 0.525,
+   "aligned": true
+  },
+  {
+   "word": "20cm",
+   "start": 0.545,
+   "end": 0.929,
+   "aligned": true
+  },
+  {
+   "word": "가방에",
+   "start": 1.05,
+   "end": 1.272,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "달에 다녀온 국기가 3,346만원?!",
+ "words": [
+  {
+   "word": "달에",
+   "start": 0.02,
+   "end": 0.241,
+   "aligned": true
+  },
+  {
+   "word": "다녀온",
+   "start": 0.301,
+   "end": 0.583,
+   "aligned": true
+  },
+  {
+   "word": "국기가",
+   "start": 0.683,
+   "end": 1.085,
+   "aligned": true
+  },
+  {
+   "word": "3,346만원?!",
+   "start": 1.105,
+   "end": 1.647,
+   "aligned": true
+  }
+ ]
+}

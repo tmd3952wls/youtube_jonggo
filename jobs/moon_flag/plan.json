@@ -1,0 +1,572 @@
+{
+  "title_lines": [
+    {
+      "text": "달에 다녀온 국기의",
+      "color": "yellow"
+    },
+    {
+      "text": "충격적인 진짜 값",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "달에 다녀온 국기가 3,346만원? 릭이 부른 충격적인 값",
+    "description": "1972년 아폴로 16호에 실려 달에 다녀온 국기! 우주인 세 명의 서명까지 있는데, 손님은 3,346만원을 불렀습니다. 서명은 진짜였을까요? 그리고 릭이 부른 값은? #전당포사나이들 #아폴로16호 #달 #우주 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "아폴로16호",
+      "달착륙",
+      "우주인",
+      "NASA",
+      "성조기",
+      "감정",
+      "릭해리슨",
+      "흥정"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "달에 다녀온 국기가 [big:yellow:3,346만원]?!",
+      "broll_t": 29.0,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 3,
+      "to_id": 3,
+      "subs": [
+        "@손님 이거 팔아서 [cyan:파리] 가려고요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2,
+      "drop_end_words": 6
+    },
+    {
+      "type": "narration",
+      "text": "1972년 [cyan:아폴로 16호]에 실렸던 국기인데",
+      "broll_t": 57.85,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)",
+      "ext": [
+        {
+          "file": "ext/45042.mp4",
+          "t": 2.0,
+          "dur": 1.2,
+          "fx": 0.62
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 9,
+      "to_id": 9,
+      "subs": [
+        "@첨리 근데 왜 이렇게 작아요?"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 12,
+      "to_id": 12,
+      "subs": [
+        "@릭 450g 쏘는 데 [yellow:1,400만원]이거든"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 18,
+      "to_id": 18,
+      "subs": [
+        "@릭 얼마 받고 싶으세요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "narration",
+      "text": "최근 [yellow:3,346만원]에 팔린 게 있다는데",
+      "broll_t": 97.05,
+      "broll_id": 0,
+      "sfx": "swell/053_샤스륵 효과음",
+      "ext": [
+        {
+          "file": "ext/22990.mp4",
+          "t": 30.2,
+          "dur": 1.2,
+          "fx": 0.4
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 22,
+      "to_id": 22,
+      "subs": [
+        "@손님 그건 [red:아폴로 11호] 거였죠"
+      ],
+      "sfx": "pop/008_팝",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 25,
+      "to_id": 25,
+      "subs": [
+        "@릭 저는 벌써 [green:반했어요]"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 8
+    },
+    {
+      "type": "narration",
+      "text": "릭은 [cyan:박물관 관장]을 부르는데",
+      "broll_t": 114.2,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "clip",
+      "from_id": 34,
+      "to_id": 34,
+      "subs": [
+        "@릭 이게 [cyan:달]에 있었나요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 34,
+      "to_id": 34,
+      "subs": [
+        "{big} @관장 [yellow:아마도요]"
+      ],
+      "sfx": "question/171_먼가 이상할때 띠용",
+      "mark": false,
+      "skip_words": 6
+    },
+    {
+      "type": "clip",
+      "from_id": 43,
+      "to_id": 43,
+      "subs": [
+        "@관장 서명만 진짜라면 // @관장 [green:달에 갔던 국기]예요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1,
+      "drop_end_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 45,
+      "to_id": 45,
+      "subs": [
+        "@손님 거봐요, 맞다니까!"
+      ],
+      "sfx": "pop/037_카툰 팝",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "서명이 [red:가짜]일까 봐 감정사까지 부르자",
+      "broll_t": 236.85,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "clip",
+      "from_id": 71,
+      "to_id": 71,
+      "subs": [
+        "@손님 아이고, 떨려 죽겠네!"
+      ],
+      "sfx": "tension/253_긴장된 심장박동",
+      "mark": false,
+      "skip_words": 10,
+      "drop_end_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 78,
+      "to_id": 78,
+      "subs": [
+        "@감정사 종합해 보니까요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 79,
+      "to_id": 79,
+      "subs": [
+        "{big} @감정사 [green:진품입니다]"
+      ],
+      "sfx": "success/341_짜잔_금관악기",
+      "mark": false,
+      "drop_end_words": 18
+    },
+    {
+      "type": "clip",
+      "from_id": 79,
+      "to_id": 79,
+      "subs": [
+        "@손님 어머, 잘됐다!"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 8,
+      "drop_end_words": 11
+    },
+    {
+      "type": "clip",
+      "from_id": 82,
+      "to_id": 82,
+      "subs": [
+        "@릭 얼마면 돼요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 82,
+      "to_id": 82,
+      "subs": [
+        "@손님 [yellow:3,346만원]!"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false,
+      "skip_words": 6
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "subs": [
+        "{big} @릭 [red:안 돼요]"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 89,
+      "to_id": 89,
+      "subs": [
+        "@릭 지난번 경매에선요 // @릭 [red:490만원]에 팔렸어요"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 92,
+      "to_id": 92,
+      "subs": [
+        "{big} @릭 [yellow:490만원]!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 93,
+      "to_id": 94,
+      "subs": [
+        "@손님 [yellow:560만원]은 안 될까요?",
+        "@손님 아니면 흥정 좀 해서"
+      ],
+      "sfx": null,
+      "mark": false,
+      "drop_end_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 95,
+      "to_id": 95,
+      "subs": [
+        "@손님 [yellow:700만원]부터 시작해 // @손님 [yellow:560만원]에서 만날까요?"
+      ],
+      "sfx": "ding/201_코인5",
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 96,
+      "to_id": 97,
+      "subs": [
+        "{big} @릭 [green:560만원]!",
+        "@릭 제가 졌네요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "결국 [green:560만원]에 거래 성사",
+      "broll_t": 337.45,
+      "broll_id": 0,
+      "sfx": "ding/379_Correct"
+    },
+    {
+      "type": "narration",
+      "text": "우주인마다 [cyan:20cm 가방]에",
+      "broll_t": 164.55,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    },
+    {
+      "type": "narration",
+      "text": "기념품을 챙겨 달에 갔대요",
+      "broll_t": 147.0,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true,
+      "ext": [
+        {
+          "file": "ext/44885.mp4",
+          "t": 3.5,
+          "dur": 1.0,
+          "fx": 0.3
+        }
+      ]
+    }
+  ],
+  "framing": [
+    {
+      "from": 28.99,
+      "to": 31.12,
+      "cx": 0.63,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 25.9,
+      "to": 28.98,
+      "cx": 0.37,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 57.8,
+      "to": 59.7,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 45.6,
+      "to": 47.1,
+      "cx": 0.6,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 49.8,
+      "to": 55.85,
+      "cx": 0.77,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 67.2,
+      "to": 68.88,
+      "cx": 0.82,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 96.95,
+      "to": 98.82,
+      "cx": 0.65,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 79.0,
+      "to": 80.68,
+      "cx": 0.38,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 85,
+      "to": 88,
+      "cx": 0.78,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 114.17,
+      "to": 116.36,
+      "cx": 0.68,
+      "cy": 0.39,
+      "h": 0.78
+    },
+    {
+      "from": 132.5,
+      "to": 134.48,
+      "cx": 0.4,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 134.5,
+      "to": 135.6,
+      "cx": 0.6,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 169.2,
+      "to": 173.7,
+      "cx": 0.6,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 177.1,
+      "to": 178.62,
+      "cx": 0.66,
+      "cy": 0.45,
+      "h": 0.9
+    },
+    {
+      "from": 236.78,
+      "to": 238.66,
+      "cx": 0.34,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 238.67,
+      "to": 240.3,
+      "cx": 0.62,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 235.2,
+      "to": 236.8,
+      "cx": 0.6,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 266.5,
+      "to": 272.49,
+      "cx": 0.58,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 272.5,
+      "to": 276,
+      "cx": 0.55,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 289.25,
+      "to": 290.08,
+      "cx": 0.38,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 290.09,
+      "to": 291.2,
+      "cx": 0.62,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 291.21,
+      "to": 294,
+      "cx": 0.4,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 300.6,
+      "to": 304.2,
+      "cx": 0.36,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 309.2,
+      "to": 310.7,
+      "cx": 0.33,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 318.6,
+      "to": 320.89,
+      "cx": 0.72,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 320.9,
+      "to": 323.5,
+      "cx": 0.57,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 324.8,
+      "to": 326.7,
+      "cx": 0.6,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 332.2,
+      "to": 337.4,
+      "cx": 0.36,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 337.41,
+      "to": 341.9,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 164.5,
+      "to": 166.5,
+      "cx": 0.52,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 146.95,
+      "to": 148.92,
+      "cx": 0.66,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

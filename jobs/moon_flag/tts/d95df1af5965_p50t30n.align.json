@@ -1,0 +1,35 @@
+{
+ "text": "서명이 가짜일까 봐 감정사까지 부르자",
+ "words": [
+  {
+   "word": "서명이",
+   "start": 0.08,
+   "end": 0.442,
+   "aligned": true
+  },
+  {
+   "word": "가짜일까",
+   "start": 0.502,
+   "end": 1.024,
+   "aligned": true
+  },
+  {
+   "word": "봐",
+   "start": 1.064,
+   "end": 1.145,
+   "aligned": true
+  },
+  {
+   "word": "감정사까지",
+   "start": 1.205,
+   "end": 1.908,
+   "aligned": true
+  },
+  {
+   "word": "부르자",
+   "start": 1.988,
+   "end": 2.249,
+   "aligned": true
+  }
+ ]
+}

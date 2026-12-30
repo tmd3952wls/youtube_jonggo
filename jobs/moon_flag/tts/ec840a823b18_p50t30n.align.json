@@ -1,0 +1,41 @@
+{
+ "text": "달에 다녀온 국기 한 장이 3,346만원?!",
+ "words": [
+  {
+   "word": "달에",
+   "start": 0.02,
+   "end": 0.201,
+   "aligned": true
+  },
+  {
+   "word": "다녀온",
+   "start": 0.242,
+   "end": 0.463,
+   "aligned": true
+  },
+  {
+   "word": "국기",
+   "start": 0.584,
+   "end": 0.766,
+   "aligned": true
+  },
+  {
+   "word": "한",
+   "start": 0.806,
+   "end": 0.947,
+   "aligned": true
+  },
+  {
+   "word": "장이",
+   "start": 0.967,
+   "end": 1.128,
+   "aligned": true
+  },
+  {
+   "word": "3,346만원?!",
+   "start": 1.148,
+   "end": 1.733,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "text": "기계로 찍은 서명일 수도 있어 감정사를 부르자",
+ "words": [
+  {
+   "word": "기계로",
+   "start": 0.04,
+   "end": 0.342,
+   "aligned": true
+  },
+  {
+   "word": "찍은",
+   "start": 0.442,
+   "end": 0.644,
+   "aligned": true
+  },
+  {
+   "word": "서명일",
+   "start": 0.724,
+   "end": 1.026,
+   "aligned": true
+  },
+  {
+   "word": "수도",
+   "start": 1.146,
+   "end": 1.287,
+   "aligned": true
+  },
+  {
+   "word": "있어",
+   "start": 1.348,
+   "end": 1.629,
+   "aligned": true
+  },
+  {
+   "word": "감정사를",
+   "start": 1.83,
+   "end": 2.434,
+   "aligned": true
+  },
+  {
+   "word": "부르자",
+   "start": 2.534,
+   "end": 2.735,
+   "aligned": true
+  }
+ ]
+}

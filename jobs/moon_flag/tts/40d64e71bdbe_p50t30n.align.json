@@ -1,0 +1,41 @@
+{
+ "text": "기념품을 챙겨 달에 갈 수 있었대요",
+ "words": [
+  {
+   "word": "기념품을",
+   "start": 0.04,
+   "end": 0.524,
+   "aligned": true
+  },
+  {
+   "word": "챙겨",
+   "start": 0.604,
+   "end": 0.886,
+   "aligned": true
+  },
+  {
+   "word": "달에",
+   "start": 0.947,
+   "end": 1.189,
+   "aligned": true
+  },
+  {
+   "word": "갈",
+   "start": 1.249,
+   "end": 1.33,
+   "aligned": true
+  },
+  {
+   "word": "수",
+   "start": 1.43,
+   "end": 1.471,
+   "aligned": true
+  },
+  {
+   "word": "있었대요",
+   "start": 1.491,
+   "end": 1.994,
+   "aligned": true
+  }
+ ]
+}

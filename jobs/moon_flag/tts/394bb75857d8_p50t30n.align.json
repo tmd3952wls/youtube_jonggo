@@ -1,0 +1,29 @@
+{
+ "text": "결국 560만원에 거래 성사",
+ "words": [
+  {
+   "word": "결국",
+   "start": 0.04,
+   "end": 0.261,
+   "aligned": true
+  },
+  {
+   "word": "560만원에",
+   "start": 0.281,
+   "end": 1.065,
+   "aligned": true
+  },
+  {
+   "word": "거래",
+   "start": 1.126,
+   "end": 1.327,
+   "aligned": true
+  },
+  {
+   "word": "성사",
+   "start": 1.387,
+   "end": 1.608,
+   "aligned": true
+  }
+ ]
+}

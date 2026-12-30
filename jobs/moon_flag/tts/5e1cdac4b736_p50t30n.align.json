@@ -1,0 +1,35 @@
+{
+ "text": "최근 3,346만원에 팔린 게 있다는데",
+ "words": [
+  {
+   "word": "최근",
+   "start": 0.04,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "3,346만원에",
+   "start": 0.262,
+   "end": 1.351,
+   "aligned": true
+  },
+  {
+   "word": "팔린",
+   "start": 1.432,
+   "end": 1.613,
+   "aligned": true
+  },
+  {
+   "word": "게",
+   "start": 1.654,
+   "end": 1.694,
+   "aligned": true
+  },
+  {
+   "word": "있다는데",
+   "start": 1.734,
+   "end": 2.118,
+   "aligned": true
+  }
+ ]
+}

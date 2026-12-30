@@ -1,0 +1,35 @@
+{
+ "text": "1972년 아폴로 16호에 실렸던 국기인데",
+ "words": [
+  {
+   "word": "1972년",
+   "start": 0.04,
+   "end": 0.887,
+   "aligned": true
+  },
+  {
+   "word": "아폴로",
+   "start": 0.988,
+   "end": 1.29,
+   "aligned": true
+  },
+  {
+   "word": "16호에",
+   "start": 1.31,
+   "end": 1.693,
+   "aligned": true
+  },
+  {
+   "word": "실렸던",
+   "start": 1.754,
+   "end": 2.137,
+   "aligned": true
+  },
+  {
+   "word": "국기인데",
+   "start": 2.217,
+   "end": 2.6,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "기념품을 챙겨 달에 갔대요",
+ "words": [
+  {
+   "word": "기념품을",
+   "start": 0.06,
+   "end": 0.543,
+   "aligned": true
+  },
+  {
+   "word": "챙겨",
+   "start": 0.624,
+   "end": 0.865,
+   "aligned": true
+  },
+  {
+   "word": "달에",
+   "start": 0.926,
+   "end": 1.107,
+   "aligned": true
+  },
+  {
+   "word": "갔대요",
+   "start": 1.147,
+   "end": 1.57,
+   "aligned": true
+  }
+ ]
+}
