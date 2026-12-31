@@ -1,0 +1,29 @@
+{
+ "text": "140만원에 사서 사격장으로 향하고",
+ "words": [
+  {
+   "word": "140만원에",
+   "start": 0.02,
+   "end": 0.828,
+   "aligned": true
+  },
+  {
+   "word": "사서",
+   "start": 0.909,
+   "end": 1.111,
+   "aligned": true
+  },
+  {
+   "word": "사격장으로",
+   "start": 1.192,
+   "end": 1.737,
+   "aligned": true
+  },
+  {
+   "word": "향하고",
+   "start": 1.818,
+   "end": 2.1,
+   "aligned": true
+  }
+ ]
+}

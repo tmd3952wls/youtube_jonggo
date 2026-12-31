@@ -1,0 +1,35 @@
+{
+ "text": "어머니 집에서 나온 정체불명의 총인데",
+ "words": [
+  {
+   "word": "어머니",
+   "start": 0.02,
+   "end": 0.282,
+   "aligned": true
+  },
+  {
+   "word": "집에서",
+   "start": 0.362,
+   "end": 0.624,
+   "aligned": true
+  },
+  {
+   "word": "나온",
+   "start": 0.684,
+   "end": 0.845,
+   "aligned": true
+  },
+  {
+   "word": "정체불명의",
+   "start": 0.905,
+   "end": 1.569,
+   "aligned": true
+  },
+  {
+   "word": "총인데",
+   "start": 1.65,
+   "end": 1.972,
+   "aligned": true
+  }
+ ]
+}

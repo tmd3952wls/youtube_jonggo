@@ -1,0 +1,612 @@
+{
+  "title_lines": [
+    {
+      "text": "집 치우다 나온 총의",
+      "color": "yellow"
+    },
+    {
+      "text": "소름돋는 정체",
+      "color": "white"
+    }
+  ],
+  "credit": "",
+  "pinned_comment": "",
+  "upload": {
+    "title": "집 치우다 나온 괴상한 총, 알고 보니 함정이었다",
+    "description": "어머니 집을 치우다 나온 정체불명의 총! 손님은 210만원을 불렀는데, 전문가가 밝힌 정체는 뜻밖에도 함정용 총이었습니다. 직접 쏴 보니 값은 얼마로 뛰었을까요? #전당포사나이들 #골동품 #감정 #흥정 #쇼츠",
+    "tags": [
+      "전당포사나이들",
+      "Pawn Stars",
+      "함정총",
+      "골동품",
+      "부비트랩",
+      "앤티크",
+      "감정",
+      "릭해리슨",
+      "흥정",
+      "반전"
+    ]
+  },
+  "segments": [
+    {
+      "type": "narration",
+      "text": "집 치우다 나온 총이 [big:yellow:560만원]?!",
+      "broll_t": 6.4,
+      "broll_id": 0,
+      "sfx": "impact/085_둥(큰북소리)"
+    },
+    {
+      "type": "clip",
+      "from_id": 4,
+      "to_id": 4,
+      "subs": [
+        "@손님 12발 나가는 건 알아요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 6,
+      "to_id": 6,
+      "subs": [
+        "@릭 어디 [cyan:고정]해 놓고 쏴야겠는데"
+      ],
+      "sfx": "question/144_띠용(빠른)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "어머니 집에서 나온 [cyan:정체불명]의 총인데",
+      "broll_t": 0.1,
+      "broll_id": 0,
+      "sfx": "whoosh/573_Whoosh(Transition)"
+    },
+    {
+      "type": "clip",
+      "from_id": 23,
+      "to_id": 23,
+      "subs": [
+        "@릭 저도 뭔지 모르겠네요"
+      ],
+      "sfx": "question/015_띠동띠동(물음표)",
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "clip",
+      "from_id": 24,
+      "to_id": 24,
+      "subs": [
+        "@릭 얼마 받으시려고요?"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 25,
+      "to_id": 25,
+      "subs": [
+        "{big} @손님 [yellow:210만원]이요"
+      ],
+      "sfx": "cash/467_코인4",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "릭은 [cyan:총기 전문가]를 부르는데",
+      "broll_t": 72.9,
+      "broll_id": 0,
+      "sfx": "whoosh/190_훅"
+    },
+    {
+      "type": "clip",
+      "from_id": 41,
+      "to_id": 41,
+      "subs": [
+        "@전문가 방아쇠는 또 엄청 크고"
+      ],
+      "sfx": "pop/008_팝",
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 46,
+      "to_id": 46,
+      "subs": [
+        "@전문가 그럼 답은 딱 하나죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 49,
+      "to_id": 49,
+      "subs": [
+        "{big} @전문가 [red:함정용 총]이에요"
+      ],
+      "sfx": "surprise/255_놀람_반전",
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 51,
+      "to_id": 51,
+      "subs": [
+        "@전문가 문이나 창문에 설치해서"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 5
+    },
+    {
+      "type": "narration",
+      "text": "줄을 건드리는 순간 [red:발사]된다고",
+      "broll_t": 141.35,
+      "broll_id": 0,
+      "sfx": "tension/253_긴장된 심장박동",
+      "ext": [
+        {
+          "file": "ext/31379.mp4",
+          "t": 2.4,
+          "dur": 0.95,
+          "fx": 0.45
+        }
+      ]
+    },
+    {
+      "type": "clip",
+      "from_id": 65,
+      "to_id": 65,
+      "subs": [
+        "@전문가 쏴 보신 적 있어요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 66,
+      "to_id": 66,
+      "subs": [
+        "@손님 아뇨, 없어요"
+      ],
+      "sfx": "pop/037_카툰 팝",
+      "mark": false,
+      "drop_end_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 73,
+      "to_id": 73,
+      "subs": [
+        "@전문가 지금 상태면 [yellow:280만원]"
+      ],
+      "sfx": "ding/185_Ting",
+      "mark": false,
+      "skip_words": 8
+    },
+    {
+      "type": "clip",
+      "from_id": 81,
+      "to_id": 81,
+      "subs": [
+        "@릭 [yellow:112만원] 드릴게요"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 82,
+      "to_id": 82,
+      "subs": [
+        "@손님 [yellow:210만원] 가까이는 받아야죠 // @손님 [yellow:196만원]은 어때요?"
+      ],
+      "sfx": "fail/019_삐삑 (오답 -짧은)",
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 83,
+      "to_id": 83,
+      "subs": [
+        "{big} @릭 [yellow:140만원]!"
+      ],
+      "sfx": "ding/201_코인5",
+      "mark": false,
+      "skip_words": 1,
+      "drop_end_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 86,
+      "to_id": 86,
+      "subs": [
+        "@손님 좋아요, 그 정도면 됐어요"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "[green:140만원]에 사서 사격장으로 향하고",
+      "broll_t": 226.85,
+      "broll_id": 0,
+      "sfx": "whoosh/212_쉭쉭 스우쉬"
+    },
+    {
+      "type": "clip",
+      "from_id": 113,
+      "to_id": 113,
+      "subs": [
+        "@전문가 셋, 둘, 하나!"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 114,
+      "to_id": 114,
+      "subs": [
+        "{big} [red:탕! 탕! 탕!]"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "총은 [green:멀쩡하게] 발사되는데",
+      "broll_t": 262.75,
+      "broll_id": 0,
+      "sfx": "success/341_짜잔_금관악기"
+    },
+    {
+      "type": "clip",
+      "from_id": 122,
+      "to_id": 122,
+      "subs": [
+        "@전문가 얼마 주고 샀어요?"
+      ],
+      "sfx": null,
+      "mark": false
+    },
+    {
+      "type": "clip",
+      "from_id": 125,
+      "to_id": 125,
+      "subs": [
+        "@릭 [yellow:140만원] 줬죠"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 1
+    },
+    {
+      "type": "clip",
+      "from_id": 126,
+      "to_id": 127,
+      "subs": [
+        "@전문가 고장 난 총이면",
+        "@전문가 그 값이 맞는데"
+      ],
+      "sfx": null,
+      "mark": false,
+      "skip_words": 2
+    },
+    {
+      "type": "clip",
+      "from_id": 128,
+      "to_id": 128,
+      "subs": [
+        "{big} @전문가 [green:560만원]!"
+      ],
+      "sfx": "ding/030_띠룽 (슈퍼마리오 코인)",
+      "mark": false,
+      "skip_words": 4
+    },
+    {
+      "type": "clip",
+      "from_id": 130,
+      "to_id": 130,
+      "subs": [
+        "@릭 어... 저 [green:잘 샀네요]"
+      ],
+      "sfx": "pop/062_뾰옥 (물방울)",
+      "mark": false
+    },
+    {
+      "type": "narration",
+      "text": "쏴 보니 값이 [green:4배]로 뛴 셈",
+      "broll_t": 279.2,
+      "broll_id": 0,
+      "sfx": "ding/379_Correct"
+    },
+    {
+      "type": "narration",
+      "text": "이런 [cyan:함정총], 영국에선",
+      "broll_t": 237.2,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true,
+      "ext": [
+        {
+          "file": "ext/35896.mp4",
+          "t": 4.0,
+          "dur": 1.2,
+          "fx": 0.6
+        }
+      ]
+    },
+    {
+      "type": "narration",
+      "text": "[yellow:1827년]부터 [red:불법]이었대요",
+      "broll_t": 239.6,
+      "broll_id": 0,
+      "sfx": null,
+      "epilogue": true
+    }
+  ],
+  "framing": [
+    {
+      "from": 0,
+      "to": 2.29,
+      "cx": 0.42,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 5.5,
+      "to": 9.79,
+      "cx": 0.55,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 9.8,
+      "to": 11.88,
+      "cx": 0.4,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 15.6,
+      "to": 18.08,
+      "cx": 0.65,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 53.5,
+      "to": 55.99,
+      "cx": 0.66,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 58.08,
+      "to": 58.97,
+      "cx": 0.55,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 58.98,
+      "to": 61.4,
+      "cx": 0.42,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 72.8,
+      "to": 77.1,
+      "cx": 0.42,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 96.0,
+      "to": 98.6,
+      "cx": 0.52,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 109.18,
+      "to": 111,
+      "cx": 0.66,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 117.18,
+      "to": 119,
+      "cx": 0.52,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 123.2,
+      "to": 126.8,
+      "cx": 0.62,
+      "cy": 0.35,
+      "h": 0.7
+    },
+    {
+      "from": 141.3,
+      "to": 143.8,
+      "cx": 0.4,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 161.38,
+      "to": 162.82,
+      "cx": 0.38,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 174.5,
+      "to": 181,
+      "cx": 0.56,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 189.0,
+      "to": 190.4,
+      "cx": 0.53,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 190.41,
+      "to": 193.68,
+      "cx": 0.4,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 193.69,
+      "to": 195.9,
+      "cx": 0.55,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 199.7,
+      "to": 206.1,
+      "cx": 0.32,
+      "cy": 0.38,
+      "h": 0.76
+    },
+    {
+      "from": 226.8,
+      "to": 229.7,
+      "cx": 0.42,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 246.8,
+      "to": 248.16,
+      "cx": 0.45,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 248.17,
+      "to": 249.29,
+      "cx": 0.62,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 249.3,
+      "to": 250.49,
+      "cx": 0.62,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 252.47,
+      "to": 253.09,
+      "cx": 0.58,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 253.1,
+      "to": 254.12,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 254.13,
+      "to": 254.82,
+      "cx": 0.62,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 254.83,
+      "to": 255.63,
+      "cx": 0.62,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 262.74,
+      "to": 266.89,
+      "cx": 0.64,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 279.1,
+      "to": 281.6,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 286.4,
+      "to": 288,
+      "cx": 0.36,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 288.01,
+      "to": 293.19,
+      "cx": 0.53,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 293.2,
+      "to": 295.3,
+      "cx": 0.42,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 298.3,
+      "to": 300.79,
+      "cx": 0.41,
+      "cy": 0.4,
+      "h": 0.8
+    },
+    {
+      "from": 300.8,
+      "to": 302.79,
+      "cx": 0.55,
+      "cy": 0.42,
+      "h": 0.84
+    },
+    {
+      "from": 302.8,
+      "to": 305.1,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    },
+    {
+      "from": 237.0,
+      "to": 243.95,
+      "cx": 0.5,
+      "cy": 0.5,
+      "h": 1
+    }
+  ]
+}

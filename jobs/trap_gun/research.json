@@ -1,0 +1,41 @@
+{
+ "company": "Seller Steve brings a mystery 12-shot revolver found while cleaning out his mother's house",
+ "product": "Pawn Stars clip 'Booby Trap Gun is a BLAST! (S24)' (YouTube Tdo1jsL5QLw)",
+ "facts": [
+  {
+   "fact": "Found cleaning out mom's house; she got it from the grandparents",
+   "source": "transcript 30-37s"
+  },
+  {
+   "fact": "Asks $1,500",
+   "source": "transcript 58-60s"
+  },
+  {
+   "fact": "Expert Alex: made for a booby trap, collectors call it a trap gun; set at a house entrance, gate, window or trip line; security or ambush hunting",
+   "source": "transcript 108-141s"
+  },
+  {
+   "fact": "Pre-1899, German, quite rare",
+   "source": "transcript 152-159s"
+  },
+  {
+   "fact": "As is $2,000; Rick $800; seller $1,400; Rick $1,000; accepted",
+   "source": "transcript 174-202s"
+  },
+  {
+   "fact": "Fired at the range and worked; functioning value $4,000; Rick: I did well",
+   "source": "transcript 247-304s"
+  },
+  {
+   "fact": "Spring-guns and man-traps illegal in England since 1827",
+   "source": "Wikipedia, Spring-gun"
+  }
+ ],
+ "sources": [
+  "https://www.youtube.com/watch?v=Tdo1jsL5QLw",
+  "https://en.wikipedia.org/wiki/Spring-gun"
+ ],
+ "exchange_rate": "1 USD = 1,400 KRW",
+ "epilogue_note": "No later resale record was looked for; the epilogue uses the 1827 English ban on spring-guns.",
+ "ext_clips": "Mixkit free stock: 31379 (masked thief at a window), 35896 (man trying a padlocked door)"
+}

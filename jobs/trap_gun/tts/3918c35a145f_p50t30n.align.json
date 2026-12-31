@@ -1,0 +1,29 @@
+{
+ "text": "줄을 건드리는 순간 발사된다고",
+ "words": [
+  {
+   "word": "줄을",
+   "start": 0.06,
+   "end": 0.242,
+   "aligned": true
+  },
+  {
+   "word": "건드리는",
+   "start": 0.322,
+   "end": 0.725,
+   "aligned": true
+  },
+  {
+   "word": "순간",
+   "start": 0.806,
+   "end": 1.068,
+   "aligned": true
+  },
+  {
+   "word": "발사된다고",
+   "start": 1.148,
+   "end": 1.793,
+   "aligned": true
+  }
+ ]
+}

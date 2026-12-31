@@ -1,0 +1,23 @@
+{
+ "text": "총은 멀쩡하게 발사되는데",
+ "words": [
+  {
+   "word": "총은",
+   "start": 0.04,
+   "end": 0.301,
+   "aligned": true
+  },
+  {
+   "word": "멀쩡하게",
+   "start": 0.402,
+   "end": 0.904,
+   "aligned": true
+  },
+  {
+   "word": "발사되는데",
+   "start": 0.964,
+   "end": 1.526,
+   "aligned": true
+  }
+ ]
+}

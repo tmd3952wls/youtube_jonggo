@@ -1,0 +1,23 @@
+{
+ "text": "이런 함정총, 영국에선",
+ "words": [
+  {
+   "word": "이런",
+   "start": 0.02,
+   "end": 0.201,
+   "aligned": true
+  },
+  {
+   "word": "함정총,",
+   "start": 0.281,
+   "end": 0.783,
+   "aligned": true
+  },
+  {
+   "word": "영국에선",
+   "start": 0.864,
+   "end": 1.285,
+   "aligned": true
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "text": "집 치우다 나온 총이 560만원?!",
+ "words": [
+  {
+   "word": "집",
+   "start": 0.041,
+   "end": 0.122,
+   "aligned": true
+  },
+  {
+   "word": "치우다",
+   "start": 0.243,
+   "end": 0.527,
+   "aligned": true
+  },
+  {
+   "word": "나온",
+   "start": 0.588,
+   "end": 0.75,
+   "aligned": true
+  },
+  {
+   "word": "총이",
+   "start": 0.831,
+   "end": 1.014,
+   "aligned": true
+  },
+  {
+   "word": "560만원?!",
+   "start": 1.075,
+   "end": 1.541,
+   "aligned": true
+  }
+ ]
+}

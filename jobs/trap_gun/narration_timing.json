@@ -1,0 +1,137 @@
+[
+  {
+    "text": "집 치우다 나온",
+    "start": 0.0,
+    "end": 0.781,
+    "method": "whisperx",
+    "prop_start": 0.0,
+    "seg_start": 0.0,
+    "seg_end": 1.8
+  },
+  {
+    "text": "총이 560만원?!",
+    "start": 0.781,
+    "end": 1.8,
+    "method": "whisperx",
+    "prop_start": 0.466,
+    "seg_start": 0.0,
+    "seg_end": 1.8
+  },
+  {
+    "text": "어머니 집에서 나온",
+    "start": 4.8,
+    "end": 5.655,
+    "method": "whisperx",
+    "prop_start": 4.8,
+    "seg_start": 4.8,
+    "seg_end": 6.967
+  },
+  {
+    "text": "정체불명의 총인데",
+    "start": 5.655,
+    "end": 6.967,
+    "method": "whisperx",
+    "prop_start": 5.628,
+    "seg_start": 4.8,
+    "seg_end": 6.967
+  },
+  {
+    "text": "릭은 총기 전문가를 부르는데",
+    "start": 10.667,
+    "end": 12.267,
+    "method": "whisperx",
+    "prop_start": 10.667,
+    "seg_start": 10.667,
+    "seg_end": 12.267
+  },
+  {
+    "text": "줄을 건드리는",
+    "start": 18.2,
+    "end": 18.956,
+    "method": "whisperx",
+    "prop_start": 18.2,
+    "seg_start": 18.2,
+    "seg_end": 20.233
+  },
+  {
+    "text": "순간 발사된다고",
+    "start": 18.956,
+    "end": 20.233,
+    "method": "whisperx",
+    "prop_start": 18.865,
+    "seg_start": 18.2,
+    "seg_end": 20.233
+  },
+  {
+    "text": "140만원에 사서",
+    "start": 28.433,
+    "end": 29.575,
+    "method": "whisperx",
+    "prop_start": 28.433,
+    "seg_start": 28.433,
+    "seg_end": 30.667
+  },
+  {
+    "text": "사격장으로 향하고",
+    "start": 29.575,
+    "end": 30.667,
+    "method": "whisperx",
+    "prop_start": 29.873,
+    "seg_start": 28.433,
+    "seg_end": 30.667
+  },
+  {
+    "text": "총은 멀쩡하게",
+    "start": 34.133,
+    "end": 35.047,
+    "method": "whisperx",
+    "prop_start": 34.133,
+    "seg_start": 34.133,
+    "seg_end": 35.833
+  },
+  {
+    "text": "발사되는데",
+    "start": 35.047,
+    "end": 35.833,
+    "method": "whisperx",
+    "prop_start": 35.414,
+    "seg_start": 34.133,
+    "seg_end": 35.833
+  },
+  {
+    "text": "쏴 보니 값이 4배로 뛴 셈",
+    "start": 42.667,
+    "end": 44.2,
+    "method": "whisperx",
+    "prop_start": 42.667,
+    "seg_start": 42.667,
+    "seg_end": 44.2
+  },
+  {
+    "text": "이런 함정총, 영국에선",
+    "start": 44.2,
+    "end": 45.7,
+    "method": "whisperx",
+    "prop_start": 44.2,
+    "seg_start": 44.2,
+    "seg_end": 45.7
+  },
+  {
+    "text": "1827년부터",
+    "start": 45.7,
+    "end": 46.877,
+    "method": "whisperx",
+    "prop_start": 45.7,
+    "seg_start": 45.7,
+    "seg_end": 47.867
+  },
+  {
+    "text": "불법이었대요",
+    "start": 46.877,
+    "end": 47.867,
+    "method": "whisperx",
+    "prop_start": 46.804,
+    "seg_start": 45.7,
+    "seg_end": 47.867
+  }
+]

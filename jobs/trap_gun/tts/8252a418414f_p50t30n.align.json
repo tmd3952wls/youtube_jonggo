@@ -1,0 +1,41 @@
+{
+ "text": "쏴 보니 값이 4배로 뛴 셈",
+ "words": [
+  {
+   "word": "쏴",
+   "start": 0.081,
+   "end": 0.161,
+   "aligned": true
+  },
+  {
+   "word": "보니",
+   "start": 0.222,
+   "end": 0.363,
+   "aligned": true
+  },
+  {
+   "word": "값이",
+   "start": 0.424,
+   "end": 0.666,
+   "aligned": true
+  },
+  {
+   "word": "4배로",
+   "start": 0.686,
+   "end": 1.009,
+   "aligned": true
+  },
+  {
+   "word": "뛴",
+   "start": 1.09,
+   "end": 1.211,
+   "aligned": true
+  },
+  {
+   "word": "셈",
+   "start": 1.312,
+   "end": 1.332,
+   "aligned": true
+  }
+ ]
+}
