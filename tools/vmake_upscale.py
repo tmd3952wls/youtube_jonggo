@@ -37,7 +37,8 @@ def launch(p, downloads=False, visible=False):
         CHROME_PROFILE.mkdir(exist_ok=True)
         x, y = SHOW_POS if visible else HIDE_POS
         subprocess.Popen([CHROME, f"--user-data-dir={CHROME_PROFILE}", f"--remote-debugging-port={CDP_PORT}",
-                          "--no-first-run", "--no-default-browser-check", "--window-size=1400,950",
+                          "--no-first-run", "--no-default-browser-check", "--restore-last-session",
+                          "--window-size=1400,950",
                           f"--window-position={x},{y}",
                           # 화면 밖 창이라도 느려지지 않게 (가려진 창 절전 끄기)
                           "--disable-features=CalculateNativeWinOcclusion",
@@ -63,6 +64,7 @@ def launch(p, downloads=False, visible=False):
             except Exception:
                 pass
     ctx = br.contexts[0]
+    persist_naver_cookies(ctx)
     return ctx
 
 
@@ -88,7 +90,48 @@ def hide_window(ctx, page):
     move_window(ctx, page, False)
 
 
+def persist_naver_cookies(ctx):
+    """네이버 로그인 쿠키(NID_AUT, NID_SES, nid_inf, NMUSER 등)가 세션 전용(expires<=0)이면
+    크롬 종료·재부팅 시 삭제되어 로그인이 풀리므로, 365일 영구 쿠키로 승격 저장한다."""
+    try:
+        cks = ctx.cookies(["https://www.naver.com", "https://nid.naver.com", "https://mail.naver.com"])
+        exp_1y = int(time.time()) + 365 * 86400
+        to_promote = []
+        for c in cks:
+            exp = c.get("expires", -1)
+            if exp is None or exp <= 0:
+                nc = {
+                    "name": c["name"],
+                    "value": c["value"],
+                    "domain": c["domain"],
+                    "path": c.get("path") or "/",
+                    "expires": exp_1y,
+                    "httpOnly": bool(c.get("httpOnly", False)),
+                    "secure": bool(c.get("secure", False)),
+                }
+                if c.get("sameSite") in ("Strict", "Lax", "None"):
+                    nc["sameSite"] = c["sameSite"]
+                to_promote.append(nc)
+        if to_promote:
+            ctx.add_cookies(to_promote)
+    except Exception:
+        pass
+
+
+def safe_close_page(ctx, page):
+    """마지막 남은 탭을 닫으면 크롬 프로세스 전체가 종료되어 세션이 끊기므로 최소 1개 대기 탭을 남긴다."""
+    try:
+        persist_naver_cookies(ctx)
+        if len(ctx.pages) <= 1:
+            keeper = ctx.new_page()
+            hide_window(ctx, keeper)
+        page.close()
+    except Exception:
+        pass
+
+
 def save_state(ctx):
+    persist_naver_cookies(ctx)
     return True
 
 

@@ -49,14 +49,23 @@ def main():
         pg.wait_for_timeout(5000)
         if "nid.naver.com" in pg.url:
             print("LOGIN_NEEDED: 화면에 뜬 크롬 창에서 네이버에 로그인해 주세요 (최대 10분 대기)", flush=True)
+            try:
+                keep = pg.locator("#nvlong, input[name='nvlong']")
+                if keep.count() and not keep.first.is_checked():
+                    pg.locator("label[for='nvlong'], .keep_text, #nvlong").first.click(timeout=1500, force=True)
+            except Exception:
+                pass
             v.show_window(ctx, pg)
             t0 = time.time()
             while "nid.naver.com" in pg.url and time.time() - t0 < 600:
                 pg.wait_for_timeout(3000)
             if "nid.naver.com" in pg.url:
                 print("FAIL: 로그인 대기 시간 초과"); sys.exit(6)
+            v.persist_naver_cookies(ctx)
             v.hide_window(ctx, pg)
             pg.goto(WRITE, wait_until="domcontentloaded"); pg.wait_for_timeout(5000)
+        v.persist_naver_cookies(ctx)
+        v.hide_window(ctx, pg)
 
         # 받는 사람 = 나 (send_mail.py 처럼 받은메일함으로 오게, 주소는 .env 의 아이디)
         import send_mail
@@ -126,7 +135,7 @@ def main():
                 shot_p = dbg / "03_sent.png"
                 pg.screenshot(path=str(shot_p))
                 print(f"SENT: {me} ← '{subject}' (대용량 첨부 {video.name})")
-                pg.close(); return
+                v.safe_close_page(ctx, pg); return
             if k % 5 == 0:
                 pg.screenshot(path=str(dbg / f"sending_{k:03d}.png"))
                 print(f"..대용량 전송 중 ({k * 3}초 경과)", flush=True)
